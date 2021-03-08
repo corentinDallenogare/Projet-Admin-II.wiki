@@ -1,11 +1,11 @@
 # Alexandre Derwa
 
-* DNS
+* Mail
 
 # Maxime Lits
 
-* Mail
+* Web service
 
 # Corentin Dallenogare
 
-* Web public
+* DNS
