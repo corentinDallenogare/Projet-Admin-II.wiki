@@ -7,26 +7,33 @@ Par ex :
 
 Descriptif des solutions possibles
 
-1. DNS BIG-IP 
+1. DNS BIG-IP  
+
 La plateforme BIG-IP est vendue par F5 Networks. Elle offre un serveur DNS en tant que serveur faisant autorité, récursif et ajoute des mesures de sécurité supplémentaires. Le principal avantage est d'utiliser le même contrôleur de livraison d'applications pour prendre en charge le DNS et l'accélération des applications. 
 
 2. BIND
+
 Il est le serveur DNS le plus utilisé sur Internet. Il s'agit d'un logiciel libre et est distribué avec la plupart des plates-formes Unix et Linux. 
 Différentes versions ont vu le jour. La dernière en date est BIND9
 
 3. Cisco Network Registrar
+
 Il s'agit d'un service faisant autorité et récursion. Il prend en charge le transfert de zone, la notification et mise à jour dinamique, le traitement des demandes ipv6 ainsi que l'autentification TSIG.
 
 4. CoreDNS
+
 Il s'agit du serveur recommandé pour Kurbernetes
 
 5. Dnsmasq 
+
 Dnsmasq est un serveur légé permettant de fournir les services DNS, DHCP, Bootstrap Protocol et TFTP pour un petit réseau. Il offre un nommage des machines du réseau interne qui ne sont pas présente dans le DNS global
 
 6. Djbdns
+
 Djbdns est une collection d'applications DNS, qui était le deuxième logiciel libre de serveur DNS le plus utilisé en 2004. Il vise en particuliarité la sécuritée
 
 7. Knot DNS
+
 Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge toutes les fonctionnalités clés du système de noms de domaine moderne.
 
 8.
