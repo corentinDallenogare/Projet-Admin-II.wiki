@@ -3,9 +3,9 @@
 Le client a besoin que ses postes de travail aient un acces à l'extérieur du réseau. Le client dispose de deux sites web différents. Un pour les revendeurs de produits de l'entreprise, et un pour les client de l'entreprise. Le nom de domaine des deux sites est différent. Afin d'arriver à cette solutin, le client a besoin d'un serveur faisant autorité sur le domaine. 
 
 # Identification et comparaison des solutions possibles
-Par ex :
 
-Descriptif des solutions possibles
+
+## Descriptif des solutions possibles
 
 1. DNS BIG-IP  
 
@@ -36,7 +36,9 @@ Djbdns est une collection d'applications DNS, qui était le deuxième logiciel l
 
 Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge toutes les fonctionnalités clés du système de noms de domaine moderne.
 
-8.
+8. Knot Resolver
+
+Il s'agit d'un résolveur DNS de mise en cache. Il a été conçu pour l'évolutivité
 
 Comparatif (non finalisé)
 Solution	Prix par an	Taille	Backup	Autre
