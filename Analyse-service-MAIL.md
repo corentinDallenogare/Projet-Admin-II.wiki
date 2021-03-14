@@ -111,10 +111,10 @@ Zentyal est distribué en deux packages : Zentyal Server pour les PME et Zentyal
 	</tr>
 	<tr>
 		<th>Support/documentation</th>
-		<td>Semble très complète</td>
-		<td>Semble très faible</td>
-		<td>Semble faible</td>
-		<td>Semble presque complet</td>
+		<td>Complète</td>
+		<td>Très complète</td>
+		<td>Très complète</td>
+		<td>Un peu faible</td>
 	</tr>
 	<tr>
 		<th>License</th>
