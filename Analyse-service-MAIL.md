@@ -127,6 +127,9 @@ Zentyal est distribué en deux packages : Zentyal Server pour les PME et Zentyal
 
 [Source des informations du tableau](https://en.wikipedia.org/wiki/Comparison_of_mail_servers)
 
+## Choix, description et justification de la solution
+
+Nous avons décidé 
 
 
 
