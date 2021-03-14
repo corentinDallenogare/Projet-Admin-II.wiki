@@ -12,23 +12,29 @@ Et chaque employé peut consulté son adresse email même en **déplacement ou �
 ## Solutions possible 
 Pour une raison budgétaire les propositions suivantes sont des solutions gratuites.
 
+Citadel
 
+Axigen
+
+Kolab 
+
+Zentyal
 
 ## Comparatif des solutions proposées
 <table role="table">
 	<tbody><tr>
 		<th></th>
-		<th>Postfix</th>
-		<th>Agixen</th>
-		<th>Exim</th>
-		<th>SurgeMail</th>
+		<th>Citadel</th>
+		<th>Axigen</th>
+		<th>Zentyal</th>
+		<th>Kolab</th>
 	</tr>
 	<tr>
 		<th>OS</th>
 		<td>Linux, macOS</td>
 		<td>Linux, Windows</td>
 		<td>Linuw, Windows, macOS</td>
-		<td>Linux, Windows</td>
+		<td>Linux</td>
 	</tr>
 	<tr>
 		<th>SMTP</th>
@@ -46,7 +52,42 @@ Pour une raison budgétaire les propositions suivantes sont des solutions gratui
 	</tr>
 	<tr>
 		<th>IMAP</th>
-		<td>via Dovecot</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+	</tr>
+        <tr>
+		<th>SMTP over TLS</th>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+	</tr>
+        <tr>
+		<th>POP over TLS</th>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+	</tr>
+        <tr>
+		<th>SSL</th>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+	</tr>
+        <tr>
+		<th>Webmail service</th>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+	</tr>
+        <tr>
+		<th>Base de donnée</th>
+		<td>oui</td>
 		<td>oui</td>
 		<td>oui</td>
 		<td>oui</td>
@@ -66,18 +107,11 @@ Pour une raison budgétaire les propositions suivantes sont des solutions gratui
 		<td>Semble presque complet</td>
 	</tr>
 	<tr>
-		<th>Public</th>
-		<td>?</td>
-		<td>Petit projet</td>
-		<td>?</td>
-		<td>Grosse entreprise</td>
-	</tr>
-	<tr>
 		<th>License</th>
-		<td>IBM Public License - gratuit</td>
+		<td>GPLv3</td>
 		<td>Propriétaire - gratuit pour 5 domaines, 5 utilisateurs, 5 groupes</td>
 		<td>GPLv2+ - gratuit</td>
-		<td>Gratuit pour 5 home</td>
+		<td>GPLv3</td>
 	</tr>
 </tbody></table>
 
