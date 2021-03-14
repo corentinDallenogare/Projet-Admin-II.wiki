@@ -12,14 +12,14 @@ Et chaque employé peut consulté son adresse email même en **déplacement ou �
 ## Solutions possible 
 Pour une raison budgétaire les propositions suivantes sont des solutions gratuites.
 
-Citadel
+# Citadel
 > Citadel/UX (généralement appelé simplement "Citadel") est une suite de collaboration (messagerie et groupware) qui descend de la famille de programmes Citadel, devenue populaire dans les années 1980 et 1990 en tant que plate-forme de système de babillard électronique. Il est conçu pour fonctionner sur des systèmes d'exploitation open source tels que Linux ou BSD. Bien qu'il soit utilisé pour de nombreux systèmes de babillards électroniques, en 1998, les développeurs ont commencé à étendre ses fonctionnalités à une plate-forme de collecticiel à usage général. Afin de moderniser la plate-forme Citadel pour Internet, les développeurs de Citadel/UX ont ajouté des fonctionnalités telles que les calendriers partagés, la messagerie instantanée et des implémentations intégrées de protocoles Internet tels que SMTP, IMAP, Sieve, POP3, GroupDAV et XMPP. Tous les protocoles offrent un cryptage OpenSSL pour une sécurité supplémentaire. Les utilisateurs des systèmes Citadel/UX ont également à leur disposition une interface utilisateur basée sur le Web qui utilise des fonctionnalités de type Ajax pour permettre une interaction avec le système semblable à celle d'une application. Citadel utilise la base de données Berkeley DB pour tous ses magasins de données, y compris la base de messages. Citadel/UX est devenu un logiciel libre et gratuit soumis aux termes de la licence publique générale GNU (GPLv2) en 1999[2]. En 2007, Citadel a fait l'objet d'une nouvelle licence GPLv3[3].
 
-Axigen
+# Axigen
 
-Kolab 
+# Kolab 
 
-Zentyal
+# Zentyal
 
 ## Comparatif des solutions proposées
 <table role="table">
