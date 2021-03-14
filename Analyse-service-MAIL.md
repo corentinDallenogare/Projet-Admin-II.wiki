@@ -129,7 +129,8 @@ Zentyal est distribué en deux packages : Zentyal Server pour les PME et Zentyal
 
 ## Choix, description et justification de la solution
 
-Nous avons décidé 
+Nous avons décidé de prendre Axigen pour servir de serveur mail. Nous l'avons choisi principalement car il dispose d'une très bonne documentation et un très bon suivi logiciel de leurs équipe. 
+Ce serveur web permet l'utilsation des prootcoles imap, pop , ..
 
 
 
