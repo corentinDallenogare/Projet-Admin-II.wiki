@@ -16,3 +16,9 @@
 * [Documentation du WEB](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-du-WEB)
 * [Sécurisation du WEB](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/S%C3%A9curisation-du-WEB)
 
+# Service MAIL
+* [Analyse service MAIL](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-service-MAIL)
+* [Configurations du service MAIL](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Configurations-du-service-MAIL)
+* [Documentation du service MAIL](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-du-service-MAIL)
+* [Sécurisation du service MAIL](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-MAIL)
+
