@@ -5,4 +5,9 @@ Apparemment gérer par l'outil ERP Web mais nous proposons la solution Odoo plus
 Le service WEB contient 3 sites web dont un portail web public qui présente les articles (www.woodytoys.be), un site web de vente en ligne réservé aux revendeurs (b2b.woodytoys.be) et le site de l'ERP.
 Le site "vitrine" sera un site statique (HTML/CSS) les deux autres points de ventes seront implémenté en dynamique (PHP/ MySQL) .
 
+## Solutions possibles
+
+Nous avons 3 VPS disponible pour herbergé les serveurs. Nous pouvons donc séparer le site statique et  les sites dynamique sur plusieurs VPS.
+Les serveurs seront donc héberger sur nos VPS, 2 dynamique sur le premier VPS et le statique sur le deuxième VPS. Ce qui vas permettre d'optimiser les performance et ainsi séparer les deux type de programmation 
+
 
