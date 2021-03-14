@@ -1,6 +1,6 @@
 # Besoins techniques
 
-Le client a besoin que ses postes de travail aient un acces à l'extérieur du réseau. Le client dispose de deux sites web différents. Un pour les revendeurs de produits de l'entreprise, et un pour les client de l'entreprise. Le nom de domaine des deux sites est différent. Afin d'arriver à cette solutin, le client a besoin d'un serveur faisant autorité sur le domaine. 
+Le client a besoin que ses postes de travail aient un acces interne et externe. Le client dispose de deux sites web différents. Un pour les revendeurs de produits de l'entreprise, et un pour les client de l'entreprise. Le nom de domaine des deux sites est différent. Afin d'arriver à cette solution, le client a besoin d'un serveur faisant autorité sur le domaine. 
 
 # Identification et comparaison des solutions possibles
 
@@ -35,50 +35,10 @@ Djbdns est une collection d'applications DNS, qui était le deuxième logiciel l
 7. Knot DNS
 
 Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge toutes les fonctionnalités clés du système de noms de domaine moderne.
-
-8. Knot Resolver
-
-Il s'agit d'un résolveur DNS de mise en cache. Il a été conçu pour l'évolutivité
-
-Comparatif (non finalisé)
-Solution	Prix par an	Taille	Backup	Autre
-A				
-B				
-C				
-D	
-
-*** Export HTML ***
-*******************
-
-<table>
-    <thead>
-        <tr>
-            <th>header 1</th>
-            <th align="center">header 2</th>
-            <th align="right">header 3</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>line 1</td>
-            <td align="center">1</td>
-            <td align="right">value</td>
-        </tr>
-        <tr>
-            <td>row 2</td>
-            <td align="center">2</td>
-            <td align="right">value</td>
-        </tr>
-        <tr>
-            <td>line 3</td>
-            <td align="center">3</td>
-            <td align="right">value</td>
-        </tr>
-    </tbody>
-</table>			
+			
 
 # Choix, descriptif précis et justification de la solution
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>. Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>. Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client. (etc.)
+Suite à l'analyse des différentes possibilitées nous avons décidé d'utiliser Bind9. Le choix de cette solution c'est fait via différents critères. Tout d'abord, Bind9 est le serveur DNS le plus utilisé sur internet. Ensuite il s'agit d'un logiciel libre, ce qui nous permet de réduire les couts lié au développement du réseau. De plus, il est disponible sur la plupart des plates-formes Unix et Linux, ce qui permet un large choix de la platforme a utiliser. Enfin, la liste des fonctionnalitées de BIND est très complète, ce qui permet une évolution facile du système. 
 
 # Eléments de configuration
 Pour installer la solution, voici les étapes qu'il faudra suivre :
