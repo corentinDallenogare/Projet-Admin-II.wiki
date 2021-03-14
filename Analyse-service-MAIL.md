@@ -14,37 +14,71 @@ Pour une raison budgétaire les propositions suivantes sont des solutions gratui
 
 
 ## Comparatif des solutions proposées
-<!DOCTYPE html>
-<html>
-	<head>
-		<title> Fresh Fruits </title>
-	</head>
-	<body>
-		<table >
-			<colgroup>
-				<col style="width: 300px" />
-				<col style="width: 160px" />
-			</colgroup>
-			<thead>
-				<tr>
-					<th colspan="2">
-						<em> Fresh fruit </em>
-					</th>
-				</tr>
-			</thead>
-			<tbody>
-				<tr>
-					<td>
-						<div> It has long been known that a diet that includes at least a few servings of fresh fruit every day will help keep healty, fit and trim. </div>
-					</td>
-					<td>
-						<img src="Fruits.jpg" width="160" height="100" />
-					</td>
-				</tr>
-			</tbody>
-		</table>
-	</body>
-</html>
+<table role="table">
+	<tbody><tr>
+		<th></th>
+		<th>Postfix</th>
+		<th>Agixen</th>
+		<th>Exim</th>
+		<th>SurgeMail</th>
+	</tr>
+	<tr>
+		<th>OS</th>
+		<td>Linux, macOS</td>
+		<td>Linux, Windows</td>
+		<td>Linuw, Windows, macOS</td>
+		<td>Linux, Windows</td>
+	</tr>
+	<tr>
+		<th>SMTP</th>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+	</tr>
+	<tr>
+		<th>POP3</th>
+		<td>via Dovecot</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+	</tr>
+	<tr>
+		<th>IMAP</th>
+		<td>via Dovecot</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+	</tr>
+	<tr>
+		<th>IPv6</th>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui</td>
+		<td>oui (<a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail">8</a>)</td>
+	</tr>
+	<tr>
+		<th>Support/documentation</th>
+		<td>Semble très complète</td>
+		<td>Semble très faible</td>
+		<td>Semble faible</td>
+		<td>Semble presque complet</td>
+	</tr>
+	<tr>
+		<th>Public</th>
+		<td>?</td>
+		<td>Petit projet</td>
+		<td>?</td>
+		<td>Grosse entreprise</td>
+	</tr>
+	<tr>
+		<th>License</th>
+		<td>IBM Public License - gratuit</td>
+		<td>Propriétaire - gratuit pour 5 domaines, 5 utilisateurs, 5 groupes</td>
+		<td>GPLv2+ - gratuit</td>
+		<td>Gratuit pour 5 home</td>
+	</tr>
+</tbody></table>
 
 
 
