@@ -28,7 +28,7 @@ La dernière version, Axigen 10.3.2, ajoute de nouvelles couches de sécurité t
 Zentyal avait l'habitude d'implémenter les protocoles de Microsoft Exchange Server au dessus de composants open source standards (tels que Dovecot, Postfix, Samba, etc.) afin de fournir une compatibilité native avec les clients Microsoft Outlook. Depuis la version 5, Zentyal a abandonné la compatibilité native avec Microsoft Outlook utilisant le protocole MAPI via OpenChange, en raison de problèmes non spécifiés[7] Le projet OpenChange a été abandonné en décembre 2015.
 Les protocoles de messagerie et de groupware supportés par Zentyal sont ActiveSync, SMTP, POP, IMAP, CalDAV, CardDAV et Active Directory.
 Zentyal est distribué en deux packages : Zentyal Server pour les PME et Zentyal Cloud pour les hébergeurs. Zentyal Server a une édition de développement qui est librement téléchargeable et son code source est disponible sous les termes de la licence publique générale GNU.
-
+***
 ## Comparatif des solutions proposées
 <table role="table">
 	<tbody><tr>
@@ -125,14 +125,14 @@ Zentyal est distribué en deux packages : Zentyal Server pour les PME et Zentyal
 </tbody></table>
 
 [Source des informations du tableau](https://en.wikipedia.org/wiki/Comparison_of_mail_servers)
-
+***
 ## Choix, description et justification de la solution
 
 Nous avons décidé de prendre Axigen pour servir de serveur mail. Nous l'avons choisi principalement car il dispose d'une très bonne documentation et un très bon suivi logiciel de leurs équipe. 
 Ce serveur web permet l'utilsation des protocoles imap, pop , ..
 Il peut être développé sur windows et linux, ce qui est très pratique.
 Le service est gratuit 60 jours puis il est payant. C'est une licence à vie pas très cher pour la qualité du service.
-
+***
 ## Etape de configuration 
 
 Installer Axigen et l’implémenter (en tant que serveur SMTP, POP et IMAP)
