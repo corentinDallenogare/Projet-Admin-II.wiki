@@ -45,7 +45,7 @@ Zentyal
 	</tr>
 	<tr>
 		<th>POP3</th>
-		<td>via Dovecot</td>
+		<td>Oui</td>
 		<td>oui</td>
 		<td>oui</td>
 		<td>oui</td>
