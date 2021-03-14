@@ -1,1 +1,45 @@
-Besoins techniques
+Besoins# Besoins techniques
+
+Le client a besoin que ses clients puissent le contacter via une adresse mail. Les employés doivent pouvoir communiquer entre eux à l'intérieur de l'entreprise mais aussi a l'extérieur.
+
+# Identification et comparaison des solutions possibles
+
+
+## Descriptif des solutions possibles
+
+1. Les ouvriers:
+
+Pour qu'ils puissent joindre les autres départements internes en utilisant la téléphonie sur IP, il existe plusieurs applications telles que Skype, Facebook Messenger, WhatsApp, Discord ou encore Viber.
+
+2. La secrétaire:
+
+La secrétaire a besoin d'un PC dans lequel se trouve un softphone pour pouvoir appeler n'importe qui. Skype est encore une fois une bonne solution.
+
+3. Le service comptable:
+
+Les comptables n'ont besoin que d'un numéro téléphonique unique et d'un numéro spécifique par bureau. (pas besoin de téléphonie IP)
+
+4. Les commerciaux:
+
+Ils sont réunis dans un même bureau, ils peuvent joindre tout le monde en interne et l'extérieur, ils disposent pour cela d'un smartphone.
+
+5. Le directeur:
+
+Il dispose d'un numéro qui peut joindre tous les postes en interne. Les appels au directeur devront passer par la secrétaire.
+
+## Comparatif des applications
+
+1. Skype:
+
+Skype est une application qui permet d'appeler une ou plusieurs personnes avec ou sans visioconférence. Il inclus aussi la messagerie instantanée et le partage de fichier. Il est possible d'y joindre son numéro de téléphone et d'appeler des numéros extérieurs, ce qui peut être pratique pour la secrétaire.
+
+2. Facebook Messenger:
+
+Facebook Messenger est une application telle que Skype mais est souvent utilisé pour des relations sociales plus privées
+
+3. Discord:
+
+Discord permet de passer des appels privés mais aussi de créer des serveurs sur lesquels il est possible de créer des salons qui sont accessibles aux personnes/groupes de votre choix. Des suppléments payants peuvent être requis pour améliorer la capacité et les performances du serveur.
+
+4. WhatsApp
+
