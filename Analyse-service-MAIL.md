@@ -13,6 +13,7 @@ Et chaque employé peut consulté son adresse email même en **déplacement ou �
 Pour une raison budgétaire les propositions suivantes sont des solutions gratuites.
 
 
+
 ## Comparatif des solutions proposées
 <table role="table">
 	<tbody><tr>
