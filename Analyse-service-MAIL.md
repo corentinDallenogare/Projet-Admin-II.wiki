@@ -135,15 +135,15 @@ Le service est gratuit 60 jours puis il est payant. C'est une licence à vie pas
 ***
 ## Etape de configuration 
 
-Installer Axigen et l’implémenter (en tant que serveur SMTP, POP et IMAP)
-Implémenter et configurer un webmail (pour pour gérer l'accès aux mails de l'extérieur)
-Chaque employé doit possèder une adresse mail
-Créer l'adresse 'contact@wtX.ephec.be'
-Rediriger les mails depuis contact@woodytoys.be vers b2b@woodytoys.be
-Implémenter un annuaire afin de lier les boites mail à une gestion centralisée des identités
-Possibilité d'envoyer un mail depuis une adresse de l'entreprise vers l'extérieur ,  depuis n'importe quelle adresse vers une adresse de l'entreprise et entre personnes de l'entreprise
-Le service mail fonctionne également en IPv6
-Préciser le MX dans le SOA externe
-Dans le firewall, préciser un port forward afin de rediriger l'accès aux mails vers le servermail !
+* Installer Axigen et l’implémenter (en tant que serveur SMTP, POP et IMAP)
+* Implémenter et configurer un webmail (pour pour gérer l'accès aux mails de l'extérieur)
+* Chaque employé doit possèder une adresse mail
+* Créer l'adresse 'contact@wtX.ephec.be'
+* Rediriger les mails depuis contact@woodytoys.be vers b2b@woodytoys.be
+* Implémenter un annuaire afin de lier les boites mail à une gestion centralisée des identités
+* Possibilité d'envoyer un mail depuis une adresse de l'entreprise vers l'extérieur ,  depuis n'importe quelle adresse vers une adresse de l'entreprise et entre personnes de l'entreprise
+* Le service mail fonctionne également en IPv6
+* Préciser le MX dans le SOA externe
+* Dans le firewall, préciser un port forward afin de rediriger l'accès aux mails vers le servermail !
 
 
