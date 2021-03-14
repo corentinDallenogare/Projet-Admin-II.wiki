@@ -33,7 +33,7 @@ Zentyal
 		<th>OS</th>
 		<td>Linux, macOS</td>
 		<td>Linux, Windows</td>
-		<td>Linuw, Windows, macOS</td>
+		<td>Linux</td>
 		<td>Linux</td>
 	</tr>
 	<tr>
@@ -81,14 +81,14 @@ Zentyal
         <tr>
 		<th>Webmail service</th>
 		<td>oui</td>
-		<td>oui</td>
+		<td>Ajax, basic & mobile </td>
 		<td>oui</td>
 		<td>oui</td>
 	</tr>
         <tr>
 		<th>Base de donnée</th>
 		<td>oui</td>
-		<td>oui</td>
+		<td>Intégrée et optimisée pour les e-mails et les logiciels de groupes</td>
 		<td>oui</td>
 		<td>oui</td>
 	</tr>
@@ -96,7 +96,7 @@ Zentyal
 		<th>IPv6</th>
 		<td>oui</td>
 		<td>oui</td>
-		<td>oui</td>
+		<td>Non</td>
 		<td>oui (<a href="https://github.com/clementinesacre/AdminReseauxII/wiki/Sources-analyses-Mail">8</a>)</td>
 	</tr>
 	<tr>
@@ -110,7 +110,7 @@ Zentyal
 		<th>License</th>
 		<td>GPLv3</td>
 		<td>Propriétaire - gratuit pour 5 domaines, 5 utilisateurs, 5 groupes</td>
-		<td>GPLv2+ - gratuit</td>
+		<td>GPLv2</td>
 		<td>GPLv3</td>
 	</tr>
 </tbody></table>
