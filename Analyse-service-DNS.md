@@ -37,6 +37,235 @@ Djbdns est une collection d'applications DNS, qui était le deuxième logiciel l
 Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge toutes les fonctionnalités clés du système de noms de domaine moderne.
 			
 
+<table  style="font-size: 85%; text-align: center; width: auto;">
+
+    <thead><tr>
+        <th style="width:20em" class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Server
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Name_server#Authoritative_name_server" title="Name server">Authoritative</a>
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Name_server#Recursive_query" title="Name server">Recursive</a>
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Recursion <a href="/wiki/Access_control_list" class="mw-redirect" title="Access control list">ACL</a>
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Secondary mode
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Name_server#Caching_name_server" title="Name server">Caching</a>
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Domain_Name_System_Security_Extensions" title="Domain Name System Security Extensions">DNSSEC</a>
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/TSIG" title="TSIG">TSIG</a>
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/IPv6" title="IPv6">IPv6</a>
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Wildcard_DNS_record" title="Wildcard DNS record">Wildcard</a>
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Free Software
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending">Interface
+        </th>
+        <th class="headerSort" tabindex="0" role="columnheader button" title="Sort ascending"><a href="/wiki/Split-horizon_DNS" title="Split-horizon DNS">split horizon</a>
+        </th></tr></thead><tbody>
+<tr>
+    <th><a href="/wiki/F5_Networks" title="F5 Networks">BIG-IP DNS</a>
+    </th>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#F99;vertical-align:middle;text-align:center;" class="table-no">No
+    </td>
+    <td>API, command line
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td></tr>
+<tr>
+    <th><a href="/wiki/BIND" title="BIND">BIND</a>
+    </th>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes (since 9.x)
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes (since 4.x)
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td>Web<sup id="cite_ref-bind_web_21-0" class="reference"><a href="#cite_note-bind_web-21">[Note 1]</a></sup>, command line
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td></tr>
+<tr>
+    <th><a href="/wiki/PowerDNS" title="PowerDNS">PowerDNS</a>
+    </th>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes<sup id="cite_ref-powerdns_sec6_22-0" class="reference"><a href="#cite_note-powerdns_sec6-22">[Note 2]</a></sup>
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes (since 3.0) <sup id="cite_ref-powerdns_dnssec_23-0" class="reference"><a href="#cite_note-powerdns_dnssec-23">[Note 3]</a></sup>
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes (since 3.0)
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes<sup id="cite_ref-powerdns_sec6_22-1" class="reference"><a href="#cite_note-powerdns_sec6-22">[Note 2]</a></sup>
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td>REST, Web<sup id="cite_ref-powerdns_web_24-0" class="reference"><a href="#cite_note-powerdns_web-24">[Note 4]</a></sup>, command line
+    </td>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial<sup id="cite_ref-powerdns_views_25-0" class="reference"><a href="#cite_note-powerdns_views-25">[Note 5]</a></sup>
+    </td></tr>
+<tr>
+    <th><a href="/wiki/Djbdns" title="Djbdns">djbdns</a>
+    </th>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes<sup id="cite_ref-djbsec_26-0" class="reference"><a href="#cite_note-djbsec-26">[Note 6]</a></sup>
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial<sup id="cite_ref-djbdns_dnssec_27-0" class="reference"><a href="#cite_note-djbdns_dnssec-27">[Note 7]</a></sup>
+    </td>
+    <td style="background:#F99;vertical-align:middle;text-align:center;" class="table-no">No
+    </td>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial via generic records. <a rel="nofollow" class="external autonumber" href="http://www.fefe.de/dns/">[6]</a>
+    </td>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial<sup id="cite_ref-djbdns_wild_28-0" class="reference"><a href="#cite_note-djbdns_wild-28">[Note 8]</a></sup>
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td>command line and web (<a rel="nofollow" class="external text" href="http://vegadns.org/">VegaDNS</a> &amp; <a rel="nofollow" class="external text" href="http://www.nictool.com/">NicTool</a>)
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes<sup id="cite_ref-locations_29-0" class="reference"><a href="#cite_note-locations-29">[Note 9]</a></sup>
+    </td></tr>
+
+<tr>
+    <th><a href="/wiki/Pdnsd" title="Pdnsd">pdnsd</a>
+    </th>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial
+    </td>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#F99;vertical-align:middle;text-align:center;" class="table-no">No <sup id="cite_ref-30" class="reference"><a href="#cite_note-30">[21]</a></sup>
+    </td>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td>command line, pdnsd-ctl program
+    </td>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial
+    </td></tr>
+
+
+
+<tr>
+    <th><a href="/wiki/Dnsmasq" title="Dnsmasq">Dnsmasq</a>
+    </th>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial<sup id="cite_ref-masqauth_32-0" class="reference"><a href="#cite_note-masqauth-32">[Note 11]</a></sup>
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#F99;vertical-align:middle;text-align:center;" class="table-no">No
+    </td>
+    <td style="background:#F99;vertical-align:middle;text-align:center;" class="table-no">No
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes (since 2.69) <sup id="cite_ref-masqdnssec_33-0" class="reference"><a href="#cite_note-masqdnssec-33">[Note 12]</a></sup>
+    </td>
+    <td style="background:#F99;vertical-align:middle;text-align:center;" class="table-no">No
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td>command line
+    </td>
+    <td style="background:#FFB;vertical-align:middle;text-align:center;" class="table-partial">Partial<sup id="cite_ref-masqsplit_34-0" class="reference"><a href="#cite_note-masqsplit-34">[Note 13]</a></sup>
+    </td></tr>
+
+<tr>
+    <th><a href="/wiki/Knot_DNS" title="Knot DNS">Knot DNS</a>
+    </th>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#F99;vertical-align:middle;text-align:center;" class="table-no">No
+    </td>
+    <td data-sort-value="" style="background: #ececec; color: #2C2C2C; vertical-align: middle; text-align: center;" class="table-na">N/A
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td data-sort-value="" style="background: #ececec; color: #2C2C2C; vertical-align: middle; text-align: center;" class="table-na">N/A
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes
+    </td>
+    <td>command line
+    </td>
+    <td style="background:#9F9;vertical-align:middle;text-align:center;" class="table-yes">Yes<sup id="cite_ref-knotdns_modules_35-0" class="reference"><a href="#cite_note-knotdns_modules-35">[Note 14]</a></sup>
+    </td></tr>
+
+
+
+</tbody></table>
+
+
 # Choix, descriptif précis et justification de la solution
 
 Suite à l'analyse des différentes possibilitées nous avons décidé d'utiliser Bind9. Le choix de cette solution c'est fait via différents critères. Tout d'abord, Bind9 est le serveur DNS le plus utilisé sur internet. Ensuite il s'agit d'un logiciel libre, ce qui nous permet de réduire les couts lié au développement du réseau. De plus, il est disponible sur la plupart des plates-formes Unix et Linux, ce qui permet un large choix de la platforme a utiliser. Enfin, la liste des fonctionnalitées de BIND est très complète, ce qui permet une évolution facile du système. 
