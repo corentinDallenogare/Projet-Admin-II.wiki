@@ -272,7 +272,7 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
 [Source](https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software)
 
 
-# Choix, descriptif précis et justification de la solution
+# Choix, description justification de la solution
 
 Suite à l'analyse des différentes possibilitées nous avons décidé d'utiliser Bind9. Le choix de cette solution c'est fait via différents critères. Tout d'abord, Bind9 est le serveur DNS le plus utilisé sur internet. Ensuite il s'agit d'un logiciel libre, ce qui nous permet de réduire les couts lié au développement du réseau. De plus, il est disponible sur la plupart des plates-formes Unix et Linux, ce qui permet un large choix de la platforme a utiliser. Enfin, la liste des fonctionnalitées de BIND est très complète, ce qui permet une évolution facile du système. 
 
