@@ -1,4 +1,4 @@
-# Besoins techniques
+##  Besoins techniques
 
 Le client a besoin d'un outil de gestion de stock, organisation de la production , point de vente. 
 Apparemment gérer par l'outil ERP Web mais nous proposons la solution Odoo plus récente et open-source.
