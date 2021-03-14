@@ -44,34 +44,34 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
 <thead><tr>
     <th style="width:20em"   >Server
     </th>
-    <th   ><a href="/wiki/Name_server#Authoritative_name_server" title="Name server">Authoritative</a>
+    <th   >Authoritative
     </th>
-    <th   ><a href="/wiki/Name_server#Recursive_query" title="Name server">Recursive</a>
+    <th   >Recursive
     </th>
-    <th   >Recursion <a href="/wiki/Access_control_list" class="mw-redirect" title="Access control list">ACL</a>
+    <th   >Recursion ACL
     </th>
     <th   >Secondary mode
     </th>
-    <th   ><a href="/wiki/Name_server#Caching_name_server" title="Name server">Caching</a>
+    <th   >Caching
     </th>
-    <th   ><a href="/wiki/Domain_Name_System_Security_Extensions" title="Domain Name System Security Extensions">DNSSEC</a>
+    <th   >DNSSEC
     </th>
-    <th   ><a href="/wiki/TSIG" title="TSIG">TSIG</a>
+    <th   >TSIG
     </th>
-    <th   ><a href="/wiki/IPv6" title="IPv6">IPv6</a>
+    <th   >IPv6
     </th>
-    <th   ><a href="/wiki/Wildcard_DNS_record" title="Wildcard DNS record">Wildcard</a>
+    <th   >Wildcard
     </th>
     <th   >Free Software
     </th>
     <th   >Interface
     </th>
-    <th   ><a href="/wiki/Split-horizon_DNS" title="Split-horizon DNS">split horizon</a>
+    <th   >split horizon
     </th></tr></thead>
     
 <tbody>
 <tr>
-    <th><a href="/wiki/F5_Networks" title="F5 Networks">BIG-IP DNS</a>
+    <th>BIG-IP DNS
     </th>
     <td style="background:#9F9;vertical-align:middle;text-align:center;" >Yes
     </td>
@@ -98,7 +98,7 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
     <td style="background:#9F9;vertical-align:middle;text-align:center;" >Yes
     </td></tr>
 <tr>
-    <th><a href="/wiki/BIND" title="BIND">BIND</a>
+    <th>BIND
     </th>
     <td style="background:#9F9;vertical-align:middle;text-align:center;" >Yes
     </td>
@@ -125,7 +125,7 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
     <td style="background:#9F9;vertical-align:middle;text-align:center;" >Yes
     </td></tr>
 <tr>
-    <th><a href="/wiki/PowerDNS" title="PowerDNS">PowerDNS</a>
+    <th>PowerDNS
     </th>
     <td style="background:#9F9;vertical-align:middle;text-align:center;" >Yes
     </td>
@@ -152,7 +152,7 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
     <td style="background:#FFB;vertical-align:middle;text-align:center;" >Partial
     </td></tr>
 <tr>
-    <th><a href="/wiki/Djbdns" title="Djbdns">djbdns</a>
+    <th>djbdns
     </th>
     <td style="background:#9F9;vertical-align:middle;text-align:center;" >Yes
     </td>
@@ -174,13 +174,13 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
     </td>
     <td style="background:#9F9;vertical-align:middle;text-align:center;" >Yes
     </td>
-    <td>command line and web (<a rel="nofollow" class="external text" href="http://vegadns.org/">VegaDNS</a> &amp; <a rel="nofollow" class="external text" href="http://www.nictool.com/">NicTool</a>)
+    <td>command line and web 
     </td>
     <td style="background:#9F9;vertical-align:middle;text-align:center;" >Yes
     </td></tr>
 
 <tr>
-    <th><a href="/wiki/Pdnsd" title="Pdnsd">pdnsd</a>
+    <th>pdnsd
     </th>
     <td style="background:#FFB;vertical-align:middle;text-align:center;" >Partial
     </td>
@@ -210,7 +210,7 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
 
 
 <tr>
-    <th><a href="/wiki/Dnsmasq" title="Dnsmasq">Dnsmasq</a>
+    <th>Dnsmasq
     </th>
     <td style="background:#FFB;vertical-align:middle;text-align:center;" >Partial
     </td>
@@ -238,7 +238,7 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
     </td></tr>
 
 <tr>
-    <th><a href="/wiki/Knot_DNS" title="Knot DNS">Knot DNS</a>
+    <th>Knot DNS
     </th>
     <td style="background:#9F9;vertical-align:middle;text-align:center;" >Yes
     </td>
