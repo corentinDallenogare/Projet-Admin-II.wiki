@@ -16,13 +16,13 @@ La plateforme BIG-IP est vendue par F5 Networks. Elle offre un serveur DNS en ta
 Il est le serveur DNS le plus utilisé sur Internet. Il s'agit d'un logiciel libre et est distribué avec la plupart des plates-formes Unix et Linux. 
 Différentes versions ont vu le jour. La dernière en date est BIND9
 
-3. Cisco Network Registrar
+3. Pdnsd
 
-Il s'agit d'un service faisant autorité et récursion. Il prend en charge le transfert de zone, la notification et mise à jour dinamique, le traitement des demandes ipv6 ainsi que l'autentification TSIG.
+Il s'agit d'un serveur DNS proxy de mise en cache. Il permet donc de stocker les enrgeistrement DNS sur un disque physique pour une conservation à long terme.  Il a été conçu pour les connexion internet lente, peu fiable ou indisponible. 
 
-4. CoreDNS
+4. PowerDNS
 
-Il s'agit du serveur recommandé pour Kurbernetes
+Il s'agit d'un programme écrit en C++ fonctionnant sous la plus part des plateformes Linux. Il propose un large choix de fonctionnalitées. 
 
 5. Dnsmasq 
 
@@ -38,6 +38,7 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
 			
 
 # Choix, descriptif précis et justification de la solution
+
 Suite à l'analyse des différentes possibilitées nous avons décidé d'utiliser Bind9. Le choix de cette solution c'est fait via différents critères. Tout d'abord, Bind9 est le serveur DNS le plus utilisé sur internet. Ensuite il s'agit d'un logiciel libre, ce qui nous permet de réduire les couts lié au développement du réseau. De plus, il est disponible sur la plupart des plates-formes Unix et Linux, ce qui permet un large choix de la platforme a utiliser. Enfin, la liste des fonctionnalitées de BIND est très complète, ce qui permet une évolution facile du système. 
 
 # Eléments de configuration
