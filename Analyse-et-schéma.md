@@ -6,4 +6,8 @@ Nous allons utiliser deux VPS différents
 ![schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/sch%C3%A9ma%201er%20jais.PNG)
 
 # Schéma du prototype
-Affichage et explication du schéma du prototype et de son adressage.
+
+Nous proposons 3 zones différentes : 
+La zone entreprise,
+La zone DMZ,
+La zone interne
