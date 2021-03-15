@@ -4,3 +4,6 @@ Explication de comment le réseau WoodyToys est mis en place sur le prototype : 
 
 Schéma du prototype
 Affichage et explication du schéma du prototype et de son adressage.
+
+![schéma réseau](https://www.casimages.com/i/210315014945495329.png.html)
+
