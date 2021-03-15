@@ -44,3 +44,7 @@ Discord permet de passer des appels privés mais aussi de créer des serveurs su
 4. WhatsApp
 
 WhatsApp est un peu le mélange entre Skype et Facebook Messenger, il a les mêmes fonctionnalités que ceux-ci et peut-être utilisé dans le domaine du privé comme dans le domaine du professionnel. Il y est aussi possible d'ajouter son numéro de téléphone et d'appeler des numéros extérieurs.
+
+## Choix, description justification de la solution
+
+Après l'analyse des solutions les plus connues utilisées en entreprise, nous trouvons que Skype est la meilleure solution. Ce logiciel a souvent fait ses preuves en entreprise, est facile d'utilisation et gratuit.
