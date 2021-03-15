@@ -29,3 +29,5 @@
 * [Sécurisation du service VoIP](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/S%C3%A9curisation-du-service-VoIP)
 
 # Prototype
+
+* [Analyse et schéma](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-et-sch%C3%A9ma/_edit)
