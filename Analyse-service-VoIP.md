@@ -1,4 +1,4 @@
-#Besoins techniques
+# Besoins techniques
 
 Le client a besoin que ses clients puissent le contacter via une adresse mail. Les employés doivent pouvoir communiquer entre eux à l'intérieur de l'entreprise mais aussi a l'extérieur.
 
