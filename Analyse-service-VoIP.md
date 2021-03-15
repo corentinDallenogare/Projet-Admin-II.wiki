@@ -50,3 +50,7 @@ WhatsApp est un peu le mélange entre Skype et Facebook Messenger, il a les mêm
 Après l'analyse des solutions les plus connues utilisées en entreprise, nous trouvons que Skype est la meilleure solution. Ce logiciel a souvent fait ses preuves en entreprise, est facile d'utilisation et gratuit.
 
 (VoIP SIP, Asterix, 3CX, Avaya, Linphone, Elastix, FreeSwitch, FreeBPX)
+https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/
+https://alternativeto.net/software/asterisk/
+https://www.voip-info.org/asterisk-alternatives/
+https://www.g2.com/products/asterisk/competitors/alternatives
