@@ -5,13 +5,23 @@ Apparemment gérer par l'outil ERP Web.
 Le service WEB contient 3 sites web dont un portail web public qui présente les articles (www.woodytoys.be), un site web de vente en ligne réservé aux revendeurs (b2b.woodytoys.be) et le site de l'ERP.
 Le site "vitrine" sera un site statique (HTML/CSS) les deux autres points de ventes seront implémenté en dynamique (PHP/ MySQL) .
 
+## Identification et comparaison des solutions possibles
+
+Ici le choix se fait surtout sur le logiciel de serveur web qu'on utiliserait. 
+Dans ce domaine le leader est **Apache** et permet une très grande adaptabilité à n'importe quel projet en plus d'être open-source.
+
 ## Choix, description et justification de la solution
 
 Nous avons 3 VPS disponible pour héberger les serveurs. Nous pouvons donc séparer le site statique et  les sites dynamique sur plusieurs VPS.
 Les serveurs seront donc héberger sur nos VPS, 2 dynamique sur le premier VPS et le statique sur le deuxième VPS. Ce qui vas permettre d'optimiser les performance et ainsi séparer les deux type de programmation.
+Pour le serveur web, nous allons nous diriger vers Apache pour des raisons de fonctionnabilités et de praticité.
+Apache étant le leader comporte une documentation très complète en plus d'être très performant.
+Pour **l'interpréteur PHP**, nous allons simplement utiliser un module plug-in PHP pouvant être directement intégré à Apache pour permettre la lecture des pages PHP.
+Ainsi pour la base de donnée nous allons nous diriger vers **MySQL** car la combinaison des trois logiciel est la plus performante du marché pour les sites web.
+
 
 ## Eléments configuration 
 
-
+* Installation de apache, php et mysql 
 
 
