@@ -43,3 +43,4 @@ Discord permet de passer des appels privés mais aussi de créer des serveurs su
 
 4. WhatsApp
 
+WhatsApp est un peu le mélange entre Skype et Facebook Messenger, il a les mêmes fonctionnalités que ceux-ci et peut-être utilisé dans le domaine du privé comme dans le domaine du professionnel. Il y est aussi possible d'ajouter son numéro de téléphone et d'appeler des numéros extérieurs.
