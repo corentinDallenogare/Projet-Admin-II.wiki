@@ -263,7 +263,16 @@ Suite à l'analyse des différentes possibilitées nous avons décidé d'utilise
 Pour installer et configurer Bind9 , voici les étapes qu'il faudra suivre :
 
  1. Installer Bind 9
- 2. Créer un container Docker
+ 2. Configurer BIND en tant que SOA : 
+* Modifier les fichiers de configuration afin qu'il écoute sur la bonne interface et qu'il utilise la récursion (named.conf)
+* Créer le fichier de zone: 
+
+      > * Y indiquer les différents ressources record (Mail, VoIP, NS, Web public)
+*  Indiquer au résolveur qu'il peut forwarder les requêtes concernant cette zone
+
+
+
+
  3. Configurer le fichier de zone. Y mettre les différents Ressources Record (mail, NS, VoIP, site)
 
 
