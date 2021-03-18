@@ -11,3 +11,7 @@ Nous proposons 3 zones différentes :
 La zone entreprise,
 La zone DMZ,
 La zone interne
+
+web : 443 
+db : 3306
+dns 53
