@@ -11,12 +11,13 @@ Le site "vitrine" sera un site statique (HTML/CSS) les deux autres points de ven
 * Mettre en place un serveur web
 * Mettre en place d'une application pour afficher les pages PHP
 * Mettre en place les deux sites b2b.woodytoys.be & www.woodytoys.be
+* Mettre en place des serveurs locaux pour les sites web statique et dynamique
 
 ## Identification et comparaison des solutions possibles
 
 Ici le choix se fait surtout sur le logiciel de serveur web qu'on utiliserait. 
 Dans ce domaine le leader est **Apache** et permet une très grande adaptabilité à n'importe quel projet en plus d'être open-source avec une documentation très complète.
-En plus de cela apache permet d'utiliser des module pour l'interpreteur PHP 
+En plus de cela apache permet d'utiliser des module pour l'interpréteur PHP 
 
 ## Choix, description et justification de la solution
 
