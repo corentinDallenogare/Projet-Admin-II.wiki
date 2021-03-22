@@ -249,10 +249,10 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
 * Secondary mode : Il y a un serveur secondaire contenant une copie en lecture seule du fichier de zone, celle ci contient les enregistrements DNS.
 * Caching : stockent les résultats des requêtes DNS pendant une période déterminée dans la configuration
 * DNSSEC : c'est une suite de spécifications IETF permettant de sécuriser certains types d'informations fournies par le système de noms de domaine.
-* TSIG : C'est un protocole de mise en réseau informatique.
+* TSIG : C'est un protocole de mise en réseau informatique. (a retirer)
 * Ipv6 : C'est la version la plus récente du protocole Internet (IP).
 * Wildcard : C'est un enregistrement dans une zone DNS qui correspond aux demandes de noms de domaine inexistants.
-* Split-horizon : C'est la fonction DNS d'un serveur.
+* Split-horizon : C'est la fonction DNS d'un serveur. (a détailler) 
 
 
 # Choix, description justification de la solution
