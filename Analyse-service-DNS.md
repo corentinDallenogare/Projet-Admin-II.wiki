@@ -268,7 +268,7 @@ Pour installer et configurer Bind9 , voici les étapes qu'il faudra suivre :
 * Modifier les fichiers de configuration afin qu'il écoute sur la bonne interface et qu'il utilise la récursion (named.conf)
 * Créer le fichier de zone: 
 
-      > * Y indiquer les différents ressources record (Mail, VoIP, NS, Web public)
+      > Y indiquer les différents ressources record (Mail, VoIP, NS, Web public)
 *  Indiquer au résolveur qu'il peut forwarder les requêtes concernant cette zone
 
 * Créer le fichier de zone reverse
