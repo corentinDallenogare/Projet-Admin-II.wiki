@@ -41,18 +41,145 @@ Asterisk est un autocommutateur téléphonique privé open source pour systèmes
 
 10. Kamailio:
 
-
+`<div class="table-wrap  reveal_indicator-right"><div class="table-scrollwrap"><table style="height: 302px;" width="316">
+<tbody>
+<tr>
+<td></td>
+<td>Asterisk</td>
+<td>SIP Foundry</td>
+<td>Elastix</td>
+<td>FreeSWITCH</td>
+<td>OpenPBX</td>
+<td>PBXInAFlash</td>
+<td>FreePBX</td>
+<td>OpenSIPs</td>
+<td>Kamailio</td>
+<td>3CX</td>
+</tr>
+<tr>
+<td>Free To Use</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes (Advanced available for purchase)</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Web-based GUI/Config</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No (Third-party add-ons)</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No (Third-party add-ons)</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Video Support</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>IM/Chat</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Presence</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Auto Attendant/IVR</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Integration Support</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Mobile Apps</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>WebRTC Support</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table></div><div class="table-scroll_indicator direction-right"></div><div class="table-scroll_indicator direction-left"></div></div>`
 
 
 ## Choix, description justification de la solution
 
 
-
-(VoIP SIP, Asterisk, 3CX, Avaya, Linphone, Elastix, FreeSwitch, FreeBPX)
-https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/
-https://alternativeto.net/software/asterisk/
-https://www.voip-info.org/asterisk-alternatives/
-https://www.g2.com/products/asterisk/competitors/alternatives
 
 Sources : https://open-source-guide.com/Solutions/Infrastructure/Voip-telephonie/Asterisk
 https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/
