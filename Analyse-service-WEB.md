@@ -8,7 +8,7 @@ Le site "vitrine" sera un site statique (HTML/CSS) les deux autres points de ven
 ## Eléments techniques
 
 * Mettre en place une base de donnée
-* Mettre en place un serveur web
+* Mettre en place un logiciel de serveur web
 * Mettre en place d'une application pour afficher les pages PHP
 * Mettre en place les deux sites b2b.woodytoys.be & www.woodytoys.be
 * Mettre en place des serveurs locaux pour les sites web statique et dynamique
