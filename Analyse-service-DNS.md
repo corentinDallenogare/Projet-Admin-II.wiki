@@ -264,7 +264,7 @@ Enfin, la liste des fonctionnalitées de BIND est très complète, cela permet d
 Pour installer et configurer Bind9 , voici les étapes qu'il faudra suivre :
 
  1. Installer Bind 9
- 2. Configurer BIND en tant que SOA : 
+ 2. Configurer BIND en tant que SOA interne: 
 * Modifier les fichiers de configuration afin qu'il écoute sur la bonne interface et qu'il utilise la récursion (named.conf)
 * Créer le fichier de zone: 
 
