@@ -15,7 +15,7 @@ Le site "vitrine" sera un site statique (HTML/CSS) les deux autres points de ven
 ## Identification et comparaison des solutions possibles
 
 Ici le choix se fait surtout sur le logiciel de serveur web qu'on utiliserait. 
-Dans ce domaine le leader est **Apache** et permet une très grande adaptabilité à n'importe quel projet en plus d'être open-source.
+Dans ce domaine le leader est **Apache** et permet une très grande adaptabilité à n'importe quel projet en plus d'être open-source avec une documentation très complète.
 
 ## Choix, description et justification de la solution
 
