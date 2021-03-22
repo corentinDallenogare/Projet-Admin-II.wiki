@@ -37,6 +37,13 @@ La dernière version, Axigen 10.3.2, ajoute de nouvelles couches de sécurité t
 Zentyal avait l'habitude d'implémenter les protocoles de Microsoft Exchange Server au dessus de composants open source standards (tels que Dovecot, Postfix, Samba, etc.) afin de fournir une compatibilité native avec les clients Microsoft Outlook. Depuis la version 5, Zentyal a abandonné la compatibilité native avec Microsoft Outlook utilisant le protocole MAPI via OpenChange, en raison de problèmes non spécifiés[7] Le projet OpenChange a été abandonné en décembre 2015.
 Les protocoles de messagerie et de groupware supportés par Zentyal sont ActiveSync, SMTP, POP, IMAP, CalDAV, CardDAV et Active Directory.
 Zentyal est distribué en deux packages : Zentyal Server pour les PME et Zentyal Cloud pour les hébergeurs. Zentyal Server a une édition de développement qui est librement téléchargeable et son code source est disponible sous les termes de la licence publique générale GNU.
+
+### Postfix
+
+> Postfix est un serveur de messagerie électronique et un logiciel libre développé par Wietse Venema et plusieurs contributeurs. Il se charge de la livraison de courriers électroniques (courriels) et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail.
+Postfix permet de gérer presque tous les cas d'une utilisation professionnelle. Utilisé avec les expressions rationnelles dans un fichier junk et une liste publique anti-spam, il permet d'éviter bon nombre de spams sans même devoir scanner les contenus de message.
+On trouve quelques howtos sur le site officiel de Postfix. Afin d'optimiser l'analyse de courriels, Postfix permet de déléguer la gestion de ceux-ci à un processus externe, qui se chargera de déterminer si le courriel est accepté ou refusé (très utile dans les systèmes anti-pourriel).
+
 ***
 ## Comparatif des solutions proposées
 <table role="table">
@@ -118,6 +125,7 @@ Zentyal est distribué en deux packages : Zentyal Server pour les PME et Zentyal
 		<td>Intégrée et optimisée pour les e-mails et les logiciels de groupes</td>
 		<td>oui</td>
 		<td>oui</td>
+                <td>oui</td>
                 <td>oui</td>
 	</tr>
 	<tr>
