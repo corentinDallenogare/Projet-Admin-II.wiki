@@ -16,12 +16,15 @@ Le client a besoin que ses postes de travail aient un acces aux services interne
 Les besoin du service interne sont différents mais le choix reste applicable car BIND propose diverses fonctionnalitées. En effet, suite à l'analyse des différentes possibilitées nous avons décidé d'utiliser Bind9. Le choix de cette solution c'est fait via différents critères. Tout d'abord, Bind9 est le serveur DNS le plus utilisé sur internet. Ensuite il s'agit d'un logiciel libre, ce qui nous permet de réduire les couts lié au développement du réseau. De plus, il est disponible sur la plupart des plates-formes Unix et Linux, ce qui permet un large choix de la platforme a utiliser. Depuis BIND 9, la sécuritée a été revue, ce qui est un point positif dans une entreprise. Enfin, la liste des fonctionnalitées de BIND est très complète, cela permet d'avoir un seul système pour les différentes fonctionnalitées a implimenter, tel que le SOA et le résolveur. Bind fournit egalement différents outils facilitant la gestion d’un name serveur tel que nslookup ou dig.
 
 # Eléments de configuration
-Pour installer la solution, voici les étapes qu'il faudra suivre :
+Pour installer et configurer Bind9 , voici les étapes qu'il faudra suivre :
 
- Installer les disques durs dans les slots prévus.
- Connecter le NAS au réseau local et le démarrer. Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation.
- Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
- ...
- ...
+ 1. Installer Bind 9
+ 2. Configurer BIND en tant que resolver: 
+* Configurer named.conf.options, qui contient les options générales du serveurs 
+
+ 3. Configurer BIND en tant que SOA interne : 
+* Configurer named.conf.options, qui contient les options générales du serveurs 
+* Ajouter notre zone dns
+* Créé le fichier de résolution reverse
 
 
