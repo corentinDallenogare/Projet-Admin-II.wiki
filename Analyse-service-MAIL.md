@@ -126,7 +126,6 @@ On trouve quelques howtos sur le site officiel de Postfix. Afin d'optimiser l'an
 		<td>oui</td>
 		<td>oui</td>
                 <td>oui</td>
-                <td>oui</td>
 	</tr>
 	<tr>
 		<th>IPv6</th>
@@ -134,6 +133,7 @@ On trouve quelques howtos sur le site officiel de Postfix. Afin d'optimiser l'an
 		<td>oui</td>
 		<td>Non</td>
 		<td>oui</td>
+                <td>oui</td>
 	</tr>
 	<tr>
 		<th>Support/documentation</th>
@@ -157,15 +157,16 @@ On trouve quelques howtos sur le site officiel de Postfix. Afin d'optimiser l'an
 ***
 ## Choix, description et justification de la solution
 
-Nous avons décidé de prendre Axigen pour servir de serveur mail. Nous l'avons choisi principalement car il dispose d'une très bonne documentation et un très bon suivi logiciel de leurs équipe. 
-Ce serveur web permet l'utilsation des protocoles imap, pop , ..
-Il peut être développé sur windows et linux, ce qui est très pratique.
-Le service est gratuit 60 jours puis il est payant. C'est une licence à vie pas très cher pour la qualité du service.
+Nous avons choisi **Postfix ** car il possède une énorme documentation et il est gratuit à vie (liscence IBM). L'implémentation de ce serveur web est rendue plus facile grâce à sa documentation ainsi qu'a l'énorme communauté utilisant postfix. Postfix permet aussi une forte sécurisation des mails ce qui est très important dans n'importe quel entreprise.
+L'utilisation de Postfix requiert l'utilisation d'un autre serveur mail pour les protocoles IMAP et POP, j'ai choisi d'utiliser Dovecot qui est le meilleur choix pour fonctionné avec postFix.
+Il est open-source (gratuit), complet et facile à mettre en place.
+
 ***
 ## Etape de configuration 
 
-* Installer Axigen et l’implémenter (en tant que serveur SMTP, POP et IMAP)
+* Installer Postfix et l’implémenter (en tant que serveur SMTP, POP et IMAP)
 * Implémenter et configurer un webmail (pour pour gérer l'accès aux mails de l'extérieur)
+* Installer Dovecot et l'implémenter
 * Chaque employé doit possèder une adresse mail
 * Créer l'adresse 'contact@wtX.ephec.be'
 * Rediriger les mails depuis contact@woodytoys.be vers b2b@woodytoys.be
@@ -173,6 +174,8 @@ Le service est gratuit 60 jours puis il est payant. C'est une licence à vie pas
 * Possibilité d'envoyer un mail depuis une adresse de l'entreprise vers l'extérieur ,  depuis n'importe quelle adresse vers une adresse de l'entreprise et entre personnes de l'entreprise
 * Le service mail fonctionne également en IPv6
 * Préciser le MX dans le SOA externe
+* configurer le serveur mail pour que les boites mails soient consultable (depuis le fichier serveur, dans l'entreprise et en déplacement)
+* Configurer le serveur mail afin qu'il soit possible d'envoyer un mail (depuis le fichier serveur, dans l'entreprise et en déplacement)
 * Dans le firewall, préciser un port forward afin de rediriger l'accès aux mails vers le servermail !
 
 
