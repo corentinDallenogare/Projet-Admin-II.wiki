@@ -274,6 +274,7 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
 # Choix, description justification de la solution
 
 Suite à l'analyse des différentes possibilitées nous avons décidé d'utiliser Bind9. Afin de répondre a notre besoin de resolver interne
+Les besoin sont différents mais le choix reste applicable car BIND propose diverses fonctionnalitées
 
 # Eléments de configuration
 Pour installer la solution, voici les étapes qu'il faudra suivre :
