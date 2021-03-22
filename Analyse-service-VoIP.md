@@ -17,10 +17,11 @@ Asterisk est un autocommutateur téléphonique privé open source pour systèmes
 
 3CX est un PBX IP à normes ouvertes basé sur logiciel qui offre des communications unifiées complètes, prêtes à l'emploi. Il peut être exécuté sur Windows, Linux et smartphones.
 
-3. Avaya:
+3. SIP Foundry:
 
 
-4. Linphone:
+
+4. OpenBPX:
 
 
 5. Elastix:
@@ -30,6 +31,17 @@ Asterisk est un autocommutateur téléphonique privé open source pour systèmes
 
 
 7. FreeBPX:
+
+
+8. PBXInAFlash:
+
+
+9. OpenSIPs:
+
+
+10. Kamailio:
+
+
 
 
 ## Choix, description justification de la solution
