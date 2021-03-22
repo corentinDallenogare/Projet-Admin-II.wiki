@@ -5,6 +5,13 @@ Apparemment gérer par l'outil ERP Web.
 Le service WEB contient 3 sites web dont un portail web public qui présente les articles (www.woodytoys.be), un site web de vente en ligne réservé aux revendeurs (b2b.woodytoys.be) et le site de l'ERP.
 Le site "vitrine" sera un site statique (HTML/CSS) les deux autres points de ventes seront implémenté en dynamique (PHP/ MySQL) .
 
+## Eléments techniques
+
+* Mettre en place une base de donnée
+* Mettre en place un serveur web
+* Mettre en place d'une application pour afficher les pages PHP
+* Mettre en place les deux sites b2b.woodytoys.be & www.woodytoys.be
+
 ## Identification et comparaison des solutions possibles
 
 Ici le choix se fait surtout sur le logiciel de serveur web qu'on utiliserait. 
