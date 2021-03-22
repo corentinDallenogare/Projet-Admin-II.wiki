@@ -11,7 +11,7 @@ directement, les appels devant transiter préalablement par la secrétaire. Les 
 
 1. Asterisk:
 
-Asterisk est un autocommutateur téléphonique privé open source pour systèmes UNIX. Il est la solution VoIP la plus courante en entreprise et est utilisé depuis 1999. Il permet, entre autres, la messagerie vocale, les files d'attente, les agents d'appels, les musiques d'attente, les mises en garde d'appels et la distribution des appels.
+Asterisk est un autocommutateur téléphonique privé open source pour systèmes UNIX. Il est l'étalon-or des VoIP et dispose d'énormément de fonctionnalités très utiles en entreprise.
 
 2. 3CX:
 
@@ -95,6 +95,8 @@ FreePBX est une application Web basée sur Asterisk. Ce qui différencie FreePBX
 
 
 ## Choix, description justification de la solution
+
+Après avoir parcouru les solutions VoIP les plus classiques, nous avons choisi d'utiliser Asterisk car c'est la plate-forme de téléphonie open source la plus répendue et permet une liste massive de fonctionnalités qui ne fait qu'augmenter avec le temps. Asterisk fournit à la fois des fonctionnalités PBX classiques et des fonctionnalités avancées telles que l'enregistrement des appels, le transfert des appels, la surveillance des appels, la mise en attente des appels, le blocage de l'identité des appelants, des listes noires, l'authentification et des ponts de conférence. Les autres fonctionnalités offertes par Asterisk incluent une messagerie SMS, la liaison, le transcodage, la conversion de synthèse vocale, un serveur vocal interactif, la logique d'extension flexible et la recherche sur haut-parleur. Asterisk permet notamment de faire des passerelles VoIP, des systèmes téléphoniques, des serveurs de messagerie vocale, des ponts de conférence et des serveurs SVI. Donc après analyse de cette plate-forme, tout ce qui est demandé par le client au niveau du VoIP est faisable avec Asterisk.
 
 
 
