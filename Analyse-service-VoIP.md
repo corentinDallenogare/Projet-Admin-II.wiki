@@ -17,55 +17,27 @@ Asterisk est un autocommutateur téléphonique privé open source pour systèmes
 
 3CX est un PBX IP à normes ouvertes basé sur logiciel qui offre des communications unifiées complètes, prêtes à l'emploi. Il peut être exécuté sur Windows, Linux et smartphones.
 
-3. SIP Foundry:
+3. Elastix:
 
+Elastix est basé sur la plate-forme Asterisk et propose un logiciel de serveur de communications unifiées open source comprenant un PBX IP, une messagerie électronique, une messagerie instantanée, une télécopie et même des fonctionnalités de collaboration.
 
+4. FreeBPX:
 
-4. OpenBPX:
-
-
-5. Elastix:
-
-
-6. FreeSwitch:
-
-
-7. FreeBPX:
-
-
-8. PBXInAFlash:
-
-
-9. OpenSIPs:
-
-
-10. Kamailio:
+FreePBX est une application Web basée sur Asterisk. Ce qui différencie FreePBX, c'est qu'il simplifie la configuration d'Asterisk avec des fonctionnalités préprogrammées. L'interface conviviale facilite la modification du système et offre plus ou moins un PBX entièrement fonctionnel prêt à l'emploi.
 
 `<div class="table-wrap  reveal_indicator-right"><div class="table-scrollwrap"><table style="height: 302px;" width="316">
 <tbody>
 <tr>
 <td></td>
 <td>Asterisk</td>
-<td>SIP Foundry</td>
 <td>Elastix</td>
-<td>FreeSWITCH</td>
-<td>OpenPBX</td>
-<td>PBXInAFlash</td>
 <td>FreePBX</td>
-<td>OpenSIPs</td>
-<td>Kamailio</td>
 <td>3CX</td>
 </tr>
 <tr>
 <td>Free To Use</td>
 <td>Yes</td>
-<td>Yes</td>
 <td>No</td>
-<td>Yes</td>
-<td>Yes (Advanced available for purchase)</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
 <td>Yes</td>
 <td>Yes</td>
 </tr>
@@ -74,22 +46,10 @@ Asterisk est un autocommutateur téléphonique privé open source pour systèmes
 <td>Yes</td>
 <td>Yes</td>
 <td>Yes</td>
-<td>No (Third-party add-ons)</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>No</td>
-<td>No (Third-party add-ons)</td>
 <td>Yes</td>
 </tr>
 <tr>
 <td>Video Support</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>No</td>
-<td>No</td>
 <td>Yes</td>
 <td>Yes</td>
 <td>Yes</td>
@@ -101,21 +61,9 @@ Asterisk est un autocommutateur téléphonique privé open source pour systèmes
 <td>Yes</td>
 <td>Yes</td>
 <td>Yes</td>
-<td>No</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>Presence</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>No</td>
-<td>No</td>
 <td>Yes</td>
 <td>Yes</td>
 <td>Yes</td>
@@ -127,12 +75,6 @@ Asterisk est un autocommutateur téléphonique privé open source pour systèmes
 <td>Yes</td>
 <td>Yes</td>
 <td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>No</td>
-<td>No</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>Integration Support</td>
@@ -140,36 +82,11 @@ Asterisk est un autocommutateur téléphonique privé open source pour systèmes
 <td>Yes</td>
 <td>Yes</td>
 <td>Yes</td>
-<td>No</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>No</td>
-<td>Yes</td>
-<td>Yes</td>
 </tr>
 <tr>
 <td>Mobile Apps</td>
 <td>Yes</td>
 <td>Yes</td>
-<td>Yes</td>
-<td>No</td>
-<td>No</td>
-<td>No</td>
-<td>Yes</td>
-<td>No</td>
-<td>No</td>
-<td>Yes</td>
-</tr>
-<tr>
-<td>WebRTC Support</td>
-<td>Yes</td>
-<td>No</td>
-<td>Yes</td>
-<td>Yes</td>
-<td>No</td>
-<td>No</td>
-<td>Yes</td>
-<td>No</td>
 <td>Yes</td>
 <td>Yes</td>
 </tr>
