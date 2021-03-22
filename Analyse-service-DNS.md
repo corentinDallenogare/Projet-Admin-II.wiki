@@ -1,6 +1,6 @@
 # Besoins techniques
 
-Le client a besoin que ses postes de travail aient un acces interne et externe. Le client dispose de deux sites web différents. Un pour les revendeurs de produits de l'entreprise, et un pour les client de l'entreprise. Le nom de domaine des deux sites est différent. Afin d'arriver à cette solution, le client a besoin d'un serveur DNS faisant autorité sur le domaine. Le client ne souhaite pas passer par un fournisseur de service DNS. 
+Le client a besoin que ses postes de travail aient un acces interne et externe.  Le client dispose de deux sites web différents. Un pour les revendeurs de produits de l'entreprise, et un pour les client de l'entreprise. Le nom de domaine des deux sites est différent. Afin d'arriver à cette solution, le client a besoin d'un serveur DNS faisant autorité sur le domaine. Le client ne souhaite pas passer par un fournisseur de service DNS. 
 
 # Identification et comparaison des solutions possibles
 
@@ -257,7 +257,8 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
 
 # Choix, description justification de la solution
 
-Suite à l'analyse des différentes possibilitées nous avons décidé d'utiliser Bind9. Le choix de cette solution c'est fait via différents critères. Tout d'abord, Bind9 est le serveur DNS le plus utilisé sur internet. Ensuite il s'agit d'un logiciel libre, ce qui nous permet de réduire les couts lié au développement du réseau. De plus, il est disponible sur la plupart des plates-formes Unix et Linux, ce qui permet un large choix de la platforme a utiliser. Enfin, la liste des fonctionnalitées de BIND est très complète, cela permet d'avoir un seul système pour les différentes fonctionnalitées a implimenter, tel que le SOA et le résolveur. 
+Suite à l'analyse des différentes possibilitées nous avons décidé d'utiliser Bind9. Le choix de cette solution c'est fait via différents critères. Tout d'abord, Bind9 est le serveur DNS le plus utilisé sur internet. Ensuite il s'agit d'un logiciel libre, ce qui nous permet de réduire les couts lié au développement du réseau. De plus, il est disponible sur la plupart des plates-formes Unix et Linux, ce qui permet un large choix de la platforme a utiliser. Depuis BIND 9, la sécuritée a été revue, ce qui est un point positif dans une entreprise. 
+Enfin, la liste des fonctionnalitées de BIND est très complète, cela permet d'avoir un seul système pour les différentes fonctionnalitées a implimenter, tel que le SOA et le résolveur. Bind fournit egalement différents outils facilitant la gestion d’un name serveur tel que nslookup ou dig.
 
 # Eléments de configuration
 Pour installer et configurer Bind9 , voici les étapes qu'il faudra suivre :
@@ -270,9 +271,8 @@ Pour installer et configurer Bind9 , voici les étapes qu'il faudra suivre :
       > * Y indiquer les différents ressources record (Mail, VoIP, NS, Web public)
 *  Indiquer au résolveur qu'il peut forwarder les requêtes concernant cette zone
 
+* Créer le fichier de zone reverse
 
-
-
- 3. Configurer le fichier de zone. Y mettre les différents Ressources Record (mail, NS, VoIP, site)
+* Configurer la délégation de la zone parent
 
 
