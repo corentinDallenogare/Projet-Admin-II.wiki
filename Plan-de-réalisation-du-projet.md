@@ -21,3 +21,7 @@ Afin de nous aider dans le développement du projet, Voici notre plan de réalis
 | Sécurisation Réseau Interne | 16/05 | Maxime | Non |
 | Sécurisation DNS | 16/05 |  Maxime| Non |
 | Sécurisation MAIL | 16/05 | Corentin | Non |
+
+/!\ mettre web avant le mail 
+identifier les moments ou on fait une démonstration
+si présenter une config = faire une démo (tout fonctionne, tout est anticipé)
