@@ -252,7 +252,7 @@ Il s'agit d'un logiciel libre faisant uniquement authoritée. Il prend en charge
 * TSIG : C'est un protocole de mise en réseau informatique. (a retirer)
 * Ipv6 : C'est la version la plus récente du protocole Internet (IP).
 * Wildcard : C'est un enregistrement dans une zone DNS qui correspond aux demandes de noms de domaine inexistants.
-* Split-horizon : C'est la fonction DNS d'un serveur. (a détailler) 
+* Split-horizon : C'est la fonction DNS d'un serveur.  Elle fourni un mécanisme de gestion de la sécurité et de la confidentialité par séparation logique ou physique des informations DNS.
 
 
 # Choix, description justification de la solution
