@@ -20,11 +20,13 @@ Pour installer et configurer Bind9 , voici les étapes qu'il faudra suivre :
 
  1. Installer Bind 9
  2. Configurer BIND en tant que resolver: 
-* Configurer named.conf.options, qui contient les options générales du serveurs 
+* Configurer named.conf, qui contient les options générales du serveurs 
+*créer le fichier de zone ainsi que sa zone reverse
 
  3. Configurer BIND en tant que SOA interne : 
 * Configurer named.conf.options, qui contient les options générales du serveurs 
-* Ajouter notre zone dns
-* Créé le fichier de résolution reverse
+* Ajouter notre zone dns dans le répertoir master
+* Ajouter notre zone reverse dns dans le répertoir master
+* Indiquer les deux fichiers de zones dans le fichier de configuration
 
 
