@@ -2,8 +2,8 @@ Afin de nous aider dans le développement du projet, Voici notre plan de réalis
 
 | étape/service  | échéance | Réalisé par | Terminé | 
 | ------------- | ------------- | ------------- | ------------- |
-| Configuration DNS | 12/04 | Corentin | Non |
-| Analyse Réseau Interne | 12/04 | Corentin | Non |
+| Configuration DNS | 12/04 | Corentin | oui |
+| Analyse Réseau Interne | 12/04 | Corentin | oui |
 | Configuration MAIL | 12/04 | Alexandre | Non |
 | Analyse Service WEB | 12/04 | Alexandre | Non |
 | Analyse Service VOIP | ?/04 | Maxime | Non |
