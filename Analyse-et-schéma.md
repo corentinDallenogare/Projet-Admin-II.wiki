@@ -12,6 +12,7 @@ La zone entreprise,
 La zone DMZ,
 La zone interne
 
-web : 443 
+web : 80 et 443
 db : 3306
-dns 53
+dns : 53
+voip : 5060
