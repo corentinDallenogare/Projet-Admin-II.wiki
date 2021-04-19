@@ -4,6 +4,8 @@ Voici mon plan de réalisation :
 | ------------- | -------------  | ------------- |
 | Configuration Service Interne | 12/04  | en partie |
 | Analyse Réseau Interne | 12/04  | oui |
+| Présentation analyse prototype | 19/04 | Non |
+| Présentation analyse Réseau interne | 19/04 | Non |
 | Configuration WEB | 26/04  | Non |
 | Documentation DNS | 26/04  | Non | => Corentin a commencé
 | Présentation Service interne | 26/04 | Non |
