@@ -26,6 +26,9 @@ Il s'agit de la Zone représentant les pièces physique de l'entreprise. Chaques
 L'adresse IP englobant toute cette zone est la suivante :  192.168.0.0/16
 
 Les sous réseaux sont représentés comme ci : 
+| Pièce Comptabilitée | 192.168.1.0/24  |
+ 
+| Pièce Direction | 192.168.2.0/24  |
 * Pièce Comptabilitée : 192.168.1.0/24
 * Pièce Direction : 192.168.2.0/24
 * Pièce  Secrétariat : 192.168.3.0/24
