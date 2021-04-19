@@ -2,8 +2,10 @@ Voici mon plan de réalisation :
 
 | étape/service  | échéance  | Terminé | 
 | ------------- | -------------  | ------------- |
-| Configuration Service Interne | 12/04  | en partie |
+| Analyse DNS | /  | oui |
+| Analyse Prototype | 12/04  | oui |
 | Analyse Réseau Interne | 12/04  | oui |
+| Configuration Service Interne | 12/04  | en partie |
 | Présentation analyse prototype | 19/04 | Non |
 | Présentation analyse Réseau interne | 19/04 | Non |
 | Configuration WEB | 26/04  | Non |
@@ -15,5 +17,5 @@ Voici mon plan de réalisation :
 | Sécurisation MAIL | 16/05  | Non |
 
 
-A ce jour (19/04), j'ai bian avancé dans la configuration du service interne. Celui-ci est presque fini. 
+A ce jour (19/04), j'ai bien avancé dans la configuration du service interne. Celui-ci est presque fini. 
 J'ai également déjà réfléchi a implémenter le dns interne ainsi que le fonctionnement du web.
