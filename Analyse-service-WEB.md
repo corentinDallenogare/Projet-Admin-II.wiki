@@ -32,5 +32,6 @@ Ainsi pour la base de donnée nous allons nous diriger vers **MySQL** car la com
 ## Eléments configuration 
 
 * Installation de apache, php et mysql 
+* configuration en web
 
 
