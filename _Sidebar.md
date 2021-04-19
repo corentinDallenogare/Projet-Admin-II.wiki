@@ -34,4 +34,5 @@
 
 # Plan de réalisation du projet 
 
-[plan de réalisation](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Plan-de-r%C3%A9alisation-du-projet)
+* [plan de réalisation](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Plan-de-r%C3%A9alisation-du-projet)
+* [Plan de Corentin](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Plan-de-Corentin)
