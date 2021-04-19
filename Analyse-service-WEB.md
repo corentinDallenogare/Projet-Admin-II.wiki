@@ -33,5 +33,6 @@ Ainsi pour la base de donnée nous allons nous diriger vers **MySQL** car la com
 
 * Installation de apache, php et mysql 
 * configuration en web
+* ajout de configuration docker
 
 
