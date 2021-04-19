@@ -8,8 +8,8 @@ Afin de nous aider dans le développement du projet, Voici notre plan de réalis
 | Analyse Service WEB | 12/04 | Alexandre | Non |
 | Analyse Service VOIP | ?/04 | Maxime | Non |
 | Configuration VOIP | ?/04 | Maxime | Non |
-| Analyse Prototype | ?/04 | Maxime | Non |
-| Configuration Réseau interne | 26/04 | Alexandre | Non |
+| Analyse Prototype | ?/04 | Maxime | Non | => fait par corentin
+| Configuration Réseau interne | 26/04 | corentin | Non |
 | Configuration WEB | 26/04 | Corentin | Non |
 | Documentation DNS | 26/04 | Maxime | Non |
 | Documentation WEB | 9/05 | Maxime | Non |
