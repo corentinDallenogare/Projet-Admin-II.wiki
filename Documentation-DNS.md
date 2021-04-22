@@ -18,6 +18,11 @@ Vous pouvez retrouver l'analyse complète de ce service [à l'adresse suivante](
 ## l1-6.ephecti.be
 Il s'agit du fichier de zone du soa externe. Il contient les informations nécéssaire au fonctionnement du serveur DNS de notre entreprise. 
 Dans ce fichier, on y déclare les différents ressources records liés aux différents services de notre dmz ainsi que les différentes informations utilisées pour la délégation.
+Afin de rajouter un nouveau resource record, nous l'indicons comme ceci dans le fichier : 
+
+     mail           IN        A       135.125.101.227
+Il faut indiquer le nom du service, le type d'adresse ainsi que l'adresse ip de notre machine effectuant la résolution DNS.
+Après modification, un redémarrage du service DNS est nécéssaire
 
 ## Dockerfile
 Ce fichier permet la déclaration de notre conteneur docker. Il va permettre de choisir l'image utiliser ainsi que les applications à installer. 
@@ -44,4 +49,18 @@ Pour se faire, nous effectuons la déclaration suivante :
             allow-update { key rndc-key; };     
     };  
 Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le type de la zone. 
+
+# Maintenance
+
+Si le service ne fonctionne pas correctment, différentes possibilitées s'offfrent à vous. 
+* Aller regarder les fichiers de log : 
+     Vous pouvez les retrouver au chemin suivant : "/var/log". Afin d'afficher le contenu du fichier, utilisez la commande "cat"
+* Effectuer un ping afin de voir si l'hote est joignable
+* Utiliser l'outil "dig" afin de voir si vous reçevez une réponse du SOA
+
+# Aide à la configuration 
+
+Pour vous aider dans la configuration des fichiers. Vous pouvez utiliser différentes commandes : 
+* named-checkzone nomDeZone nomDeZone : cela va vous permettre de vous indiquer si votre fichier de zone est valable
+* named-checkconf nomDuFichierDeConfiguration : cela va vous permettre de vous indiquer si votre fichier de configuration est valable
 
