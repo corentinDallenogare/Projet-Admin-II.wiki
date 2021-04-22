@@ -75,10 +75,15 @@ Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le typ
 
 # Maintenance
 
-Afin de mettre à jour le système, utilisez les commandes suivantes : 
+### Afin de mettre à jour le système, utilisez la commande suivante : 
+       sudo apt-get update && sudo apt-get upgrade -y
+
+### Afin de rajouter un poste utilisateurs, rajoutez une ligne comme décrit dans la section[l1-6.ephecti.be](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-DNS#l1-6ephectibe)
+
+### Afin de supprimer un poste utilisateur, supprimer la ligne correspondante dnas le fichier l1-6.ephecti.be
 
 
-Si le service ne fonctionne pas correctment, différentes possibilitées s'offfrent à vous. 
+### Si le service ne fonctionne pas correctment, différentes possibilitées s'offfrent à vous. 
 * Aller regarder les fichiers de log : 
      Vous pouvez les retrouver au chemin suivant : "/var/log". Afin d'afficher le contenu du fichier, utilisez la commande "cat"
 * Effectuer un ping afin de voir si l'hote est joignable
