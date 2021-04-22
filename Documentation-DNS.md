@@ -24,6 +24,29 @@ Afin de rajouter un nouveau resource record, nous l'indicons comme ceci dans le 
 Il faut indiquer le nom du service, le type d'adresse ainsi que l'adresse ip de notre machine effectuant la résolution DNS.
 Après modification, un redémarrage du service DNS est nécéssaire
 
+Voici une lise de différents enregistrements DNS : 
+* Enregistrement de type A (Address)
+    
+      Cet enregistrement fait correspondre une adresse IP à un nom de machine
+    
+      Synthaxe : www      IN    A      1.2.3.4
+* Enregistrement de type CNAME (Alias)
+
+      Utilisé pour créer un alias depuis un enregistrement de type A
+      synthaxe : mail     IN    CNAME  www
+                 www      IN    A      1.2.3.4
+* Enregistrement MX (Mail Exchange)
+
+      Utilisé pour définir vers quel serveur de la zone un email à destination du domaine doit être envoyé, et avec quelle priorité 
+      synthaxe : @     IN    MX  10  mikvdw.ddns.net.
+                 @     IN    MX  20  audevdw.ddns.net.
+* Enregistrement NS (Name Server)
+  
+      Utilisé pour définir quels serveurs répondent pour cette zone. C'est ici que le serveur maître et les esclaves sont définis.
+              IN    NS     ns.ubuntu-fr.lan.
+        [...]
+      ns      IN    A      1.2.3.4
+
 ## Dockerfile
 Ce fichier permet la déclaration de notre conteneur docker. Il va permettre de choisir l'image utiliser ainsi que les applications à installer. 
 Ici, nous utilisons l'image Ubunu et nous installons les applications suivantes : 
@@ -51,6 +74,9 @@ Pour se faire, nous effectuons la déclaration suivante :
 Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le type de la zone. 
 
 # Maintenance
+
+Afin de mettre à jour le système, utilisez les commandes suivantes : 
+
 
 Si le service ne fonctionne pas correctment, différentes possibilitées s'offfrent à vous. 
 * Aller regarder les fichiers de log : 
