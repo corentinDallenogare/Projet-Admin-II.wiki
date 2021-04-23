@@ -8,10 +8,12 @@ Le client a besoin que ses postes de travail aient un acces aux services interne
 
 ## Service DNS interne
 Notre solution reste la même que pour le service DNS externe. Vous pouvez retrouver les information [à l'adresse suivante](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-service-DNS#descriptif-des-solutions-possibles)
+
 [Source](https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software)
 
 ## Service Web interne
-Nous avons décider d'utiliser un serveur Apache2 avec php et mySql. Il s'agit de la même solution que pour notre service web externe. Vous pouvez retrouver les différentes alternatives 
+### Serveur web
+Nous avons décider d'utiliser un serveur Apache2 avec php et mySql. Il s'agit de la même solution que pour notre service web externe. Vous pouvez retrouver les différentes alternatives [ici](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-service-WEB)
 ### Base de donnée
 **My SQL**
 
