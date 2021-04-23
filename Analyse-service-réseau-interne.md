@@ -13,7 +13,7 @@ Notre solution reste la même que pour le service DNS externe. Vous pouvez retro
 
 ## Service Web interne
 ### Serveur web
-Nous avons décider d'utiliser un serveur Apache2 avec php et mySql. Il s'agit de la même solution que pour notre service web externe. Vous pouvez retrouver les différentes alternatives [ici](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-service-WEB)
+Nous avons décider d'utiliser un serveur Apache2 avec php et mySql. Il s'agit de la même solution que pour notre service web externe. Vous pouvez retrouver les détails [ici](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-service-WEB#identification-et-comparaison-des-solutions-possibles)
 ### Base de donnée
 **My SQL**
 
