@@ -58,7 +58,7 @@ Nous effectuons également les dernières mises à jour de notre image afin d'é
 Il s'agit du fichier de configuration de BIND. C'est dans celui-ci que nous allons décrire le fonctionnement de celui-ci. 
 Différentes options sont disponibles tel que : 
 * listen-on {} : permet de configurer sur quelles ip on écoute
-* allow-query {} : permet d'autoriser des hotes spécifique a utiliser le serveur DNS
+* allow-query {} : permet d'autoriser des hotes spécifique à utiliser le serveur DNS
 * allow-transfer {} 
 * pid-file "/var/run/named/named.pid"; : permet de déclarer le chemin du fichier pid
 * allow-recursion {} : Permet d'autoriser la recurion
@@ -78,10 +78,9 @@ Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le typ
 ### Afin de mettre à jour le système, utilisez la commande suivante : 
        sudo apt-get update && sudo apt-get upgrade -y
 
-### Afin de rajouter un poste utilisateurs, rajoutez une ligne comme décrit dans la section[l1-6.ephecti.be](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-DNS#l1-6ephectibe)
+### Afin de rajouter un hote, rajoutez une ligne comme décrit dans la section [l1-6.ephecti.be](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-DNS#l1-6ephectibe)
 
-### Afin de supprimer un poste utilisateur, supprimer la ligne correspondante dnas le fichier l1-6.ephecti.be
-
+### Afin de supprimer un poste utilisateur, supprimer la ligne correspondante dans le fichier l1-6.ephecti.be
 
 ### Si le service ne fonctionne pas correctment, différentes possibilitées s'offfrent à vous. 
 * Aller regarder les fichiers de log : 
@@ -92,6 +91,6 @@ Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le typ
 # Aide à la configuration 
 
 Pour vous aider dans la configuration des fichiers. Vous pouvez utiliser différentes commandes : 
-* named-checkzone nomDeZone nomDeZone : cela va vous permettre de vous indiquer si votre fichier de zone est valable
-* named-checkconf nomDuFichierDeConfiguration : cela va vous permettre de vous indiquer si votre fichier de configuration est valable
+* named-checkzone nomDeZone nomDeZone : cela va vous indiquer si votre fichier de zone est valable
+* named-checkconf nomDuFichierDeConfiguration : cela va vous indiquer si votre fichier de configuration est valable
 
