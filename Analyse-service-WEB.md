@@ -15,15 +15,23 @@ Le site "vitrine" sera un site statique (HTML/CSS) les deux autres points de ven
 
 ## Identification et comparaison des solutions possibles
 
-Ici le choix se fait surtout sur le logiciel de serveur web qu'on utiliserait. 
+Ici le choix se fait surtout sur le logiciel de serveur web qu'on utiliserait.
+> Apache
 Dans ce domaine le leader est **Apache** et permet une très grande adaptabilité à n'importe quel projet en plus d'être open-source avec une documentation très complète.
+En plus de cela, il permet une grande flexibilité de configuration.
+> LighTPD
+Comme son nom l'indique, il est léger et polyvalent. Sa configuration est rapide mais la docuementation est moins poussée que pour Apache. En plus il ne consomme pas beacoup de mémoire (monothread)
+> NGINX
+Leger, polyvalent et facile d'utilisation. Il a aussi une documentation très complète .
+
+Pour finir, notre choix va se diriger sur Apache car  c'est le leader et la documentation est très très complète.
 En plus de cela apache permet d'utiliser des module pour l'interpréteur PHP 
 
 ## Choix, description et justification de la solution
 
 Nous avons 3 VPS disponible pour héberger les serveurs. Nous pouvons donc séparer le site statique et  les sites dynamique sur plusieurs VPS.
 Les serveurs seront donc héberger sur nos VPS, 2 dynamique sur le premier VPS et le statique sur le deuxième VPS. Ce qui vas permettre d'optimiser les performance et ainsi séparer les deux type de programmation.
-Pour le serveur web, nous allons nous diriger vers Apache pour des raisons de fonctionnabilités et de praticité.
+Pour le serveur web, nous allons nous diriger vers Apache pour des raisons de fonctionnalités et de praticité.
 Apache étant le leader comporte une documentation très complète en plus d'être très performant.
 Pour **l'interpréteur PHP**, nous allons simplement utiliser un module plug-in PHP pouvant être directement intégré à Apache pour permettre la lecture des pages PHP.
 Ainsi pour la base de donnée nous allons nous diriger vers **MySQL** car la combinaison des trois logiciel est la plus performante du marché pour les sites web.
@@ -31,8 +39,8 @@ Ainsi pour la base de donnée nous allons nous diriger vers **MySQL** car la com
 
 ## Eléments configuration 
 
-* Installation de apache, php et mysql 
-* configuration en web
-* ajout de configuration docker
+* Installation de apache, php et mysql et les utilitaires
+* configuration de Apache : Virtual hosting, adresses ip , port
+* configuration MySQl et sécuriser son accès
 
 
