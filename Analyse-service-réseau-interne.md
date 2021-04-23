@@ -100,3 +100,4 @@ Afin de configurer notre web interne il faut faire différentes configurations :
      * Créer une table dans la base de donnée
  5. Créer le fichier HTML/PHP qui sera notre site interne
  6. Créer les différents postes utilisateurs et leurs donner l'accès à la zone interne. 
+     * Vous pouvez retrouver le plan d'adressage [à l'adresse suivante](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-et-sch%C3%A9ma/_edit#sch%C3%A9ma-du-prototype)
