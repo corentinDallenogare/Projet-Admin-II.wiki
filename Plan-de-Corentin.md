@@ -9,9 +9,9 @@ Voici mon plan de réalisation :
 | Présentation analyse prototype | 19/04 | Non |
 | Présentation analyse Réseau interne | 19/04 | Non |
 | Configuration WEB | 26/04  | Non |
-| Documentation DNS | 26/04  | Non | => Corentin a commencé
+| Documentation DNS | 26/04  | oui | => Corentin a commencé
 | Présentation Service interne | 26/04 | Non |
-| Présentation Service web | 3/05 | Non |
+| Présentation Service web | 26/04 | Non |
 | Documentation MAIL | 9/05  | Non |
 | Sécurisation VOIP | 16/05 | Non ||
 | Sécurisation MAIL | 16/05  | Non |
