@@ -24,7 +24,7 @@ Nous avons décider d'utiliser un serveur Apache2 avec php et mySql. Il s'agit d
 | Performances excellantes  |   |
 | Multi utilisateurs |  |
 | Sécurité de l'accès à la base de donnée  | |
-| Multi plateforme | |
+| Multi plateformes | |
 | Il utilise le language standard SQL | |
 | Beaucoup de documentation + grande commmunautée ||
 
@@ -35,7 +35,7 @@ Nous avons décider d'utiliser un serveur Apache2 avec php et mySql. Il s'agit d
 | Documentation complète | Moins utilisé que My SQL |
 | Open source | Personne de notre groupe est familier avec ce service |
 | Utilise le language SQL | Plus lent que MY SQL |
-| Compatibilité avec plusieurs languages| |
+| Compatibilité avec plusieurs langages| |
 
 **MongoDb**
 
