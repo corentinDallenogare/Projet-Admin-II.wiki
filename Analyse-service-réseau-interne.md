@@ -7,9 +7,16 @@ Le client a besoin que ses postes de travail aient un acces aux services interne
 # Descriptif des solutions possibles
 
 ## Service DNS interne
-Notre solution reste la même que pour le service DNS externe. Vous pouvez retrouver les information [à l'adresse suivante](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-service-DNS#descriptif-des-solutions-possibles)
+Notre outil reste la même que pour le service DNS externe. Vous pouvez retrouver les information [à l'adresse suivante](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-service-DNS#descriptif-des-solutions-possibles)
 
 [Source](https://en.wikipedia.org/wiki/Comparison_of_DNS_server_software)
+
+Nous avons tout de même besoin de modifier la configuration. En effet, nous allons utiliser un SOA avec un résolveur DNS. 
+* Résolveur DNS 
+      Il s'occupe d'effectuer les requète au serveur faisant authorité sur le domaine. Il ne connait pas le contenu de notre zone
+* SOA
+      Il connait le contenu de notre zone. Il va répondre aux requètes du résolveur
+Nous allons donc mettre en place deux serveurs différents. Un pour le résolveur DNS et un pour notre SOA, serveur faisant authorité sur le domaine.
 
 ## Service Web interne
 ### Serveur web
