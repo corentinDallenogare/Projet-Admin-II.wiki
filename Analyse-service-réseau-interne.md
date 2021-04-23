@@ -12,7 +12,7 @@ Notre outil reste le même que pour le service DNS externe. Vous pouvez retrouve
 
 Nous avons tout de même besoin de modifier la configuration. En effet, nous allons utiliser un SOA avec un résolveur DNS. 
 * Résolveur DNS 
-      Il s'occupe d'effectuer les requète au serveur faisant authorité sur le domaine. Il ne connait pas le contenu de notre zone
+      Il s'occupe d'effectuer les requètes au serveur faisant authorité sur le domaine. Il ne connait pas le contenu de notre zone
 * SOA
       Il connait le contenu de notre zone. Il va répondre aux requètes du résolveur
 
