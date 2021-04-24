@@ -105,7 +105,7 @@ Voici un exemple basique de docker-compose :
           * Un subnet
           * Une gateway
 
-### Dockerfile
+## Dockerfile
 
 Le dockerfile nous permet de définir une image docker. Un dockerfile correspond a un conteneur.
 
@@ -131,6 +131,17 @@ Voici un exemple de dockerfile :
       Elles permetent de copier le fichier de configuration dans le nouveau conteneur
       Veillez a ne pas vous tromper dans le nom ou le chemin
 
-### Les fichiers de configurations 
+## Les fichiers de configurations 
 
 Ceux ci reprennent la configuration de vos différents conteneur. Ils reprennent par exemple la configuration de BIND ou de apache. Il faut donc que leurs synthaxe soit adaptée en fonction du type d'image choisie.
+
+## Utilisation des réseaux docker
+
+Afin d'atteindre au mieux notre objectif, nous avons décidé de mettre en place des réseaux docker. En effet, ceux ci permettent facilement de faire communiquer différents conteneurs entre eux.
+Nous avons créé différents réseaux : 
+* interne : il sert pour le réseau de la zone interne
+* reseau_dmz : il sert pour le réseau de la zone DMZ
+* reseau_entreprise : il sert pour le réseau des différents postes de l'entreprise
+
+Chaque conteneur est donc lié a son réseau qui lui est spécifique. Il dispose d'une adresse ip qui lui est propre et qui est définie dans le docker-compose.
+
