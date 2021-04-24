@@ -145,3 +145,19 @@ Nous avons créé différents réseaux :
 
 Chaque conteneur est donc lié a son réseau qui lui est spécifique. Il dispose d'une adresse ip qui lui est propre et qui est définie dans le docker-compose.
 
+## Commandes utiles 
+
+* docker ps -a : Permet de voir les conteneurs en cours d'exécution
+* docker images : Permet de voir les images en cours d'exécution
+* docker stop nomConteneur : Permet de stopper un conteneur
+* docker rm nomConteneur : Permet de supprimer un conteneur (ps : doit être exécuté lorsque le conteneur est arreté)
+* docker rmi nomImage : Permet de supprimer une image Docker
+* clear : Permet d'effacer la console
+* docker network ls : Permet de voir les réseaux Dockers
+* docker network rm nomDuRéseau : Permet de supprimer un réseau Docker
+* docker network inspect nomDuRéseau : Permet d'afficher les information d'un réseau
+* docker exec -ti nomConteneur /bin/bash : Permet de rentrer dans un conteneur Docker
+
+## Informations utiles
+
+* Après la modification d'un fichier de configuration d'un conteneur, il faut relancer celui-ci
