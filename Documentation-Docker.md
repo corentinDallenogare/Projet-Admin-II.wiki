@@ -157,6 +157,7 @@ Chaque conteneur est donc lié a son réseau qui lui est spécifique. Il dispose
 * docker network rm nomDuRéseau : Permet de supprimer un réseau Docker
 * docker network inspect nomDuRéseau : Permet d'afficher les information d'un réseau
 * docker exec -ti nomConteneur /bin/bash : Permet de rentrer dans un conteneur Docker
+* docker-compose up -d : Permet d'exécuter le fichier docker-compose
 
 ## Informations utiles
 
