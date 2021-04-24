@@ -1,0 +1,92 @@
+# Description 
+
+Docker est un outil nous permettant de créer et déployer une architecture d'application en utilisant le principe de conteneur.
+Afin de créer un conteneur, on créer une image Docker. Celle ci permet de configurer l'environement de développement. Nous pouvons par exemple choisir une image ubuntu, mysql, apache, ect. La déclaration des paramètre de ces images se fait dans un dichier "Dockerfile". Celui-ci est interpreté par notre machine qui va donc créer notre conteneur.
+
+# Architecture
+
+Nous avons développer notre architecture de fichier afin d'implémenter plus facilement nos différents conteneur. La synthaxe de ce fichier est très importante. L'indentation doit être scrupuleusement respectée afin que le fichier soit bien interpreté.
+
+Voici une représentation de celle-ci
+
+    Projet/
+            
+	    docker-compose.yml
+		| _ répertoire service 1/
+	                | _ information suplémentaire/
+                           | _ fichier.conf
+		        | _ Dockerfile
+                    | _ fichier.conf
+
+            | _ répertoire service 2/
+	                | _ information suplémentaire/
+                           | _ fichier.conf
+		        | _ Dockerfile
+                    | _ fichier.conf
+
+## Docker-compose.yml
+
+Docker Compose est un outil qui permet le déploiement et la gestion de plusieurs conteneurs. Il permet également de connecter ceux-ci entre eux facilement à l'aide de "réseaux" virtuels. 
+
+Voici un exemple basique de docker-compose : 
+     version: "2"
+
+     services:
+
+       web:
+          build: ./web/.
+          ports:
+             - "5000:5000"
+          networks:
+             reseau1:
+                  ipv4_address: 192.168.7.1
+          volumes:
+             -./fichier.conf:chemin/fichier.conf
+
+       soa:
+          build: ./web/.
+          .
+          .
+          .
+     networks:
+       reseau1:
+          ipam:
+             config:
+                 - subnet: 192.168.7.0/24
+                   gateway:  192.168.7.254
+
+* version: 
+
+      Décrit la version du fichier docker-compose
+
+* services: 
+
+      Cette balise regroupe les différents conteneur docker a créer. C'est dans celle-ci que nous allons déclarer et décrire ceux-ci.
+
+* web: ou soa:
+
+      Il s'agit de balises contenant les informations d'un service défini. 
+      Ici la balise web contient les information du conteneur web, et la balise soa contient les information du conteneur soa. 
+      
+* build: 
+
+      C'est à coté de cette balise que nous allons spécifier le chemin de notre Dockerfile
+
+* ports: 
+
+      Cela nous permet de spécifier des ports précis pour l'utilisation du conteneur
+
+* networks: (si il est englobé dans la balise "service")
+
+      Cela nous permet de spécifier un réseau ainsi qu'une adresse ip a utiliser
+
+* volumes: 
+
+      Dans cette balide, nous allons spécifier le chemin d'un fichier de configuration. Ensuite nous allons spécifier le chemin de destination du fichier.  
+      synthaxe :  - ./cheminDuFichier/Fichier.conf:/cheminDeDestination/fichier.conf
+      Lors de la lecture du docker-compose, le fichier à gauche va être copier dans le nouveau conteneur à l'adresse du chemin de destination. 
+      Cela va nous permettre de spécifier différentes configurations à notre conteneur. Par exemple : 
+
+         * Un fichier de zone pour un soa
+         * Le fichier de configuration d'apache2
+         * Un fichier contenant un script SQL
