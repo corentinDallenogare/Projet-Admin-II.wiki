@@ -15,7 +15,7 @@ Nous avons opté pour cette division pour deux raisons :
 
 # Schéma du prototype
 
-![schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/Admin%20II.png)
+![schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/adminII.png)
 
 # Présentations des Zones : 
 
