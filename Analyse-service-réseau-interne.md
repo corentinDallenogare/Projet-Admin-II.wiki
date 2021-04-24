@@ -1,7 +1,13 @@
 # Besoins techniques
 
-Le client a besoin que ses postes de travail aient un acces aux services interne et externe tel que la résolution DNS ainsi que le service web interne. Il a également besoin d'un plan d'adressage des IP et souhaite potentiellement obtenir un contrôle du trafic web ainsi que la gestion des identités des employés pour les services internes. 
+Le client a besoin que ses postes de travail aient un acces aux services interne et externe tel que la résolution DNS ainsi que le service web interne. Le web intenre doit être accessible uniquement de l'entreprise. Il doit être relié a une base de donnée et être dynamique. Le client a également besoin d'un plan d'adressage des IP et souhaite potentiellement obtenir un contrôle du trafic web ainsi que la gestion des identités des employés pour les services internes. 
 
+## technologie à mettre en place 
+* Serveur SOA
+* Résolveur DNS
+* Une base de donnée
+* Serveur web
+* Des postes utilisateurs
 
 
 # Descriptif des solutions possibles
