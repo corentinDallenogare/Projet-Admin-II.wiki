@@ -61,7 +61,8 @@ Voici un exemple basique de docker-compose :
 
 * services: 
 
-      Cette balise regroupe les différents conteneur docker a créer. C'est dans celle-ci que nous allons déclarer et décrire ceux-ci.
+      Cette balise regroupe les différents conteneur docker a créer. 
+      C'est dans celle-ci que nous allons déclarer et décrire ceux-ci.
 
 * web: ou soa:
 
@@ -82,11 +83,54 @@ Voici un exemple basique de docker-compose :
 
 * volumes: 
 
-      Dans cette balide, nous allons spécifier le chemin d'un fichier de configuration. Ensuite nous allons spécifier le chemin de destination du fichier.  
-      synthaxe :  - ./cheminDuFichier/Fichier.conf:/cheminDeDestination/fichier.conf
+      Dans cette balide, nous allons spécifier le chemin d'un fichier de configuration. 
+      Ensuite nous allons spécifier le chemin de destination du fichier.  
+      Synthaxe :  - ./cheminDuFichier/Fichier.conf:/cheminDeDestination/fichier.conf
       Lors de la lecture du docker-compose, le fichier à gauche va être copier dans le nouveau conteneur à l'adresse du chemin de destination. 
-      Cela va nous permettre de spécifier différentes configurations à notre conteneur. Par exemple : 
+      Cela va nous permettre de spécifier différentes configurations à notre conteneur. 
+      Par exemple : 
 
          * Un fichier de zone pour un soa
          * Le fichier de configuration d'apache2
          * Un fichier contenant un script SQL
+
+      Il est donc très important de ne pas se tromper dans le nom ou le chemin du fichier.
+
+* networks: (en dehors de la balise services)
+
+      Cela nous permet de créer un réseau sur notre machine. Ce réseau peut prendre différents paramètres tel que : 
+
+          * Un nom de réseau
+          * un type de driver 
+          * Un subnet
+          * Une gateway
+
+### Dockerfile
+
+Le dockerfile nous permet de définir une image docker. Un dockerfile correspond a un conteneur.
+
+Voici un exemple de dockerfile : 
+
+	FROM php:7.2.6-apache
+	RUN apt-get update && apt-get install -y 
+	RUN apt-get install nano
+
+	COPY b2b/index.php /var/www/b2b/index.php
+	COPY www/index.html /var/www/index.html
+	COPY apache2.conf /etc/apache2/apache2.conf
+
+* La ligne "FROM ....." 
+      Elle permet de définir quelle image choisir. Ici il s'agit d'apache avec PHP. 
+      Vous pouvez également utiliser des images ubuntu, python, ect.
+
+* Les lignes "RUN ....." 
+      Elles permetent d'exécuter des commandes. Vous pouvez par exemple installer des applications tel que curl, nano, bind.
+      Le choix s'effectuera en fonction de vos besoins. 
+
+* Les lignes "COPY ....." 
+      Elles permetent de copier le fichier de configuration dans le nouveau conteneur
+      Veillez a ne pas vous tromper dans le nom ou le chemin
+
+### Les fichiers de configurations 
+
+Ceux ci reprennent la configuration de vos différents conteneur. Ils reprennent par exemple la configuration de BIND ou de apache. Il faut donc que leurs synthaxe soit adaptée en fonction du type d'image choisie.
