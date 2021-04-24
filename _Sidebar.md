@@ -40,3 +40,4 @@
 # Outils
 
 * [Utilisation de Docker](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-Docker)
+* [Automatisation](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Automatisation)
