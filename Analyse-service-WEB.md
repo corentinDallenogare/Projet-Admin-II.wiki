@@ -19,8 +19,10 @@ Ici le choix se fait surtout sur le logiciel de serveur web qu'on utiliserait.
 > Apache
 Dans ce domaine le leader est **Apache** et permet une très grande adaptabilité à n'importe quel projet en plus d'être open-source avec une documentation très complète.
 En plus de cela, il permet une grande flexibilité de configuration.
+
 > LighTPD
 Comme son nom l'indique, il est léger et polyvalent. Sa configuration est rapide mais la docuementation est moins poussée que pour Apache. En plus il ne consomme pas beacoup de mémoire (monothread)
+
 > NGINX
 Leger, polyvalent et facile d'utilisation. Il a aussi une documentation très complète .
 
