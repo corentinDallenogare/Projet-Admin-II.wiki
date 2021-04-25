@@ -6,16 +6,17 @@ Afin de créer un utilisateur sur le vps, il faut utiliser la commande suivante 
 
       sudo adduser nomUtilisateur
 
-Ensuite, il faut lui donner les privilège. Pour cela, utilisez la commande suivante : 
+Ensuite, il faut lui donner les privilèges. Pour cela, utilisez la commande suivante : 
 
       sudo adduser nomUtilisateur sudo
 
-Veillez également a créer un utilisateur "vvandens". Il servira en cas de problème avec votre vps.
+Veillez également à créer un utilisateur "vvandens". Il servira en cas de problème avec votre vps.
+
 ## Sécurisation avec une clef
 
-Afin de protéger au mieux notre vps, nous pouvons implémenter la connexion avec une clef. Pour se faire, il faut générer une péire de clef avec putty. 
+Afin de protéger au mieux notre vps, nous pouvons implémenter la connexion avec une clef. Pour se faire, il faut générer une paire de clefs avec putty. 
 Nous allons ensuite garder la clef privée pour nous même. La cléf publique vas quand à elle etre copiée dans le fichier "authorized_keys" sur le vps.
-L'ajout d'une paraphrase est recommandée. Elle permet d'ajouter une sécuritée en plus.
+L'ajout d'une paraphrase est recommandé. Elle permet d'ajouter une sécuritée en plus.
 
 Ajoutez également la clef pour l'utilisateur "vvandens" celle-ci est disponible [à l'adresse suivante](https://moodle.ephec.be/mod/resource/view.php?id=153446)
 
@@ -30,12 +31,12 @@ Ensuite, il faut utiliser cette commande :
 
       cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
 
-Vous pouvez parametrer différentes options dans le fichier de configuration. Nous règlerons ici le nombre de tentative de connexion à 3. 
-Afin de voir la liste des personnes bannie, vous pouvez utiliser la commande suivante : 
+Vous pouvez parametrer différentes options dans le fichier de configuration. Nous reglerons ici le nombre de tentatives de connexion à 3. 
+Afin de voir la liste des personnes bannies, vous pouvez utiliser la commande suivante : 
 
       sudo fail2ban-client status sshd
 
-Si vous vous êtes auto-banni, il faut demander a une personne de vous débannir. Cette personne doit avoir une adresse ip différente de la votre et doit se connecter avec vos identifiants sur votre vps. Elle doit ensuite utiliser cette commande pour vous débannir :
+Si vous vous êtes auto-banni, il faut demander à une personne de vous débannir. Cette personne doit avoir une adresse ip différente de la vôtre et doit se connecter avec vos identifiants sur votre vps. Elle doit ensuite utiliser cette commande pour vous débannir :
  
       sudo fail2ban-client set sshd unbanip ipADebannir
 
@@ -70,13 +71,13 @@ Afin d'utiliser l'utilitaire docker-compose, il faut installer celui-ci. Suivez 
 
        docker-compose --version    
 
-4. Ajout d'un utilisateur a docker-compose : 
+4. Ajout d'un utilisateur à docker-compose : 
 
        sudo usermod -aG docker monUtilisateur
 
 ## Utiliser docker-compose 
 
-Afin d'utiliser docker-compose, vous aurez besoin d'un fichier "docker-compose.yml". Celui-ci contiendra les différentes directives pour lancer votre container docker. Il permet également de connecter ceux-ci entre eux facilement à l'aide de "réseaux" virtuels. La synthaxe de ce fichier est très importante. L'indentation doit être scrupuleusement respectée afin que le fichier soit bien interpreté.
+Afin d'utiliser docker-compose, vous aurez besoin d'un fichier "docker-compose.yml". Celui-ci contiendra les différentes directives pour lancer votre container docker. Il permet également de connecter ceux-ci entre eux facilement à l'aide de "réseaux" virtuels. La syntaxe de ce fichier est très importante. L'indentation doit être scrupuleusement respectée afin que le fichier soit bien interprété.
 
 Voici un exemple basique de docker-compose : 
      version: "2"
@@ -121,7 +122,7 @@ Utiliser la commande "docker ps -a" afin d'observer les processus docker en fonc
 Utiliser la commande "docker images" afin d'observer les images utilisées
 ![docker images](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/images/dockerimages.PNG)
 
-Après avoir identifier ceci, vous pouvez ensuite utiliser les commandes permettant de supprimer un conteneur docker. Suivez ces étapes : 
+Après avoir identifié ceci, vous pouvez ensuite utiliser les commandes permettant de supprimer un conteneur docker. Suivez ces étapes : 
 1. docker stop nomProcessus
 2. docker rm nomProcessus
 3. docker rmi nomImage
@@ -129,7 +130,7 @@ Après avoir identifier ceci, vous pouvez ensuite utiliser les commandes permett
 
 # Architecture de nos fichiers
 
-Nous avons développer notre architecture de fichier afin d'implémenter plus facilement nos différents conteneur. 
+Nous avons développé notre architecture de fichier afin d'implémenter plus facilement nos différents conteneur. 
 
 Voici une représentation de celle-ci
 
@@ -148,20 +149,33 @@ Voici une représentation de celle-ci
 		        | _ Dockerfile
                     | _ fichier.conf
 
-A la racine se trouve le fichier docker-compose.ylm. Ensuite des ous dossiers représentent différents services. Ces dossier contiennent les directives nécéssaire à la création de nos conteneurs
+A la racine se trouve le fichier docker-compose.ylm. Ensuite des ous dossiers représentent différents services. Ces dossiers contiennent les directives nécéssaires à la création de nos conteneurs
 
 # Transfert de fichiers
 
-Afin d'éviter tout types de problèms liés à la pertes de nos données, nous avons décidé d'éditer nos fichiers directment sur notre machines. L'inconvénient est qu'il faut ensuite les transfèrer sur le vps. 
+Afin d'éviter tout types de problèm liés à la perte de nos données, nous avons décidé d'éditer nos fichiers directment sur notre machine. L'inconvénient est qu'il faut ensuite les transférer sur le vps. 
 Afin de faire ce transfert rapidement et facilement, nous avons opté pour l'utilisation d'un logiciel. Notre choix s'est porté sur [Filezilla](https://filezilla-project.org/) car celui-ci est gratuit, intuitif et performant. 
 
 Afin de vous connecter à votre vps, remplissez les champs comme suit : 
 ![se connecter à filezilla](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/filezilla.PNG)
 
 * Hote : sftp://monip
-* Identifiant : votre identifiant utilisé pour vous connecté à votre vps
+* Identifiant : votre identifiant utilisé pour vous connecter à votre vps
 * Mot de passe : le mot de passe de votre identifiant
 * Port : le 22 
 
 ⚠ Attention, il faut que votre vps autorise la connexion via mot de passe. Votre mot de passe doit donc être sécurisé.
 
+# Commandes utiles 
+
+* docker ps -a : Permet de voir les conteneurs en cours d'exécution
+* docker images : Permet de voir les images en cours d'exécution
+* docker stop nomConteneur : Permet de stopper un conteneur
+* docker rm nomConteneur : Permet de supprimer un conteneur (ps : doit être exécuté lorsque le conteneur est arrêté)
+* docker rmi nomImage : Permet de supprimer une image Docker
+* clear : Permet d'effacer la console
+* docker network ls : Permet de voir les réseaux Dockers
+* docker network rm nomDuRéseau : Permet de supprimer un réseau Docker
+* docker network inspect nomDuRéseau : Permet d'afficher les information d'un réseau
+* docker exec -ti nomConteneur /bin/bash : Permet de rentrer dans un conteneur Docker
+* docker-compose up -d : Permet d'exécuter le fichier docker-compose
