@@ -47,21 +47,109 @@ Afin d'utiliser l'utilitaire docker-compose, il faut installer celui-ci. Suivez 
 
 1. Installation : 
 
-      sudo curl -L "https://github.com/docker/compose/releases/download/1.29.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+       sudo curl -L "https://github.com/docker/compose/releases/download/1.29.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 
 2. Gestion des droits : 
 
-      sudo chmod +x /usr/local/bin/docker-compose
-      sudo chmod 666 /var/run/docker.sock
+       sudo chmod +x /usr/local/bin/docker-compose
+       sudo chmod 666 /var/run/docker.sock
 
 3. Vérification de l'installation : 
 
-      docker-compose --version    
+       docker-compose --version    
 
 4. Ajout d'un utilisateur a docker-compose : 
 
-      sudo usermod -aG docker monUtilisateur
+       sudo usermod -aG docker monUtilisateur
 
 ## Utiliser docker-compose 
 
-Afin d'utiliser docker-compose, vous aurez besoin d'un fichier "docker-compose.yml". Celui-ci contiendra les différentes directives pour lancer votre container docker
+Afin d'utiliser docker-compose, vous aurez besoin d'un fichier "docker-compose.yml". Celui-ci contiendra les différentes directives pour lancer votre container docker. Il permet également de connecter ceux-ci entre eux facilement à l'aide de "réseaux" virtuels. La synthaxe de ce fichier est très importante. L'indentation doit être scrupuleusement respectée afin que le fichier soit bien interpreté.
+
+Voici un exemple basique de docker-compose : 
+     version: "2"
+
+     services:
+
+       web:
+          build: ./web/.
+          ports:
+             - "5000:5000"
+          networks:
+             reseau1:
+                  ipv4_address: 192.168.7.1
+          volumes:
+             -./fichier.conf:chemin/fichier.conf
+
+       soa:
+          build: ./web/.
+          .
+          .
+          .
+     networks:
+       reseau1:
+          ipam:
+             config:
+                 - subnet: 192.168.7.0/24
+                   gateway:  192.168.7.254
+
+Vous pouvez retrouver les différentes informations sur les champs de ce fichier [à l'adresse suivante](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-Docker#docker-composeyml)
+
+## Utiliser le fichier docker-compose
+### Afin de lancer votre fichier docker-compose, suivez les étapes suivantes : 
+
+1. Avec la commande cd , rendez vous dans le dossier de votre fichier
+2. Effectuez la commande "docker-compose up -d" afin de lancer la lecture du fichier
+
+### Arreter les services docker
+Pour arreter les services dockers (conteneurs et images), il faut d'abord identifier ceux en cours d'exécution. 
+
+Utiliser la commande "docker ps -a" afin d'observer les processus docker en fonctionnement
+![docker ps -a](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/images/dockerps-a.PNG)
+Utiliser la commande "docker images" afin d'observer les images utilisées
+![docker images](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/images/dockerimages.PNG)
+
+Après avoir identifier ceci, vous pouvez ensuite utiliser les commandes permettant de supprimer un conteneur docker. Suivez ces étapes : 
+1. docker stop nomProcessus
+2. docker rm nomProcessus
+3. docker rmi nomImage
+
+
+# Architecture de nos fichiers
+
+Nous avons développer notre architecture de fichier afin d'implémenter plus facilement nos différents conteneur. 
+
+Voici une représentation de celle-ci
+
+    Projet/
+            
+	    docker-compose.yml
+		| _ répertoire service 1/
+	                | _ information suplémentaire/
+                           | _ fichier.conf
+		        | _ Dockerfile
+                    | _ fichier.conf
+
+            | _ répertoire service 2/
+	                | _ information suplémentaire/
+                           | _ fichier.conf
+		        | _ Dockerfile
+                    | _ fichier.conf
+
+A la racine se trouve le fichier docker-compose.ylm. Ensuite des ous dossiers représentent différents services. Ces dossier contiennent les directives nécéssaire à la création de nos conteneurs
+
+# Transfert de fichiers
+
+Afin d'éviter tout types de problèms liés à la pertes de nos données, nous avons décidé d'éditer nos fichiers directment sur notre machines. L'inconvénient est qu'il faut ensuite les transfèrer sur le vps. 
+Afin de faire ce transfert rapidement et facilement, nous avons opté pour l'utilisation d'un logiciel. Notre choix s'est porté sur [Filezilla](https://filezilla-project.org/) car celui-ci est gratuit, intuitif et performant. 
+
+Afin de vous connecter à votre vps, remplissez les champs comme suit : 
+![se connecter à filezilla](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/filezilla.PNG)
+
+* Hote : sftp://monip
+* Identifiant : votre identifiant utilisé pour vous connecté à votre vps
+* Mot de passe : le mot de passe de votre identifiant
+* Port : le 22 
+
+⚠ Attention, il faut que votre vps autorise la connexion via mot de passe. Votre mot de passe doit donc être sécurisé.
+
