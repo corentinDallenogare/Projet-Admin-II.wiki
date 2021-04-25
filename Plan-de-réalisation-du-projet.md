@@ -11,16 +11,19 @@ Afin de nous aider dans le développement du projet, Voici notre plan de réalis
 | Analyse Prototype | ?/04 | Maxime | Non | => fait par corentin
 | Configuration DNS | 26/04 | Alexandre | Non |
 | Configuration WEB | 26/04 | Corentin | Non |
-| Documentation DNS | 26/04 | Maxime | Non |
+| Configuration prototype | 26/04 | Maxime | Non |
+| Documentation DNS | 26/04 | Corentin | Non |
 | Documentation WEB | 9/05 | Maxime | Non |
-| Documentation MAIL | 9/05 | Corentin | Non |
-| Documentation DNS | 9/05 | Alexandre | Non |
+| Documentation MAIL | 9/05 | Maxime | Non |
+| Documentation Réseau interne | 9/05 | Alexandre | Non |
 | Documentation VOIP | 9/05 | Alexandre | Non |
+| Documentation prototype | 9/05 | corentin | Non |
 | Sécurisation WEB | 16/05 | Alexandre | Non |
 | Sécurisation VOIP | 16/05 | Corentin | Non |
 | Sécurisation Réseau Interne | 16/05 | Maxime | Non |
 | Sécurisation DNS | 16/05 |  Maxime| Non |
 | Sécurisation MAIL | 16/05 | Corentin | Non |
+| Sécurisation prototype | 16/05 | alexandre | Non |
 
 /!\ mettre web avant le mail 
 identifier les moments ou on fait une démonstration
