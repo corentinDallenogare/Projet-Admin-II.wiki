@@ -2,7 +2,7 @@ Afin de nous aider dans le développement du projet, Voici notre plan de réalis
 
 | étape/service  | échéance | Réalisé par | Terminé | 
 | ------------- | ------------- | ------------- | ------------- |
-| Configuration Réseau Interne | 12/04 | Corentin | en partie |
+| Configuration Réseau Interne | 12/04 | Corentin | Oui |
 | Analyse Réseau Interne | 12/04 | Corentin | oui |
 | Configuration MAIL | 12/04 | Alexandre | Non |
 | Analyse Service WEB | 12/04 | Alexandre | Non |
@@ -10,9 +10,9 @@ Afin de nous aider dans le développement du projet, Voici notre plan de réalis
 | Configuration VOIP | ?/04 | Maxime | Non |
 | Analyse Prototype | ?/04 | Maxime | Non | => fait par corentin
 | Configuration DNS | 26/04 | Alexandre | Non |
-| Configuration WEB | 26/04 | Corentin | Non |
+| Configuration WEB | 26/04 | Corentin | en partie |
 | Configuration prototype | 26/04 | Maxime | Non |
-| Documentation DNS | 26/04 | Corentin | Non |
+| Documentation DNS | 26/04 | Corentin | Oui |
 | Documentation WEB | 9/05 | Maxime | Non |
 | Documentation MAIL | 9/05 | Maxime | Non |
 | Documentation Réseau interne | 9/05 | Alexandre | Non |
