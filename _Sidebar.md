@@ -31,6 +31,7 @@
 # Prototype
 
 * [Analyse et schéma](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-et-sch%C3%A9ma)
+* [Documentation Prototype](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-Prototype)
 
 # Plan de réalisation du projet 
 
