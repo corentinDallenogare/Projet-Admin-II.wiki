@@ -9,11 +9,16 @@ Afin de créer un utilisateur sur le vps, il faut utiliser la commande suivante 
 Ensuite, il faut lui donner les privilège. Pour cela, utilisez la commande suivante : 
 
       sudo adduser nomUtilisateur sudo
+
+Veillez également a créer un utilisateur "vvandens". Il servira en cas de problème avec votre vps.
 ## Sécurisation avec une clef
 
 Afin de protéger au mieux notre vps, nous pouvons implémenter la connexion avec une clef. Pour se faire, il faut générer une péire de clef avec putty. 
 Nous allons ensuite garder la clef privée pour nous même. La cléf publique vas quand à elle etre copiée dans le fichier "authorized_keys" sur le vps.
 L'ajout d'une paraphrase est recommandée. Elle permet d'ajouter une sécuritée en plus.
+
+Ajoutez également la clef pour l'utilisateur "vvandens" celle-ci est disponible [à l'adresse suivante](https://moodle.ephec.be/mod/resource/view.php?id=153446)
+
 
 ## Sécurisation avec fail to ban
 
