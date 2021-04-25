@@ -41,8 +41,10 @@ Ainsi pour la base de donnée nous allons nous diriger vers **MySQL** car la com
 
 ## Eléments configuration 
 
+* créer un container docker pour héberger le service et créer les fichiers nécéssaires(dockerfile, docker-compose, ..)
 * Installation de apache, php et mysql et les utilitaires
 * configuration de Apache : Virtual hosting, adresses ip , port
 * configuration MySQl et sécuriser son accès
+* sécuriser la base de donnée et son accès.
 
 
