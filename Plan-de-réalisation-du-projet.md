@@ -17,7 +17,7 @@ Afin de nous aider dans le développement du projet, Voici notre plan de réalis
 | Documentation MAIL | 9/05 | Maxime | Non |
 | Documentation Réseau interne | 9/05 | Alexandre | Non |
 | Documentation VOIP | 9/05 | Alexandre | Non |
-| Documentation prototype | 9/05 | corentin | Non |
+| Documentation prototype | 9/05 | corentin | Oui |
 | Sécurisation WEB | 16/05 | Alexandre | Non |
 | Sécurisation VOIP | 16/05 | Corentin | Non |
 | Sécurisation Réseau Interne | 16/05 | Maxime | Non |
