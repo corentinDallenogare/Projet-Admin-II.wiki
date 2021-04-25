@@ -45,6 +45,13 @@ Afin de désactiver la connexion en ssh root, il faut utiliser cette commande :
       nano sshd_config
 Ensuite, vous devez modifier la ligne "permitrootlogin". La valeur doit être mise sur "no"
 
+## Mises à jour
+
+Afin de garder votre vps à jour, utilisez les commandes : 
+
+      apt-get update
+      apt-get upgrade -y
+
 # Débuter avec Docker
 
 ## Installation de docker-compose
