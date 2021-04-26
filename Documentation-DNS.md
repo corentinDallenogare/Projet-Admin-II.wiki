@@ -75,8 +75,9 @@ Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le typ
 
 # Maintenance
 
-### Afin de mettre à jour le système, utilisez la commande suivante : 
+### Afin de mettre à jour le système, utilisez les commandes suivante : 
        sudo apt-get update && sudo apt-get upgrade -y
+       sudo apt-get install bind9 bind9-doc dnsutils
 
 ### Afin de rajouter un hote, rajoutez une ligne comme décrit dans la section [l1-6.ephecti.be](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-DNS#l1-6ephectibe)
 
@@ -84,7 +85,7 @@ Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le typ
 
 ### Si le service ne fonctionne pas correctment, différentes possibilitées s'offfrent à vous. 
 * Aller regarder les fichiers de log : 
-     Vous pouvez les retrouver au chemin suivant : "/var/log". Afin d'afficher le contenu du fichier, utilisez la commande "cat"
+     Vous pouvez les retrouver au chemin suivant : "/var/log". Le fichier pour les logs de bind se nomme "syslog". Afin d'afficher le contenu du fichier, utilisez la commande " sudo cat syslog"
 * Effectuer un ping afin de voir si l'hote est joignable
 * Utiliser l'outil "dig" afin de voir si vous reçevez une réponse du SOA
 
@@ -94,3 +95,22 @@ Pour vous aider dans la configuration des fichiers. Vous pouvez utiliser différ
 * named-checkzone nomDeZone nomDeZone : cela va vous indiquer si votre fichier de zone est valable
 * named-checkconf nomDuFichierDeConfiguration : cela va vous indiquer si votre fichier de configuration est valable
 
+# Erreurs fréquentes : 
+
+Les erreurs les plus fréquentes sont celles-ci : 
+
+1. Mauvaise configuration dans le fichier de zone : 
+       * Oubli d'un "."
+       * Une tabulation de trop
+       * Adresse ip eronnée
+       * Erreur dans le nom du service 
+
+2. Mauvaise configuration du fichier named.conf : 
+       * L'interface d'écoute est mal définie
+       * La récurion est activée
+       * La zone est mal indiquée
+
+3. Mauvaise configuration du fichier Dockerfile/docker-compose : 
+       * Les fichiers sont mal copiers
+       * Les fichiers ne sont pas copier à l'endroit adéquat
+       * Le port est erroné
