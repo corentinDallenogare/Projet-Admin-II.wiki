@@ -1,11 +1,11 @@
 # Description 
 
 Docker est un outil nous permettant de créer et déployer une architecture d'application en utilisant le principe de conteneur.
-Afin de créer un conteneur, on créer une image Docker. Celle ci permet de configurer l'environement de développement. Nous pouvons par exemple choisir une image ubuntu, mysql, apache, ect. La déclaration des paramètre de ces images se fait dans un dichier "Dockerfile". Celui-ci est interpreté par notre machine qui va donc créer notre conteneur.
+Afin de créer un conteneur, on créé une image Docker. Celle-ci permet de configurer l'environement de développement. Nous pouvons par exemple choisir une image ubuntu, mysql, apache, ect. La déclaration des paramètres de ces images se fait dans un dichier "Dockerfile". Celui-ci est interprété par notre machine qui va donc créer notre conteneur.
 
 # Architecture
 
-Nous avons développer notre architecture de fichier afin d'implémenter plus facilement nos différents conteneur. La synthaxe de ce fichier est très importante. L'indentation doit être scrupuleusement respectée afin que le fichier soit bien interpreté.
+Nous avons développé notre architecture de fichier afin d'implémenter plus facilement nos différents conteneurs. 
 
 Voici une représentation de celle-ci
 
@@ -26,7 +26,7 @@ Voici une représentation de celle-ci
 
 ## Docker-compose.yml
 
-Docker Compose est un outil qui permet le déploiement et la gestion de plusieurs conteneurs. Il permet également de connecter ceux-ci entre eux facilement à l'aide de "réseaux" virtuels. 
+Docker Compose est un outil qui permet le déploiement et la gestion de plusieurs conteneurs. Il permet également de connecter ceux-ci entre eux facilement à l'aide de "réseaux" virtuels. La syntaxe de ce fichier est très importante. L'indentation doit être scrupuleusement respectée afin que le fichier soit bien interprété.
 
 Voici un exemple basique de docker-compose : 
      version: "2"
