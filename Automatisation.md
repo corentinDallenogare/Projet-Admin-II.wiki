@@ -10,6 +10,7 @@ Afin d'automatiser au plus notre infrastructure, nous avons mis en places diffé
 * Mise en place de scripts d'arret:
       Afin d'arreter facilement notre infrastructure, nous avons créer des script d'arret. 
       Voici les différents scripts permettant d'arreter les différents coneneurs : 
+
          *  stop.sh : permet de tout arreter
          *  dnsInt.sh : permet d'arreter les services lié au dns interne
          *  entreprise.sh : permet d'arreter les services liées à l'entreprise
