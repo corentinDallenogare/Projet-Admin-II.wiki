@@ -17,6 +17,8 @@ Nous avons opté pour cette division pour deux raisons :
 
 ![schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/adminII.png)
 
+
+!!!!!!parler bse de donnée : dmz = aucune connexion => faire une exception pour connecter web a bdd
 # Présentations des Zones : 
 
 ## Zone entreprise
