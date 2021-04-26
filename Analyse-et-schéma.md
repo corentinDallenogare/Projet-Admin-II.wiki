@@ -15,7 +15,7 @@ Nous avons opté pour cette division pour deux raisons :
 
 # Schéma du prototype
 
-![schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/adminII.png)
+![schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/images/sch%C3%A9ma%20v6.png)
 
 
 !!!!!!parler bse de donnée : dmz = aucune connexion => faire une exception pour connecter web a bdd
