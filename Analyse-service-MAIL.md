@@ -12,7 +12,7 @@ Et chaque employé peut consulté son adresse email même en **déplacement ou �
 ##  Besoins techniques
 
 * Implémenter un serveur SMTP , IMAP et POP
-* Configurer le SOA externe pour laisser le trafic adéquat permettant aux employés de consulter leur mail depuis l'extérieur (hors locaux)
+* Configurer le SOA externe pour qu'il puisse indiquer le serveur mail responsable des mails 
 * Configurer le firewall pour qu'il redirige l'accès aux mails vers le serveur mail utilisé
 * Configurer des adresses email pour tout les employés de l'entreprise et des adresse mail générique.
 
