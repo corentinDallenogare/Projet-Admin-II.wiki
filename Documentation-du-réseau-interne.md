@@ -1,8 +1,13 @@
 # Configuration et maintenance
 
-## Config au démarrage 
+Cette rubrique reprendra toutes les configurations et étapes afin de démarrer le réseau interne et le terminer sans soucis. Ainsi que des aides pour la maintenance de ce service.
+## Commandes de test des services
 
-## Config pour l'arrêt 
+
+
+## Commandes au démarrage du service réseau interne
+
+## Commandes pour l'arrêt du service réseau interne
 
 # Maintenance 
 
