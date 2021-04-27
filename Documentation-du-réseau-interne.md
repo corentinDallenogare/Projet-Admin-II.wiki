@@ -29,7 +29,7 @@ Tout de même voici quelques liens et explications pour une maintenance simplifi
 Veuillez consulter ce lien pour mettre à jour votre serveur Apache de vous même
 > [Apache ](https://haneefputtur.com/upgrade-apache-to-latest-version-in-ubuntu-server-20.html) 
 * MySql 
-Veuillez consulter ce lien pour mettre à jour votre serveur Apache de vous même
+Veuillez consulter ce lien pour mettre à jour votre base de donnée MySQL
 > [MySql](https://dev.mysql.com/doc/mysql-windows-excerpt/8.0/en/windows-upgrading.html)
 ### Ajout d'un nouvel utilisateur de la base de données
 Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui donner tout les droits dessus(dans le cas d'un nouvel employé par exemple)
