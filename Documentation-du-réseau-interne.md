@@ -46,7 +46,8 @@ Si vous avez des problèmes avec le réseau interne, la première chose à faire
 
 Ensuite en cas de dysfonctionnement vous pouvez effectuer plusieurs commandes :
 
-* Effectuer des requètes DNS pour vérifier son fonctionnement avec > `dig [server] [name] [type]` 
+* Effectuer des requètes DNS pour vérifier son fonctionnement avec 
+> `dig [server] [name] [type]` 
 [server] – The hostname or IP address the query is directed to
 [name] – The DNS (Domain Name Server) of the server to query
 [type] – The type of DNS record to retrieve. By default (or if left blank), dig uses the A record type
