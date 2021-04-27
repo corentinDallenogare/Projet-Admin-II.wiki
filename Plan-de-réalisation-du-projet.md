@@ -13,17 +13,17 @@ Afin de nous aider dans le développement du projet, Voici notre plan de réalis
 | Configuration WEB | 26/04 | Corentin | en partie |
 | Configuration prototype | 26/04 | Maxime | Non |
 | Documentation DNS | 26/04 | Corentin | Oui |
-| Documentation WEB | 9/05 | Maxime | Non |
-| Documentation MAIL | 9/05 | Maxime | Non |
+| Documentation WEB | 9/05 | corentin | Non |
+| Documentation MAIL | 9/05 | alexandre | Non |
 | Documentation Réseau interne | 9/05 | Alexandre | Non |
-| Documentation VOIP | 9/05 | Alexandre | Non |
-| Documentation prototype | 9/05 | corentin | Oui |
+| Documentation VOIP | 9/05 | X | Non |
+| Documentation prototype | 9/05 | X | Oui |
 | Sécurisation WEB | 16/05 | Alexandre | Non |
 | Sécurisation VOIP | 16/05 | X | Non |
-| Sécurisation Réseau Interne | 16/05 | Corentin | Non |
-| Sécurisation DNS | 16/05 |  Maxime| Non |
+| Sécurisation Réseau Interne | 16/05 | Alexandre | Non |
+| Sécurisation DNS | 16/05 |  corentin| Non |
 | Sécurisation MAIL | 16/05 | Corentin | Non |
-| Sécurisation prototype | 16/05 | alexandre | Non |
+| Sécurisation prototype | 16/05 | X | Non |
 
 /!\ mettre web avant le mail 
 identifier les moments ou on fait une démonstration
