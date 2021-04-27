@@ -11,11 +11,13 @@ C'est très simple puisque après l'avoir créer, il suffit d'une commande pour 
 La commande permettant de lancer notre fichier de configuration pour le service réseau interne est : > 
 > `docker-compose up -d`
 
-## Commandes au démarrage du service réseau interne
+### Commandes pour l'arrêt du service réseau interne 
 
-## Commandes pour l'arrêt du service réseau interne
+Pour l'arrêt des services du réseau interne, nous avons opté pour un script shell automatisé.
+Cela est très pratique car ça permet de stopper les services voulus en une seule ligne de commande. Pour cela, il suffit d'être dans le bon répertoire (celui qui contient le script stop.sh) et d'appeler le script en lui même:
+> `./stop.sh`
 
-./stop.sh
+Pour plus d'informations sur notre automatisation , vous pouvez vous renseignez sur [la page dédié](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Automatisation) à cela.
 
 # Maintenance 
 
