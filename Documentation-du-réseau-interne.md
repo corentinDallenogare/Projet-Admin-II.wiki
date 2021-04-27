@@ -8,7 +8,7 @@ Nous utilisons un docker compose. C'est un outil qui permet de définir et d'ex�
 Le fichier est au format YAML, il permet de configurer les différents services de l'applications. 
 C'est très simple puisque après l'avoir créer, il suffit d'une commande pour créer et démarrer tout les services de la configuration.
 La commande permettant de lancer notre fichier de configuration pour le service réseau interne est : > 
-> docker-compose up -d 
+> docker-compose up -d `code`
 
 ## Commandes au démarrage du service réseau interne
 
