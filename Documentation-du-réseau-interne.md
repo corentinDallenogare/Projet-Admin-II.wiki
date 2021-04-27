@@ -19,7 +19,7 @@ Cela est très pratique car ça permet de stopper les services voulus en une seu
 
 Pour plus d'informations sur notre automatisation , vous pouvez vous renseignez sur [la page dédié](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Automatisation) à cela.
 
-## Maintenance 
+# Maintenance 
 
 Veuillez consulter votre développeur où nous contacter pour une maintenance complète des services réseau interne ! 
 Tout de même voici quelques liens et explications pour une maintenance simplifié.
@@ -39,7 +39,7 @@ Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui d
 
 * `DROP USER 'name_user'@'adresse_ip_user'`
 
-## Troubleshooting
+# Troubleshooting
 
 Si vous avez des problèmes avec le réseau interne, la première chose à faire est consulter le fichier des logs :
 > `endroit des logs`
