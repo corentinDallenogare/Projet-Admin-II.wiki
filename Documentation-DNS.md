@@ -84,7 +84,7 @@ Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le typ
 ### Afin de supprimer un poste utilisateur, supprimer la ligne correspondante dans le fichier l1-6.ephecti.be
 
 ### Si le service ne fonctionne pas correctment, différentes possibilitées s'offfrent à vous. 
-* Aller regarder les fichiers de log : 
+* Aller regarder les fichiers de log (présent dans le conteneur soa_externe): 
      Vous pouvez les retrouver au chemin suivant : "/var/log/apt". Le fichier pour les logs de bind se nomme "history.log". Afin d'afficher le contenu du fichier, utilisez la commande "cat history.log"
 * Effectuer un ping afin de voir si l'hote est joignable
 * Utiliser l'outil "dig" afin de voir si vous reçevez une réponse du SOA
