@@ -85,7 +85,7 @@ Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le typ
 
 ### Si le service ne fonctionne pas correctment, différentes possibilitées s'offfrent à vous. 
 * Aller regarder les fichiers de log : 
-     Vous pouvez les retrouver au chemin suivant : "/var/log". Le fichier pour les logs de bind se nomme "syslog". Afin d'afficher le contenu du fichier, utilisez la commande " sudo cat syslog"
+     Vous pouvez les retrouver au chemin suivant : "/var/log/apt". Le fichier pour les logs de bind se nomme "history.log". Afin d'afficher le contenu du fichier, utilisez la commande "cat history.log"
 * Effectuer un ping afin de voir si l'hote est joignable
 * Utiliser l'outil "dig" afin de voir si vous reçevez une réponse du SOA
 
@@ -117,3 +117,6 @@ Les erreurs les plus fréquentes sont celles-ci :
        * Les fichiers sont mal copiers
        * Les fichiers ne sont pas copier à l'endroit adéquat
        * Le port est erroné
+4. Mauvaise configuration du firewall : 
+
+       * Le firewall bloque automatiquement le port 53
