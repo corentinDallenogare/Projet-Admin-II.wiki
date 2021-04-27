@@ -44,7 +44,7 @@ Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui d
 Si vous avez des problèmes avec le réseau interne, la première chose à faire est consulter le fichier des logs :
 > `endroit des logs`
 
-Ensuite en cas de dysfonctionnement vous pouvez effectuer plusieurs commandes :
+Ensuite en cas de dysfonctionnement vous pouvez effectuer plusieurs commandes de base :
 
 * Effectuer des requètes DNS pour vérifier son fonctionnement avec 
 > `dig [server] [name] [type]`
@@ -60,9 +60,10 @@ exemple : `dig www.woodytoys.be`
 > `ping [IP adress/hostname]`
 
 * Vérifier si les ports sont bel et bien ouvert : 
-> `nmap [ip adress] 
+> `nmap [ip adress] `
 
-* 
+Si tout fonctionne, il faut vérifier les différentes configurations 
+
 ### Erreurs fréquentes à ne pas faire
 
 https://www.installerunserveur.com/configuration-bind9
