@@ -100,17 +100,20 @@ Pour vous aider dans la configuration des fichiers. Vous pouvez utiliser différ
 Les erreurs les plus fréquentes sont celles-ci : 
 
 1. Mauvaise configuration dans le fichier de zone : 
+
        * Oubli d'un "."
        * Une tabulation de trop
        * Adresse ip eronnée
        * Erreur dans le nom du service 
 
 2. Mauvaise configuration du fichier named.conf : 
+
        * L'interface d'écoute est mal définie
        * La récurion est activée
        * La zone est mal indiquée
 
 3. Mauvaise configuration du fichier Dockerfile/docker-compose : 
+
        * Les fichiers sont mal copiers
        * Les fichiers ne sont pas copier à l'endroit adéquat
        * Le port est erroné
