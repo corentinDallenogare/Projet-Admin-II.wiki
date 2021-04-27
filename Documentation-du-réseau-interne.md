@@ -48,13 +48,21 @@ Ensuite en cas de dysfonctionnement vous pouvez effectuer plusieurs commandes :
 
 * Effectuer des requètes DNS pour vérifier son fonctionnement avec 
 > `dig [server] [name] [type]`
- 
 [server] – The hostname or IP address the query is directed to
 
 [name] – The DNS (Domain Name Server) of the server to query
 
 [type] – The type of DNS record to retrieve. By default (or if left blank), dig uses the A record type
 
+exemple : `dig www.woodytoys.be`
+***
+* Vérifier si la connexion entre deux IP est établie : 
+> `ping [IP adress/hostname]`
+
+* Vérifier si les ports sont bel et bien ouvert : 
+> `nmap [ip adress] 
+
+* 
 ### Erreurs fréquentes à ne pas faire
 
 https://www.installerunserveur.com/configuration-bind9
