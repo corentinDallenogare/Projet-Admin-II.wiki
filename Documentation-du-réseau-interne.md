@@ -32,7 +32,12 @@ Veuillez consulter ce lien pour mettre à jour votre serveur Apache de vous mêm
 Veuillez consulter ce lien pour mettre à jour votre serveur Apache de vous même
 > [MySql](https://dev.mysql.com/doc/mysql-windows-excerpt/8.0/en/windows-upgrading.html)
 ### Ajout d'un nouvel utilisateur de la base de données
+Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui donner tout les droits dessus(dans le cas d'un nouvel employé par exemple)
+* CREATE USER 'name_user'@'adresse_ip_user' IDENTIFIED WITH mysql_native_password BY 'password';
+* GRANT ALL ON example_database.* TO 'name_user'@'adresse_ip_user';
 ### Supprimer un utilisateur de la base de données
+
+* DROP USER 'name_user'@'adresse_ip_user'
 
 ## Troubleshooting
 
