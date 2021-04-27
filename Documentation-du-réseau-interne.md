@@ -44,6 +44,13 @@ Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui d
 Si vous avez des problèmes avec le réseau interne, la première chose à faire est consulter le fichier des logs :
 > `endroit des logs`
 
+Ensuite en cas de dysfonctionnement vous pouvez effectuer plusieurs commandes :
+
+* Effectuer des requètes DNS pour vérifier son fonctionnement avec > `dig [server] [name] [type]` 
+[server] – The hostname or IP address the query is directed to
+[name] – The DNS (Domain Name Server) of the server to query
+[type] – The type of DNS record to retrieve. By default (or if left blank), dig uses the A record type
+
 ### Erreurs fréquentes à ne pas faire
 
 https://www.installerunserveur.com/configuration-bind9
