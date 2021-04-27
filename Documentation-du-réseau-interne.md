@@ -19,9 +19,25 @@ Cela est très pratique car ça permet de stopper les services voulus en une seu
 
 Pour plus d'informations sur notre automatisation , vous pouvez vous renseignez sur [la page dédié](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Automatisation) à cela.
 
-# Maintenance 
+## Maintenance 
 
-# Troubleshooting
+Veuillez consulter votre développeur où nous contacter pour une maintenance complète des services réseau interne ! 
+Tout de même voici quelques liens et explications pour une maintenance simplifié.
+### Mise à jour des logiciels
+
+* Apache 2
+Veuillez consulter ce lien pour mettre à jour votre serveur Apache de vous même
+> [Apache ](https://haneefputtur.com/upgrade-apache-to-latest-version-in-ubuntu-server-20.html) 
+* MySql 
+Veuillez consulter ce lien pour mettre à jour votre serveur Apache de vous même
+> [MySql](https://dev.mysql.com/doc/mysql-windows-excerpt/8.0/en/windows-upgrading.html)
+### Ajout d'un nouvel utilisateur de la base de données
+### Supprimer un utilisateur de la base de données
+
+## Troubleshooting
+
+Si vous avez des problèmes avec le réseau interne, la première chose à faire est consulter le fichier des logs :
+> `endroit des logs`
 
 ### Erreurs fréquentes à ne pas faire
 
