@@ -13,7 +13,7 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
 
 # Troubleshooting
 
-###Erreurs fréquentes à ne pas faire
+### Erreurs fréquentes à ne pas faire
 
 https://www.installerunserveur.com/configuration-bind9
 
