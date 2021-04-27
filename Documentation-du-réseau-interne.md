@@ -48,6 +48,7 @@ Ensuite en cas de dysfonctionnement vous pouvez effectuer plusieurs commandes de
 
 * Effectuer des requètes DNS pour vérifier son fonctionnement avec 
 > `dig [server] [name] [type]`
+
 [server] – The hostname or IP address the query is directed to
 
 [name] – The DNS (Domain Name Server) of the server to query
