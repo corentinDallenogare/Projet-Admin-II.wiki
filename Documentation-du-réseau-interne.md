@@ -1,4 +1,4 @@
-# Configuration et maintenance
+# Configuration
 
 Cette rubrique reprendra toutes les configurations et étapes afin de démarrer le réseau interne et le terminer sans soucis. Ainsi que des aides pour la maintenance de ce service.
 
