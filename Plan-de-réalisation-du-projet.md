@@ -6,12 +6,12 @@ Afin de nous aider dans le développement du projet, Voici notre plan de réalis
 | Analyse Réseau Interne | 12/04 | Corentin | oui |
 | Configuration MAIL | 12/04 | Alexandre | Non |
 | Analyse Service WEB | 12/04 | Alexandre | Non |
-| Analyse Service VOIP | ?/04 | Maxime | Non |
-| Configuration VOIP | ?/04 | Maxime | Non |
-| Analyse Prototype | ?/04 | Maxime | Non | => fait par corentin
+| Analyse Service VOIP | ?/04 | X | Non |
+| Configuration VOIP | ?/04 | X | Non |
+| Analyse Prototype | ?/04 | X | Non | => fait par corentin
 | Configuration DNS | 26/04 | Alexandre | Non |
 | Configuration WEB | 26/04 | Corentin | en partie |
-| Configuration prototype | 26/04 | Maxime | Non |
+| Configuration prototype | 26/04 | X | Non |
 | Documentation DNS | 26/04 | Corentin | Oui |
 | Documentation WEB | 9/05 | corentin | Non |
 | Documentation MAIL | 9/05 | alexandre | Non |
