@@ -1,3 +1,4 @@
+* [Schéma réseau ](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Sch%C3%A9ma-r%C3%A9seau)
 # Service DNS 
 * [Analyse service DNS](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-service-DNS)
 * [Configuration du service DNS ](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Configurations-du-service-DNS)
