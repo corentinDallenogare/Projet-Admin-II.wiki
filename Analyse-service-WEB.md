@@ -46,7 +46,8 @@ Vous pouvez voir un bref apercu de l'implémentation web sur [notre schéma rés
 * créer un container docker pour héberger le service et créer les fichiers nécéssaires(dockerfile, docker-compose, ..)
 * Installation de apache, php et mysql et les utilitaires
 * configuration de Apache : Virtual hosting, adresses ip , port
-* configuration MySQl et sécuriser son accès
+* configuration MySQl 
+* Configurer l'accès à la base de donnée et les relations avec le site web avec PHP 
 * sécuriser la base de donnée et son accès.
 
 
