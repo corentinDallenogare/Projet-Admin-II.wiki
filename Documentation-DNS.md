@@ -5,8 +5,8 @@ Vous pouvez retrouver l'analyse complète de ce service [à l'adresse suivante](
 
 # Organisation des fichiers de configurations 
 
-Nous avon sdécider d'utiliser une architecture simple. Dans la DMZ se trouve les différents services présents dans celle-ci. Le dossier "soa_externe" contient tout les fichiers nécessaire à celui-ci. un sous dossier "zone" contient le fichier de zone de notre serveur DNS. 
-Vous vouvez retrouver la description de ces différents fichier un peu plus bas.
+Nous avons décidé d'utiliser une architecture simple. Dans la DMZ se trouve les différents services présents dans celle-ci. Le dossier "soa_externe" contient tous les fichiers nécessaires à celui-ci. un sous-dossier "zone" contient le fichier de zone de notre serveur DNS. 
+Vous pouvez retrouver la description de ses différents fichiers un peu plus bas.
 
 
     Projet/
@@ -139,6 +139,7 @@ Lors de l'utilisation de l'outil dig, vous pouvez obtenir une réponse différen
 5. Le port est déjà utilisé: 
      -> Si le port est déjà utilisé, le service ne sera pas accessible   
        * Utilisez la commande "netstat -a" afin d'identifié les ports utilisés sur votre machine. 
+       * Fermez le processus utilisant le port. Utilisez pour cela la commande "kill"
 
 
 
