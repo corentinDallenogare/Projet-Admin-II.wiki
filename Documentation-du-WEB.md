@@ -37,7 +37,71 @@ Ici, nous utilisons l'image php-apache et nous installons les applications suiva
 Nous effectuons également les dernières mises à jour de notre image afin d'éviter tout problèmes d'incompatibilité. 
 
 ## apache2.conf
-Ce fichier contient les directive permettant de configurer notre serveur apache. 
+Ce fichier contient les directive permettant de configurer notre serveur apache. Vous pouvez retrouver le fichier [https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/dmz/web/apache2.conf](ici), ainsi que les commentaires associés aux différentes directives.
+
+## docker-compose.yml
+Afin d'automatiser notre conteneur docker, nous utilisons un fichier docker-compose. Celui-ci a la synthaxe suivante : 
+
+      web:
+        build: ./web/.
+        ports:
+          - "80:80"
+        networks:
+          reseau_dmz:
+              ipv4_address: 192.168.7.1
+        volumes:
+          - ./web/www:/var/www/html/
+          - ./web/b2b:/var/www/b2b/
+          - ./web/apache2.conf:/etc/apache2/apache2.conf
+
+        container_name: web 
+
+Vous pouvez retrouver la documentation liée au fichier docker-compose [ici](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-Docker#docker-composeyml). 
+
+
+### Mise en place de virtual hosting. 
+
+Afin d'éberger plusieurs sites web sur un seul serveur apache, nous avons eu recours au virtual hosting. 
+Voici un exemple de déclaration d'un hôte virtuel : 
+
+	<VirtualHost *:80>
+		#nom du serveur
+		ServerName b2b.l1-6.ephec-ti.be
+		ServerAdmin he201885@students.ephec.be
+		#répertoire de stockage des fichiers
+		DocumentRoot /var/www/b2b
+
+		#stockage des logs 
+		CustomLog ${APACHE_LOG_DIR}/access.log combined
+		ErrorLog ${APACHE_LOG_DIR}/error.log
+		
+		<Directory /var/www/b2b>
+			Options -Indexes +FollowSymLinks
+			AllowOverride All
+		</Directory>
+
+	</VirtualHost>
+
+* ServerName = l'url de notre hote virtuel
+* ServerAdmin = l'administrateur de l'hote virtuel
+* DocumentRoot = le chemin de stockage de nos pages web pour notre hote virtuel
+* CustomLog /ErrorLog = le chemin de stockage de nos fichiers de logs
+* <Directory > </Directory> = les directive appliquées à notre répertoires
+
+### Rajouter un site web 
+Afin de rajouter un nouveau site web, il vous faut créer un nouveau virtual host. L'ajout d'un virtual host se fait dans le fichier "apache2.conf". Suivez l'exemple ci dessus afin d'obtenir le résultat souhaité.
+
+Il faut ensuite créer votre page html. Celle-ci doit être enregistré à l'endroit spécifié dans la directive "DocumentRoot". Afin que celle-ci s'affiche automatiquement lorsque vous rentrez votre url, nommez la "index.html" ou index.php".
+
+Il faut également rajouter les directive permettant de copier les fichiers dans notre serveur apache. Pour cela rajoutez la ligne 
+
+      COPY chemin/index.html /var/www/html/index.html
+dans le dockerfile. Il faut également rajouter un volume dans notre fichier docker-compose : 
+      volumes:
+          - ./chemin:/var/www/html/
+
+Pour finir, il faut rajouter le nom du service dans le nom dns dans notre fichier de zone de notre soa. Pour cela, rendez vous à [cette page](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-DNS#l1-6ephectibe)
+
 
 # Maintenance
 
