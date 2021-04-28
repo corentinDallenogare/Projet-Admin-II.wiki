@@ -160,6 +160,7 @@ On trouve quelques howtos sur le site officiel de Postfix. Afin d'optimiser l'an
 Nous avons choisi **Postfix ** car il possède une énorme documentation et il est gratuit à vie (liscence IBM). L'implémentation de ce serveur web est rendue plus facile grâce à sa documentation ainsi qu'a l'énorme communauté utilisant postfix. Postfix permet aussi une forte sécurisation des mails ce qui est très important dans n'importe quel entreprise.
 L'utilisation de Postfix requiert l'utilisation d'un autre serveur mail pour les protocoles IMAP et POP, j'ai choisi d'utiliser Dovecot qui est le meilleur choix pour fonctionné avec postFix.
 Il est open-source (gratuit), complet et facile à mettre en place.
+Vous pouvez voir un apercu de la configuration sur [notre schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-et-sch%C3%A9ma#sch%C3%A9ma-du-prototype)
 
 ***
 ## Etape de configuration 
