@@ -6,6 +6,7 @@ Vous pouvez retrouver l'analyse complète de ce service [à l'adresse suivante](
 # Organisation des fichiers de configurations 
 
 Nous avons décidé d'utiliser une architecture simple. Dans la DMZ se trouve les différents services présents dans celle-ci. Le dossier "soa_externe" contient tous les fichiers nécessaires à celui-ci. 
+
 Un sous-dossier "zone" contient le fichier de zone de notre serveur DNS. 
 Vous pouvez retrouver la description de ses différents fichiers un peu plus bas.
 
