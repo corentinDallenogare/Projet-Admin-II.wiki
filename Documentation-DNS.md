@@ -138,6 +138,7 @@ Lors de l'utilisation de l'outil dig, vous pouvez obtenir une réponse différen
        * Le firewall bloque automatiquement le port 53
 5. Le port est déjà utilisé: 
      -> Si le port est déjà utilisé, le service ne sera pas accessible   
+
        * Utilisez la commande "netstat -a" afin d'identifié les ports utilisés sur votre machine. 
        * Fermez le processus utilisant le port. Utilisez pour cela la commande "kill"
 
