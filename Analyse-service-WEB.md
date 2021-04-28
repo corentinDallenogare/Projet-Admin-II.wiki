@@ -38,6 +38,8 @@ Apache étant le leader comporte une documentation très complète en plus d'êt
 Pour **l'interpréteur PHP**, nous allons simplement utiliser un module plug-in PHP pouvant être directement intégré à Apache pour permettre la lecture des pages PHP.
 Ainsi pour la base de donnée nous allons nous diriger vers **MySQL** car la combinaison des trois logiciel est la plus performante du marché pour les sites web.
 
+Vous pouvez voir un bref apercu de l'implémentation web sur [notre schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-et-sch%C3%A9ma#sch%C3%A9ma-du-prototype)
+
 
 ## Eléments configuration 
 
