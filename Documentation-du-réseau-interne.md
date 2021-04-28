@@ -41,8 +41,14 @@ Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui d
 
 # Troubleshooting
 
-Si vous avez des problèmes avec le réseau interne, la première chose à faire est consulter le fichier des logs :
-> `endroit des logs`
+Si vous avez des problèmes avec le réseau interne, la première chose à faire est consulter le fichier des logs du:
+* SOA 
+> `/var/log/apt`
+* BIND9 
+> `history.log`
+* Apache 
+> `error.log`
+
 
 Ensuite en cas de dysfonctionnement vous pouvez effectuer plusieurs commandes de base :
 
