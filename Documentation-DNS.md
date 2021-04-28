@@ -112,7 +112,7 @@ Pour vous aider dans la configuration des fichiers. Vous pouvez utiliser différ
 Les erreurs les plus fréquentes sont celles-ci : 
 
 1. Mauvaise configuration dans le fichier de zone : 
-     -> utiliser l'outils named-checkzone afin de trouver l'erreur. Celui-ci vous indiquera la ligne ou l'erreur est présente.  Les erreurs fréquentes sont les suivantes : 
+     -> utilisez l'outils named-checkzone afin de trouver l'erreur. Celui-ci vous indiquera la ligne ou l'erreur est présente. Les erreurs fréquentes sont les suivantes : 
 
        * Oubli d'un "."
        * Une tabulation de trop
@@ -121,14 +121,14 @@ Les erreurs les plus fréquentes sont celles-ci :
 Lors de l'utilisation de l'outil dig, vous pouvez obtenir une réponse différente de celle attendue. En effet, ovh a déjà mis en place un service DNS. il faut donc que votre zone soit valide afin d'obtenir les bonnes réponses
 
 2. Mauvaise configuration des fichiers named.conf / named.conf.option / named.conf.local : 
-     -> utiliser l'outils named-checkconf afin de trouver l'erreur. Celui-ci vous indiquera la ligne ou l'erreur est présente. Les erreurs fréquentes sont les suivantes : 
+     -> utilisez l'outils named-checkconf afin de trouver l'erreur. Celui-ci vous indiquera la ligne ou l'erreur est présente. Les erreurs fréquentes sont les suivantes : 
 
        * L'interface d'écoute est mal définie -> si nous laissons "127.0.0.1", le soa écoute sur lui-même
        * La récurion est activée -> celle-ci doit être désactivée lors de la configuration de bind en tant que soa externe
        * La zone est mal indiquée -> La synthaxe de la déclaration de zone est incorracte ( vérifier s'il ne manque pas des " ou des .)  
 
 3. Mauvaise configuration du fichier Dockerfile/docker-compose : 
-     -> Lancer le docker-compose et regarder les erreurs (pour ce faire il ne faut pas mettre le "-d" à la fin de la commande"
+     -> Lancez le docker-compose et regardez les erreurs (pour ce faire il ne faut pas mettre le "-d" à la fin de la commande"
 
        * Les fichiers sont mal copiers -> le chemin du fichier est peut être erronné
        * Les fichiers ne sont pas copier à l'endroit adéquat
