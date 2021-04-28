@@ -102,58 +102,63 @@ dans le dockerfile. Il faut également rajouter un volume dans notre fichier doc
 
 Pour finir, il faut rajouter le nom du service dans le nom dns dans notre fichier de zone de notre soa. Pour cela, rendez vous à [cette page](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-DNS#l1-6ephectibe)
 
+### Supprimer un site web 
+
+Pour supprimer un site web, supprimer toutes les directives faisant appel à lui. Voici la liste des fichiers contant les directives : 
+
+* Dockerfile (la ligne COPY)
+* docker-compose (la ligne dans le volume)
+* apache2.conf (la partie virtual hosting)
+* l1-6.ephec-ti.be (la déclaration dans le DNS)
+* Les fichiers du site web (html/php)
 
 # Maintenance
 
-### Afin de mettre à jour le système, utilisez les commandes suivante : 
+### Afin de mettre à jour apache, utilisez les commandes suivante : 
        sudo apt-get update && sudo apt-get upgrade -y
-       sudo apt-get install bind9 bind9-doc dnsutils
-
-### Afin de rajouter un hote, rajoutez une ligne comme décrit dans la section [l1-6.ephecti.be](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-DNS#l1-6ephectibe)
-
-### Afin de supprimer un poste utilisateur, supprimer la ligne correspondante dans le fichier l1-6.ephecti.be
+       $ sudo apt install apache2
 
 ### Si le service ne fonctionne pas correctment, différentes possibilitées s'offfrent à vous. 
-* Aller regarder les fichiers de log (présent dans le conteneur soa_externe): 
-     Vous pouvez les retrouver au chemin suivant : "/var/log/apt". Le fichier pour les logs de bind se nomme "history.log". Afin d'afficher le contenu du fichier, utilisez la commande "cat history.log"
-* Effectuer un ping afin de voir si l'hote est joignable
-* Utiliser l'outil "dig" afin de voir si vous reçevez une réponse du SOA
+* Aller regarder les fichiers de log (présent dans le conteneur web): 
+     Vous pouvez les retrouver au chemin suivant : "/var/log/apache2". 
 
-# Aide à la configuration 
+        * error.log : 
+             Regroupe les erreurs liées au traitement des directives du serveur. 
+             Il notamment contient des informtations lorsque le serveur a un problème au démarrage
 
-Pour vous aider dans la configuration des fichiers. Vous pouvez utiliser différentes commandes : 
-* named-checkzone nomDeZone nomDeZone : cela va vous indiquer si votre fichier de zone est valable
-* named-checkconf nomDuFichierDeConfiguration : cela va vous indiquer si votre fichier de configuration est valable
+        * acces.log : 
+             Regroupe les événements lié au serveur. Chaques lignes correspond a une requète. 
+             Les informations stockées sont diverses : IP, date, heure, ressource demandée, code de réponse etc.
+
+* Effectuer un ping afin de voir si le site est joignable.
+* Utiliser l'outil "curl" afin de voir si vous reçevez une réponse du serveur web
 
 # Erreurs fréquentes : 
 
 Les erreurs les plus fréquentes sont celles-ci : 
 
-1. Mauvaise configuration dans le fichier de zone : 
-     -> utilisez l'outils named-checkzone afin de trouver l'erreur. Celui-ci vous indiquera la ligne ou l'erreur est présente. Les erreurs fréquentes sont les suivantes : 
+1. Mauvaise configuration des directives d'apache : 
+     -> lancez la commande "docker-compose up" sans mettre le "-d". Cela vous indiquera la faute présente dans le ficheir apache2.conf :
 
        * Oubli d'un "."
        * Une tabulation de trop
-       * Adresse ip eronnée
-       * Erreur dans le nom du service 
-Lors de l'utilisation de l'outil dig, vous pouvez obtenir une réponse différente de celle attendue. En effet, ovh a déjà mis en place un service DNS. il faut donc que votre zone soit valide afin d'obtenir les bonnes réponses
 
-2. Mauvaise configuration des fichiers named.conf / named.conf.option / named.conf.local : 
-     -> utilisez l'outils named-checkconf afin de trouver l'erreur. Celui-ci vous indiquera la ligne ou l'erreur est présente. Les erreurs fréquentes sont les suivantes : 
+2. Mauvaise configuration des hotes virtuels : 
+     -> lancez la commande "docker-compose up" sans mettre le "-d". Cela vous indiquera la faute présente dans le ficheir apache2.conf :  
 
-       * L'interface d'écoute est mal définie -> si nous laissons "127.0.0.1", le soa écoute sur lui-même
-       * La récurion est activée -> celle-ci doit être désactivée lors de la configuration de bind en tant que soa externe
-       * La zone est mal indiquée -> La synthaxe de la déclaration de zone est incorracte ( vérifier s'il ne manque pas des " ou des .)  
+       * Le ServerName est mal défini -> Il doit correspondre a l'url que vous allez utiliser
+       * Le DocumentRoot est mal défini -> Il doit indiquer le bon endroit et commencer par un "/"
+       * La balise <Directory> contient des directive fausse -> Il faut que les clients aient accès aux dossiers de l'hoe virtuel
 
 3. Mauvaise configuration du fichier Dockerfile/docker-compose : 
-     -> Lancez le docker-compose et regardez les erreurs (pour ce faire il ne faut pas mettre le "-d" à la fin de la commande"
+     -> Lancez le docker-compose et regardez les erreurs (pour ce faire il ne faut pas mettre le "-d" à la fin de la commande")
 
        * Les fichiers sont mal copiers -> le chemin du fichier est peut être erronné
        * Les fichiers ne sont pas copier à l'endroit adéquat
        * Le port est erroné
 4. Mauvaise configuration du firewall : 
 
-       * Le firewall bloque automatiquement le port 53
+       * Le firewall peut bloquer le port 80
 5. Le port est déjà utilisé: 
      -> Si le port est déjà utilisé, le service ne sera pas accessible   
 
