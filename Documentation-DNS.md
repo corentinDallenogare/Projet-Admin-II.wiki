@@ -130,7 +130,7 @@ Lors de l'utilisation de l'outil dig, vous pouvez obtenir une réponse différen
        * La zone est mal indiquée -> La synthaxe de la déclaration de zone est incorracte ( vérifier s'il ne manque pas des " ou des .)  
 
 3. Mauvaise configuration du fichier Dockerfile/docker-compose : 
-     -> Lancez le docker-compose et regardez les erreurs (pour ce faire il ne faut pas mettre le "-d" à la fin de la commande"
+     -> Lancez le docker-compose et regardez les erreurs (pour ce faire il ne faut pas mettre le "-d" à la fin de la commande")
 
        * Les fichiers sont mal copiers -> le chemin du fichier est peut être erronné
        * Les fichiers ne sont pas copier à l'endroit adéquat
