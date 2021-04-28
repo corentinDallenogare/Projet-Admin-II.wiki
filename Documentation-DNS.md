@@ -5,6 +5,10 @@ Vous pouvez retrouver l'analyse complète de ce service [à l'adresse suivante](
 
 # Organisation des fichiers de configurations 
 
+Nous avon sdécider d'utiliser une architecture simple. Dans la DMZ se trouve les différents services présents dans celle-ci. Le dossier "soa_externe" contient tout les fichiers nécessaire à celui-ci. un sous dossier "zone" contient le fichier de zone de notre serveur DNS. 
+Vous vouvez retrouver la description de ces différents fichier un peu plus bas.
+
+
     Projet/
 
 	    | _ dmz/
@@ -13,6 +17,9 @@ Vous pouvez retrouver l'analyse complète de ce service [à l'adresse suivante](
                            | _ l1-6.ephecti.be
 		        | _ Dockerfile
                     | _ named.conf
+                    | _ named.conf.local
+                    | _ named.conf.option
+            | _ docker-compose.yml
 
 # Description des Fichiers
 ## l1-6.ephecti.be
@@ -54,22 +61,27 @@ Ici, nous utilisons l'image Ubunu et nous installons les applications suivantes 
 * BIND 9, qui est le système qui gère la résolution DNS de la zone
 Nous effectuons également les dernières mises à jour de notre image afin d'éviter tout problèmes d'incompatibilité. 
 
-## named.conf
-Il s'agit du fichier de configuration de BIND. C'est dans celui-ci que nous allons décrire le fonctionnement de celui-ci. 
-Différentes options sont disponibles tel que : 
+## named.conf / named.conf.option /  named.conf.local
+Il s'agit des fichiers de configuration de BIND. C'est dans ceux-ci que nous allons décrire le fonctionnement de celui-ci. 
+### named.conf
+
+C'est le fichier de configuration principal. Il regroupe les chemins d'acces des autres fichiers de configuration.
+
+###  named.conf.option
+
 * listen-on {} : permet de configurer sur quelles ip on écoute
 * allow-query {} : permet d'autoriser des hotes spécifique à utiliser le serveur DNS
 * allow-transfer {} 
 * pid-file "/var/run/named/named.pid"; : permet de déclarer le chemin du fichier pid
 * allow-recursion {} : Permet d'autoriser la recurion
 
-Il faut également définir la zone a utiliser dans ce fichier. 
+### named.conf.local
+Il faut définir la zone a utiliser dans ce fichier. 
 Pour se faire, nous effectuons la déclaration suivante : 
 
     zone "l1-6.ephecti.be" IN{                                         
              type master ;                                                  
-             file "/etc/bind/master/l1-6.ephecti.be";                
-            allow-update { key rndc-key; };     
+             file "/etc/bind/master/l1-6.ephecti.be";                   
     };  
 Nous indiquons donc le nom de la zone, le chemin ou la trouver, ainsi que le type de la zone. 
 
@@ -100,23 +112,39 @@ Pour vous aider dans la configuration des fichiers. Vous pouvez utiliser différ
 Les erreurs les plus fréquentes sont celles-ci : 
 
 1. Mauvaise configuration dans le fichier de zone : 
+     -> utiliser l'outils named-checkzone afin de trouver l'erreur. Celui-ci vous indiquera la ligne ou l'erreur est présente.  Les erreurs fréquentes sont les suivantes : 
 
        * Oubli d'un "."
        * Une tabulation de trop
        * Adresse ip eronnée
        * Erreur dans le nom du service 
+Lors de l'utilisation de l'outil dig, vous pouvez obtenir une réponse différente de celle attendue. En effet, ovh a déjà mis en place un service DNS. il faut donc que votre zone soit valide afin d'obtenir les bonnes réponses
 
-2. Mauvaise configuration du fichier named.conf : 
+2. Mauvaise configuration des fichiers named.conf / named.conf.option / named.conf.local : 
+     -> utiliser l'outils named-checkconf afin de trouver l'erreur. Celui-ci vous indiquera la ligne ou l'erreur est présente. Les erreurs fréquentes sont les suivantes : 
 
-       * L'interface d'écoute est mal définie
-       * La récurion est activée
-       * La zone est mal indiquée
+       * L'interface d'écoute est mal définie -> si nous laissons "127.0.0.1", le soa écoute sur lui-même
+       * La récurion est activée -> celle-ci doit être désactivée lors de la configuration de bind en tant que soa externe
+       * La zone est mal indiquée -> La synthaxe de la déclaration de zone est incorracte ( vérifier s'il ne manque pas des " ou des .)  
 
 3. Mauvaise configuration du fichier Dockerfile/docker-compose : 
+     -> Lancer le docker-compose et regarder les erreurs (pour ce faire il ne faut pas mettre le "-d" à la fin de la commande"
 
-       * Les fichiers sont mal copiers
+       * Les fichiers sont mal copiers -> le chemin du fichier est peut être erronné
        * Les fichiers ne sont pas copier à l'endroit adéquat
        * Le port est erroné
 4. Mauvaise configuration du firewall : 
 
        * Le firewall bloque automatiquement le port 53
+5. Le port est déjà utilisé: 
+     -> Si le port est déjà utilisé, le service ne sera pas accessible   
+       * Utilisez la commande "netstat -a" afin d'identifié les ports utilisés sur votre machine. 
+
+
+
+
+
+
+
+
+
