@@ -87,3 +87,4 @@ Les ports sont utilisés comme suit :
 * La base de donnée : 3306
 * Les services DNS : 53
 * Le service VOIP : 5060
+* Le service mail : 143 / 993 / 465
