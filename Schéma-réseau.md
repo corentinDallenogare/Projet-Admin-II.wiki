@@ -15,4 +15,4 @@ Nous avons opté pour cette division pour deux raisons :
 
 # Schéma du prototype
 
-![schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/images/adminII%20v7.png)
+![schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/images/adminIIv8.png)
