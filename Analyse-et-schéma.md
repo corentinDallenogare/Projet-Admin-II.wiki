@@ -78,7 +78,7 @@ Il fait autorité sur notre dommaine. Il contient les informations de sa zone.
 
 ### Base de donnée
 Il s'agit de la base de donnée de l'entreprise. Elle contient les différentes informations nécéssaire au bon fonctionnement de celle-ci.
-
+Nous effectuerons une exception ici. La base de donnée étant sur un autre vps. Celle-ci doit donc être accessible avec un mot de passe et un user sécurisé. Celui-ci doit avoir les droits de rajouter des objets dans la base de donnée ainsi que d'afficher les objets présents dans celle-ci.
 
 # Utilisation des ports : 
 Les ports sont utilisés comme suit : 
