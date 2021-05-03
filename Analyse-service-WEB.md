@@ -38,6 +38,7 @@ Pour le serveur web, nous allons nous diriger vers Apache pour des raisons de fo
 Apache étant le leader comporte une documentation très complète en plus d'être très performant.
 Pour **l'interpréteur PHP**, nous allons simplement utiliser un module plug-in PHP pouvant être directement intégré à Apache pour permettre la lecture des pages PHP.
 Ainsi pour la base de donnée nous allons nous diriger vers **MySQL** car la combinaison des trois logiciel est la plus performante du marché pour les sites web.
+La base de donnée doit être atteignable par l'ERP port 443 qui se trouve dans la zone interne. Facile car il ne doit pas passer par le firewall et donc le lien sera fait directement dans le Layer. Mais pour le WEB port 443 qui se trouve en DMZ nous allons devoir mettre une exception dans le firewall pour lui donner un accès sécuriser juste à lui.
 
 Vous pouvez voir un bref apercu de l'implémentation web sur [notre schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Analyse-et-sch%C3%A9ma#sch%C3%A9ma-du-prototype)
 
