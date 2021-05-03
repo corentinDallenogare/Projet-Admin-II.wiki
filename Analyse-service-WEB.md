@@ -15,20 +15,54 @@ Le site "vitrine" sera un site statique (HTML/CSS) les deux autres points de ven
 
 ## Identification et comparaison des solutions possibles
 
-Ici le choix se fait surtout sur le logiciel de serveur web qu'on utiliserait.
-> Apache
-Dans ce domaine le leader est **Apache** et permet une très grande adaptabilité à n'importe quel projet en plus d'être open-source avec une documentation très complète.
-En plus de cela, il permet une grande flexibilité de configuration.
-Utile et bien plus pratique pour le PHP !! à creuser
+Ici le choix se fait surtout sur le logiciel de serveur web qu'on utiliserait. .
+<table>
+        <thead>
+        <tr>
+            <th>Apache
+            </th>
+            <th>NGINX
+            </th>
+            <th>LightTPD
+            </th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>+ Très populaire et complet</td>
+            <td>+ Léger mais plus complet </td>
+            <td>+ Léger</td>
+        </tr>
+        <tr>
+            <td>+ Flexibilité de configuration</td>
+            <td>+ Polyvalent</td>
+            <td>+ Polyvalent et facile à configurer</td>
+        </tr>
+        <tr>
+            <td>+ Installation / activation / désactivation de modules sans modifier les fichiers de configuration</td>
+            <td>+ Facilement configurable</td>
+            <td>+ Facilement configurable</td>
+        </tr>
+        <tr>
+            <td>+ Open-source</td>
+            <td>+ Rapide</td>
+            <td>+ Monothread (peu de consommation de mémoire)</td>
+        </tr>
+        <tr>
+            <td>+ module php facilement utilisable</td>
+            <td>- Moins facile d'utilisation avec PHP</td>
+            <td>+ facilement configurable avec php</td> 
+        </tr>
+        <tr>
+            <td>+ Mise à jour régulière</td>
+            <td>+ Beaucoup de documentation</td>
+            <td>+ Utilisé par Youtube et Wikipedia</td>
+        </tr>
+        </tbody>
+    </table>
 
-> LighTPD
-Comme son nom l'indique, il est léger et polyvalent. Sa configuration est rapide mais la docuementation est moins poussée que pour Apache. En plus il ne consomme pas beacoup de mémoire (monothread)
-
-> NGINX
-Leger, polyvalent et facile d'utilisation. Il a aussi une documentation très complète .
-
-Pour finir, notre choix va se diriger sur Apache car  c'est le leader et la documentation est très très complète.
-En plus de cela apache permet d'utiliser des module pour l'interpréteur PHP 
+En conclusion, notre choix va se diriger sur Apache car  c'est le leader et la documentation est très très complète.
+En plus de cela apache nous avons besoin d'utiliser PHP pour les requêtes, Apache rend la tache facile avec les différents modules. Il suffit donc de rajouter le module PHP pour pouvoir utiliser du PHP dans le serveur directement. C'est pour moi un grand plus car c'est un paramètre principal pour le choix du serveur web ! Donc dans notre cas, apache est le plus adéquat.
 
 ## Choix, description et justification de la solution
 
