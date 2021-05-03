@@ -13,7 +13,7 @@ Nous avons opté pour cette division pour deux raisons :
 * Allèger un des VPS, afin d'obtenir de meilleures performances
 
 
-# Schéma du prototype
+# Schéma du réseau
 
 ![schéma réseau](https://github.com/corentinDallenogare/Projet-Admin-II/blob/main/images/adminIIv8.png)
 
@@ -77,7 +77,8 @@ Il fait autorité sur notre dommaine. Il contient les informations de sa zone.
 
 ### Base de donnée
 Il s'agit de la base de donnée de l'entreprise. Elle contient les différentes informations nécéssaire au bon fonctionnement de celle-ci.
-Nous effectuerons une exception ici. La base de donnée étant sur un autre vps. Celle-ci doit donc être accessible avec un mot de passe et un user sécurisé. Celui-ci doit avoir les droits de rajouter des objets dans la base de donnée ainsi que d'afficher les objets présents dans celle-ci.
+Nous effectuerons une exception ici. La base de donnée étant sur une autre zone. Celle-ci doit donc être accessible avec un mot de passe et un user sécurisé. Celui-ci doit avoir les droits de rajouter des objets dans la base de donnée ainsi que d'afficher les objets présents dans celle-ci.
+La base de donnée doit également être accessible via les postes utilisateurs.
 
 # Utilisation des ports : 
 Les ports sont utilisés comme suit : 
