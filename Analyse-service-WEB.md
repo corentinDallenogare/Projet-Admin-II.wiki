@@ -83,7 +83,8 @@ Vous pouvez voir un bref apercu de l'implémentation web sur [notre schéma rés
 * Installation de apache, php et mysql et les utilitaires
 * configuration de Apache : Virtual hosting, adresses ip , port
 * configuration MySQl 
-* Configurer l'accès à la base de donnée et les relations avec le site web avec PHP 
+* Configurer l'accès à la base de donnée pour le site web externe dans le firewall 
+* Configurer les relations avec le site web avec PHP 
 * sécuriser la base de donnée et son accès.
 
 
