@@ -9,8 +9,8 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
 	Projet/
 
     		| _ resolveur/
-	        	| _ Dockerfile
-                	| _ named.conf
+	        	      | _ Dockerfile
+                	      | _ named.conf
 
 ### soa
 
