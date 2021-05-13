@@ -162,9 +162,12 @@ Pour résoudre ce problème il suffit de rendre l'écoute sur le port 53 ainsi :
 ### Apache2
 
 L'erreur la plus fréquente est l'oubli du démarrage du serveur apache2
+
 Il faut bien faire attention à démarrer son serveur si il est éteint.
-Nous vous conseillez de toujours vérifer son statut avant de travailler.
+Nous vous conseillez de toujours vérifier son statut avant de travailler.
+
 Pour redémarrer le serveur apache il suffit d'entrer cette commande : 
+
 `sudo service apache2 restart`
 Pareil pour le service PHP :  
 ` service php7.4-fpm restart`
