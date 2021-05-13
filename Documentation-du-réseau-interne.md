@@ -26,15 +26,17 @@ Tout de même voici quelques liens et explications pour une maintenance simplifi
 ### Mise à jour des logiciels
 
 * Apache 2
-Veuillez consulter ce lien pour mettre à jour votre serveur Apache de vous même
+Veuillez introduire ses lignes de code dans l'invité de commande ubuntu
 > sudo add-apt-repository ppa:ondrej/apache2 
 
 > sudo apt update
 
 > sudo apt install apache2
-* MySql 
-Veuillez consulter ce lien pour mettre à jour votre base de donnée MySQL
-> [MySql](https://dev.mysql.com/doc/mysql-windows-excerpt/8.0/en/windows-upgrading.html)
+* BIND9 
+`apt update
+apt-get install --only-upgrade bind9`
+
+
 ### Ajout d'un nouvel utilisateur de la base de données
 Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui donner tout les droits dessus(dans le cas d'un nouvel employé par exemple)
 * `CREATE USER 'name_user'@'adresse_ip_user' IDENTIFIED WITH mysql_native_password BY 'password';`
