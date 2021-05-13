@@ -102,10 +102,10 @@ Il faut modifier le serveur DNS pour le nouveau poste utilisateur :
 Si vous avez des problèmes avec le réseau interne, la première chose à faire est consulter le fichier des logs du:
 * SOA 
 > `/var/log/apt`
-* BIND9 
-> `history.log`
+* BIND9 (commande pour montrer le contenu du fichier log) 
+> `cat history.log`
 * Apache 
-> `error.log`
+> `var/log/error.log`
 
 
 Ensuite en cas de dysfonctionnement vous pouvez effectuer plusieurs commandes de base :
