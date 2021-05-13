@@ -150,7 +150,7 @@ ou
 
 
 
-### Erreurs fréquentes à ne pas faire
+# Erreurs fréquentes à ne pas faire
 
 ### BIND 
 
