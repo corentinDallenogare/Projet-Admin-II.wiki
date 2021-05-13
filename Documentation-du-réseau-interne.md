@@ -28,13 +28,13 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
 	Projet/
 
     		| _ erp/
-		     | _ datas/
-                		| _ myDB.sql
-	             | _ www/
-                       		| _ index.php
-                	| _ .htaccess
-                	| _ Dockerfile
-                        | _ apache2.conf
+		                | _ datas/
+                		          | _ myDB.sql
+	                        | _ www/
+                       		          | _ index.php
+                	        | _ .htaccess
+                	        | _ Dockerfile
+                                | _ apache2.conf
 
 
 
