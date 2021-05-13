@@ -34,9 +34,9 @@ Veuillez introduire ses lignes de code dans l'invité de commande ubuntu
 > sudo apt install apache2
 * BIND9 
 
-> `apt update
+`apt update`
 
-apt-get install --only-upgrade bind9`
+`apt-get install --only-upgrade bind9`
 
 
 ### Ajout d'un nouvel utilisateur de la base de données
