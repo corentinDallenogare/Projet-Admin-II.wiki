@@ -129,21 +129,21 @@ Si tout fonctionne, il faut vérifier le différents fichiers de configurations
 
 ### Resolveur 
 
-vérification du fichier named.conf 
+* vérification du fichier named.conf 
 
 `named-checkconf etc/projet/resolveur/named.conf`
 
 ### SOA
-
-`named-checkconf etc/projet/soa/named.conf`
+* vérification du fichier named.conf 
+ `named-checkconf etc/projet/soa/named.conf`
 
 ### Web
 
-vérifier l'état du serveur apache
+* vérifier l'état du serveur apache
 `sudo systemctl status apache2`
 ou
 `apachectl status`
-vérifier la config apache 
+* vérifier la config apache 
 `sudo vi /etc/projet/apache2.conf`
 
 
