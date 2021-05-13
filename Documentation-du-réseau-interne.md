@@ -105,7 +105,12 @@ Si vous avez des problèmes avec le réseau interne, la première chose à faire
 * BIND9 (commande pour montrer le contenu du fichier log) 
 > `cat history.log`
 * Apache 
-> `var/log/error.log`
+
+> `var/log/apache2/error.log`
+
+et le fichier qui contient tout les évenements qui se sont passés (requète)
+
+> `var/log/apache2/acess.log`
 
 
 Ensuite en cas de dysfonctionnement vous pouvez effectuer plusieurs commandes de base :
