@@ -169,6 +169,7 @@ Nous vous conseillez de toujours vérifier son statut avant de travailler.
 Pour redémarrer le serveur apache il suffit d'entrer cette commande : 
 
 `sudo service apache2 restart`
+
 Pareil pour le service PHP :  
 ` service php7.4-fpm restart`
 
