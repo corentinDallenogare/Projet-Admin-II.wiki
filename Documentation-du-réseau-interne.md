@@ -4,7 +4,7 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
 
 ## Organisation des fichiers 
 
-### resolveur
+### Resolveur
 
 	Projet/
 
@@ -12,7 +12,7 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
 	        	      | _ Dockerfile
                 	      | _ named.conf
 
-### soa
+### Soa
 
 
 	Projet/
@@ -27,7 +27,7 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
                 	| _ named.conf
                 	| _ resolv.conf
 
-### web 
+### Web 
 
 	Projet/
 
