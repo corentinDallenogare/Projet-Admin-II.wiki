@@ -8,7 +8,7 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
 
 	Projet/
 
-    		| _ soa/
+    		| _ resolveur/
 	        	| _ Dockerfile
                 	| _ named.conf
 
@@ -87,6 +87,13 @@ Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui d
 ### Supprimer un utilisateur de la base de données
 
 * `DROP USER 'name_user'@'adresse_ip_user'`
+
+### Ajout d'un poste utilisateur 
+
+Il faut modifier le serveur DNS pour le nouveau poste utilisateur : 
+* Aller dans le fichier de configuration du resolveur `soa/resolv.conf`
+* rajouter l'ip local dans le fichier du resolveur `nameserver 'iplocal' `
+
 
 # Troubleshooting
 
