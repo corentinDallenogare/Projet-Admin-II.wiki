@@ -28,7 +28,9 @@ Tout de même voici quelques liens et explications pour une maintenance simplifi
 * Apache 2
 Veuillez consulter ce lien pour mettre à jour votre serveur Apache de vous même
 > sudo add-apt-repository ppa:ondrej/apache2 
+
 > sudo apt update
+
 > sudo apt install apache2
 * MySql 
 Veuillez consulter ce lien pour mettre à jour votre base de donnée MySQL
