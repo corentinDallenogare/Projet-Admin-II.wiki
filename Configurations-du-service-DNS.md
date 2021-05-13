@@ -1,1 +1,3 @@
 # Etat de fonctionnement
+
+BIND
