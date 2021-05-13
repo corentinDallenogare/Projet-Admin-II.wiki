@@ -16,16 +16,25 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
     		| _ soa/
 			| _ soa_externe/
                 		| _ zone/
-                       		| _ 8.168.192.in-addr.arpa
-                       		| _ intranet
-                       		| _ intranet.ephecti.be
+                       		     | _ 8.168.192.in-addr.arpa
+                       		     | _ intranet
+                       		     | _ intranet.ephecti.be
 	        	| _ Dockerfile
                 	| _ named.conf
                 	| _ resolv.conf
 
 ### web 
 
+	Projet/
 
+    		| _ erp/
+			| _ datas/
+                		| _ myDB.sql
+	        	| _ www/
+                       		| _ index.php
+                	| _ .htaccess
+                	| _ Dockerfile
+                        | _ apache2.conf
 
 
 
