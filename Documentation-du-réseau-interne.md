@@ -27,7 +27,9 @@ Tout de même voici quelques liens et explications pour une maintenance simplifi
 
 * Apache 2
 Veuillez consulter ce lien pour mettre à jour votre serveur Apache de vous même
-> [Apache ](https://haneefputtur.com/upgrade-apache-to-latest-version-in-ubuntu-server-20.html) 
+> sudo add-apt-repository ppa:ondrej/apache2 
+> sudo apt update
+> sudo apt install apache2
 * MySql 
 Veuillez consulter ce lien pour mettre à jour votre base de donnée MySQL
 > [MySql](https://dev.mysql.com/doc/mysql-windows-excerpt/8.0/en/windows-upgrading.html)
