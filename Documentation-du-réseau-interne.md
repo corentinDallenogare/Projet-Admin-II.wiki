@@ -66,7 +66,7 @@ Veuillez consulter votre développeur où nous contacter pour une maintenance co
 Tout de même voici quelques liens et explications pour une maintenance simplifié.
 ### Mise à jour des logiciels
 
-* Apache 2
+* Apache 2 :
 
 Veuillez introduire ses lignes de code dans l'invité de commande ubuntu
 
@@ -75,22 +75,22 @@ Veuillez introduire ses lignes de code dans l'invité de commande ubuntu
 `sudo apt update`
 
 `sudo apt install apache2`
-* BIND9 
+* BIND9 :
 
 `apt update`
 
 `apt-get install --only-upgrade bind9`
 
 
-### Ajout d'un nouvel utilisateur de la base de données
+### Ajout d'un nouvel utilisateur de la base de données :
 Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui donner tout les droits dessus(dans le cas d'un nouvel employé par exemple)
 * `CREATE USER 'name_user'@'adresse_ip_user' IDENTIFIED WITH mysql_native_password BY 'password';`
 * `GRANT ALL ON example_database.* TO 'name_user'@'adresse_ip_user';`
-### Supprimer un utilisateur de la base de données
+### Supprimer un utilisateur de la base de données :
 
 * `DROP USER 'name_user'@'adresse_ip_user'`
 
-### Ajout d'un poste utilisateur 
+### Ajout d'un poste utilisateur :
 
 Il faut modifier le serveur DNS pour le nouveau poste utilisateur : 
 * Aller dans le fichier de configuration du resolveur `soa/resolv.conf`
@@ -127,7 +127,7 @@ exemple : `dig www.woodytoys.be`
 * Vérifier si les ports sont bel et bien ouvert : 
 > `nmap [ip adress] `
 
-Si tout fonctionne, il faut vérifier le différents fichiers de configurations 
+Si tout fonctionne, il faut vérifier le différents fichiers de configurations : 
 
 ### Resolveur 
 
@@ -150,7 +150,7 @@ ou
 
 
 
-# Erreurs fréquentes à ne pas faire
+# Erreurs fréquentes à ne pas faire 
 
 ### BIND 
 
