@@ -34,7 +34,7 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
                        		          | _ index.php
                 	        | _ .htaccess
                 	        | _ Dockerfile
-                             | _ apache2.conf
+                            | _ apache2.conf
 
 
 
