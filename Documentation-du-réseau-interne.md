@@ -142,13 +142,34 @@ Si tout fonctionne, il faut vérifier le différents fichiers de configurations
 * vérifier l'état du serveur apache
 `sudo systemctl status apache2`
 ou
-`apachectl status`
+`sudo service apache2 status`
 * vérifier la config apache 
-`sudo vi /etc/projet/apache2.conf`
+`sudo vi /etc/projet/erp/apache2.conf`
 
 
 
 ### Erreurs fréquentes à ne pas faire
+
+### BIND 
+
+L'erreur la plus fréquente ici est l'oublie de rendre le service bind accessible en ligne 
+(erreur affichée => connection timed out; no server could be reached)
+Pour résoudre ce problème il suffit de rendre l'écoute sur le port 53 ainsi :  
+`listen-on port 53 { any; };`
+
+### Apache2
+
+L'erreur la plus fréquente est l'oubli du démarrage du serveur apache2
+Il faut bien faire attention à démarrer son serveur si il est éteint.
+Nous vous conseillez de toujours vérifer son statut avant de travailler.
+Pour redémarrer le serveur apache il suffit d'entrer cette commande : 
+`sudo service apache2 restart`
+Pareil pour le service PHP :  
+` service php7.4-fpm restart`
+
+
+
+Il faut bien configurer son firewall!
 
 https://www.installerunserveur.com/configuration-bind9
 
