@@ -6,7 +6,11 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
 
 ### resolveur
 
+	Projet/
 
+    		| _ soa/
+	        	| _ Dockerfile
+                	| _ named.conf
 
 ### soa
 
