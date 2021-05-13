@@ -10,7 +10,7 @@ Cette rubrique reprendra toutes les configurations et étapes afin de démarrer 
 
 ### soa
 
- Projet/
+Projet/
 
     | _ soa/
 	| _ soa_externe/
