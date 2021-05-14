@@ -33,16 +33,23 @@ Une requête HTTP présente le format suivant :
      Corps de requête
 
 Nous verrons également apparaitre la version d'HTTP dans l'URI de la requête http.
+
+### Schéma d'une requète en HTTP 1 : 
+
+![schéma requète http 1](https://miro.medium.com/max/750/1*mxYdkCxS5MPFBDaHeFS8JQ.png)
+
 Points faible : 
 
-* Le nombre important de connexions lors du chargement d'une page complexe
+* Le nombre important de connexions lors du chargement d'une page complexe (ouverture d'une connexion à chaque requète)
 * Le temps d'ouverture d'une connexion entre client et serveur
 
 ## HTTP 1.1
 La différence avec HTTP 1.0 est que celui-ci gère mieux le cache. L'en-tête Host devient également obligatoire dans les requêtes.
+
 Il prend maintenant en charge les connexions persistantes, c'est à dire que la connexion n'est pas immédiatement fermée après une requête. Celle-ci reste disponible pour une nouvelle requête.
 
 HTTP prend également en charge le pipelining, celui-ci permet à un client d'envoyer plusieurs requètes sans attendre les réponses.
+![pipelining](https://lh3.googleusercontent.com/proxy/kaHUeM_rdpAfieME4xR-jR2qCNb14M_LjmGR3kx832wPYkPSQFnlrWTdz4Hg5PjQx87waqXH6FYitq7WoH_AMqz5wL7uYcYvHG_ha2LzyrO9GSjUSoRk-nNmK7kIdFH4Quo)
 
 Cette version fut utilisée pendant près de 15 ans. 
 
