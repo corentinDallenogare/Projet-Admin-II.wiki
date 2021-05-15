@@ -92,8 +92,36 @@ Il s'agit d'un ensemble de ligne reçue par le client. Elle comprend différente
 * Les champs d'en-tête de la réponse
 * Le corps de la réponse: il contient le document demandé
 
+# Le futur d'HTTP
+
+## QUIC
+QUIC est un protocole expérimental créé par google. Le nom signifie "Quick UDP Internet Connections". Ce protocole permet l'envoi de paquet rapidement via le protocole UDP. 
+
+QUIC a été développer afin  de proposer une alternative aux solutions de sécurité TCP, HTTP/2 et TLS/SSL. Ce protocole veut réduire le délai de connexion et de reansport tout en assurant la même protection qu'avec les solutions ci dessus.
+
+### Fonctionnement 
+
+QUIC contrôle lui même sa connexion. Lors du premier échange entre le client et le serveur, ceux - ci échangent les certificats et les clés nécessaires pour chiffrer les datagrammes envoyés. 
+
+Ce protocole utilise également le multiplexage. Il n'y a donc qu'une seule connexion entre le client et le serveur, ce qui réduit le temps de chargement.
 
 
+## HTTP 3
+
+La principale grande évolution d’HTTP3 est le changement de couche de transport. En effet, en passant de TCP à UDP, cela va permettre de diminuer consigérablement la latence des requêtes.
+
+HTTP 3 va intégrer la solution "QUIC" proposé par google. Cette solution va permettre de gagner en rapidité tout en gardant une haute sécurité. 
+
+En effet, le protocole QUIC utilise TLS 1.3 , qui assure une connexion sécurisée enctre le client et le serveur.
+
+# Conclusion
+
+Nous pouvons voir qu'HTTP a bien évolué depuis ses débuts. Le protocole HTTP 3 vient d'être officialisé et repose sur les recherches de google. 
+
+En effet, ce dernier participe depuis des années au développement du protocole HTTP, ce qui est une bonne chose pour le futur d'internet. 
+
+Actuellement HTTP 3 est utilisé par 19.3 % des sites web. Il s'agit donc d'une belle réusite.
+HTTP est voué a rester un protocole de transport. 
 
 
 # Sources : 
@@ -101,3 +129,6 @@ Il s'agit d'un ensemble de ligne reçue par le client. Elle comprend différente
 * https://fr.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Versions
 * https://developer.mozilla.org/fr/docs/Web/HTTP/Basics_of_HTTP/Evolution_of_HTTP
 * https://www.commentcamarche.net/contents/520-le-protocole-http#introduction-au-protocole-http
+* https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/quic/
+* https://www.jesuisundev.com/comprendre-http3-en-5-minutes/
+* https://w3techs.com/technologies/details/ce-http3
