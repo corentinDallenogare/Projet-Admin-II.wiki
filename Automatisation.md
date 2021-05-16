@@ -11,16 +11,16 @@ Afin d'automatiser au plus notre infrastructure, nous avons mis en places diffé
       Afin d'arreter facilement notre infrastructure, nous avons créer des script d'arret. 
       Voici les différents scripts permettant d'arreter les différents coneneurs : 
 
-         *  stop.sh : permet de tout arreter
-         *  dnsInt.sh : permet d'arreter les services lié au dns interne
-         *  entreprise.sh : permet d'arreter les services liées à l'entreprise
-         *  erp.sh : permet d'arreter le serveur apache ainsi que la base de donnée
+         *  `stop.sh` : permet de tout arreter
+         *  `dnsInt.sh` : permet d'arreter les services lié au dns interne
+         *  `entreprise.sh` : permet d'arreter les services liées à l'entreprise
+         *  `erp.sh` : permet d'arreter le serveur apache ainsi que la base de donnée
 
 * Mise en place d'un script permettant de voir les images et conteneurs fonctionnant : 
-      Afin de regrouper deux commande en une seule, le script "dockerup.sh" a été créé
+      Afin de regrouper deux commande en une seule, le script `dockerup.sh` a été créé
 
 * Mise en place d'un script permettant de configurer les accès entre les réseaux : 
-     Afin de faciliter l'accès à l'ERP pour les employes de l'entreprise, nous avons mit en place un script pour automatiser la configuration des accès entre les différents réseaux :  iptable.sh 
+     Afin de faciliter l'accès à l'ERP pour les employes de l'entreprise, nous avons mit en place un script pour automatiser la configuration des accès entre les différents réseaux :  `iptable.sh`
 
 
 
