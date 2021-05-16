@@ -19,6 +19,11 @@ Afin d'automatiser au plus notre infrastructure, nous avons mis en places diffé
 * Mise en place d'un script permettant de voir les images et conteneurs fonctionnant : 
       Afin de regrouper deux commande en une seule, le script "dockerup.sh" a été créé
 
+* Mise en place d'un script permettant de configurer les accès entre les réseaux : 
+     Afin de faciliter l'accès à l'ERP pour les employes de l'entreprise, nous avons mit en place un script pour automatiser la configuration des accès entre les différents réseaux :  iptable.sh 
+
+
+
 # Rajouter un script
 
 Si vous souhaitez rajouter un script, il vous faut suivre les étapes suivantes : 
