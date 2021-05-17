@@ -81,20 +81,17 @@ Veuillez introduire ses lignes de code dans l'invité de commande ubuntu
 
 `apt-get install --only-upgrade bind9`
 
-
-### Ajout d'un nouvel utilisateur de la base de données :
-Voici les commandes à mettre dans mysql pour ajouter un utilisateur et de lui donner tout les droits dessus(dans le cas d'un nouvel employé par exemple)
-* `CREATE USER 'name_user'@'adresse_ip_user' IDENTIFIED WITH mysql_native_password BY 'password';`
-* `GRANT ALL ON example_database.* TO 'name_user'@'adresse_ip_user';`
 ### Supprimer un utilisateur de la base de données :
 
 * `DROP USER 'name_user'@'adresse_ip_user'`
 
 ### Ajout d'un poste utilisateur :
 
-Il faut modifier le serveur DNS pour le nouveau poste utilisateur : 
-* Aller dans le fichier de configuration du resolveur `soa/resolv.conf`
-* rajouter l'ip local dans le fichier du resolveur `nameserver 'iplocal' `
+Il faudra : 
+* Créer un nouveau dockerfile pour ce poste utilisateur
+* Et créer le fichier resolv.conf avec la nouvelle IP du poste utilisateur
+* Rajouter dans le dockercompose.yml l'accès au dockerfile.
+* Mettre les bonnes commandes IP table avec les nouvelles IP dans le script puis l'appeler pour autoriser l'accès au poste à la zone interne 
 
 
 # Troubleshooting
