@@ -3,7 +3,7 @@ Afin d'automatiser au plus notre infrastructure, nous avons mis en places diffé
 # Solutions mises en place 
 
 * Mise en place d'un fichier docker-compose :  
-      Afin de ne pas devoir exécuter les fichiers Dockerfile un a un, nous avons opté pour la création d'un fichier DockerFile. 
+      Afin de ne pas devoir exécuter les fichiers Dockerfile un a un, nous avons opté pour la création d'un fichier Dockercompose. 
       Vous pouvez retrouver une documentation à son sujet [ici](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-Docker#docker-composeyml). Le docker-compose nous permet également une gestion plus facile des réseaux. En effet, il est possible de directement définir nos réseaux dans le fichier. 
       Ce qui réduit donc la charge de travail.
 
