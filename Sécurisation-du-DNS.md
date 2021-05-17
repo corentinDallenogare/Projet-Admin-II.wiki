@@ -1,5 +1,5 @@
 # Identification des risques
-Nous rencontrons différent types d'attaques sur les serveurs dns.
+Nous rencontrons différents types d'attaques sur les serveurs dns.
 
 ## Cache Poisoning : 
 
@@ -15,27 +15,27 @@ On appelle ça du phishing.
 L'objectif est de rediriger des internautes vers des sites pirates. Pour cela, ceux-ci redirigent les utilisateurs vers l'ip voulue
 
 ## Attaque par amplification DNS (DDoS)
-L’attaquant utilise un réseau d’ordinateurs infectés par des logiciels malveillants pour envoyer de grandes quantités de trafic vers un serveur DNS. Le but est de le surcharger afin de le ralentir ou de l’arreter.
+L’attaquant utilise un réseau d’ordinateurs infectés par des logiciels malveillants pour envoyer de grandes quantités de trafic vers un serveur DNS. Le but est de le surcharger afin de le ralentir ou de l’arrêter.
 
 
 # Contre-mesures contrant les risques identifiés
-Afin de réduire le risques liées aux attaques, différentes options s'offrent à vous : 
+Afin de réduire les risques liées aux attaques, différentes options s'offrent à vous : 
 
 * Mettre à jour BIND et masquer la version utilisée
 * Configurer le serveur DNS pour qu'il ne résolve directement que les noms des machines du domaine sur lequel il a autorité
-* Bien paramétrer les restrictions et les autorisations des requêtes des client
+* Bien paramétrer les restrictions et les autorisations des requêtes des clients
 * Limiter les transferts de zone DNS
 * Mettre en place DNSSEC : 
 
-      DNSSEC permet de sécuriser l’authenticité de la réponse fournie par le serveur DNS. Il garanti aux internautes qu’ils consultent le site Web qu’ils souhaitent réellement voir. Un hacker ne peux donc pas modifier l’adresse IP de votre nom de domaine. En effet, au moment de la résolution, le serveur refuserait les requêtes car elles ne seraient pas authentifiées.
+DNSSEC permet de sécuriser l’authenticité de la réponse fournie par le serveur DNS. Il garantit aux internautes qu’ils consultent le site Web qu’ils souhaitent réellement voir. Un hacker ne peut donc pas modifier l’adresse IP de votre nom de domaine. En effet, au moment de la résolution, le serveur refuserait les requêtes car elles ne seraient pas authentifiées.
 
 # Choix des contre-mesures et justification.
 
-Nous avons décider de mettre en place différentes solutions : 
+Nous avons décidé de mettre en place différentes solutions : 
 
 
 ## Mise à jour de BIND. 
-### Afin de mettre à jour le système, utilisez les commandes suivante : 
+### Afin de mettre à jour le système, utilisez les commandes suivantes : 
        sudo apt-get update && sudo apt-get upgrade -y
        sudo apt-get install bind9 bind9-doc dnsutils
 
@@ -46,7 +46,7 @@ Afin de n'autoriser aucun transfert de zone, nous avons rajouté cette ligne dan
 De cette façon à ce aucun serveur inconnu ne peut lire nos fichiers de zones.
 
 ## Mettre en place DNSSEC
-Afin d'empacher le Cache Poisoning nous avons installer DNSSEC sur notre serveur BIND. 
+Afin d'empêcher le Cache Poisoning nous avons installé DNSSEC sur notre serveur BIND. 
 Voici les étapes à suivre pour le mettre en place : 
 
 ### Génération des clés 
@@ -79,7 +79,7 @@ Utilisez la commande suivante :
 
       dnssec-signzone -o l1-6.ephec-ti.be -N INCREMENT -t -k l1-6.ephec-ti.be.ksk.key db.l1-6.ephec-ti.be l1-6.ephec-ti.be.zsk.key
 
-### Paramètrage de named.conf.local
+### Paramétrage de named.conf.local
 Ajoutez les lignes suivantes afin d'indiquer le fichier de zone signé : 
 
       file “db.irrashai.net.signed”;
