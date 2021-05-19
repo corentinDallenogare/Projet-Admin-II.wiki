@@ -99,7 +99,7 @@ RUN apt-get update && apt-get install -y bind9
 RUN apt-get install -y dnsutils net-tools iputils-ping 
 RUN apt-get install nano`
 
-* Et créer le fichier resolv.conf avec la nouvelle IP du resolveur.
+* Et créer le fichier resolv.conf avec la IP du resolveur.
 * Mettre les bonnes commandes IP table avec les nouvelles IP dans le script puis l'appeler pour autoriser l'accès au poste à la zone interne 
 
 
