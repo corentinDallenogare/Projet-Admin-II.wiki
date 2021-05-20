@@ -88,7 +88,7 @@ Veuillez introduire ses lignes de code dans l'invité de commande ubuntu
 ### Ajout d'un poste utilisateur :
 
 Il faudra : 
-* Créer un nouveau dockerfile pour ce poste utilisateur 
+* Créer une nouvelle configuration pour ce poste utilisateur 
 Avec cette configuration  : 
 
 `FROM php:7.2.6-apache
