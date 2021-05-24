@@ -71,5 +71,8 @@ Le cryptage TLS est un peu moins répandu, cependant la sécurité entre les deu
 
 Nous avons décidé de mettre en place différentes solutions : 
 
+## Utilisation de DMARC
+
+Afin d'uiliser DMARC, il faut génerer une clé avec ce site : https://dmarcly.com/tools/dkim-record-generator
 
 
