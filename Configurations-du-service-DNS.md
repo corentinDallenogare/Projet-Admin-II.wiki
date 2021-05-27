@@ -10,7 +10,7 @@
 
 Afin de rajouter l'accès à l'ipv6 via notre DNS, il faut suivre ces étapes : 
 
-Ajouter les lignes suivantes dans le fichier "/etc/network/interfaces
+Ajouter les lignes suivantes dans le fichier "/etc/network/interfaces"
 
       auto eth0
       iface eth0 inet6 static
