@@ -7,8 +7,8 @@ Il s'agit d'une attaque qui consiste a envoyer un grand nombre de mails à une a
 
 ## Vol de mots de passes : 
 
-Les personnes se connectant à une borne WiFi publique, ne sont pas protégé par une clé d’accès. Leurs données ne sont donc pas cryptées et celles-ci circulent en clair, y compris les mots de passe de comptes e-mail. 
-Une personne disposant d’un logiciel de « reniflage » de trafic réseau peut donc récupèrer ces informations très facilement.
+Les personnes se connectant à une borne WiFi publique, ne sont pas protégées par une clé d’accès. Leurs données ne sont donc pas cryptées et celles-ci circulent en clair, y compris les mots de passe de comptes e-mail. 
+Une personne disposant d’un logiciel de « reniflage » de trafic réseau peut donc récupérer ces informations très facilement.
 
 ## Phishing
 
@@ -17,29 +17,29 @@ Ces attaques sont souvent déguisées, imitant souvent des sites connus.
 
 ## Spam
 
-Il s'agit en général d'envois de grande quantité de mailpublicitaires. Certains pirates utilisent le spam afin d'envoyer des mails contenant des liens malveillants. 
+Il s'agit en général d'envois de grandes quantités de mail publicitaires. Certains pirates utilisent le spam afin d'envoyer des mails contenant des liens malveillants. 
 
-De plus, si le hacker a réussi a obtenir l'accès a une boite mail d'une entreprise, il peut utiliser cette addresse afin de faire croire a un courrier légitime. 
+De plus, si le hacker a réussi à obtenir l'accès à une boite mail d'une entreprise, il peut utiliser cette adresse afin de faire croire à un courrier légitime. 
 
 ## Attaque par repli / modification de certificat
 
 Lors d'une communication, un hacker va modifier la réponse du serveur destinataire en indiquant que le serveur destinataire ne permet qu’une communication non sécurisée. Le hacker peut également indiquer un autre certificat, correspondant à un autre serveur.
 
-Celui-ci peut donc modifier et lire les emails envoyés par la victimes
+Celui-ci peut donc modifier et lire les emails envoyés par la victime.
 
 
 Lors d'une communication SMTP, 
 
 # Contre-mesures contrant les risques identifiés
-Afin de réduire les risques liées aux attaques, différentes options s'offrent à vous : 
+Afin de réduire les risques liés aux attaques, différentes options s'offrent à vous : 
 
 ## Se protéger de l'email bombing : 
 
-La meilleure solution est de mettre en place un filtrage qui protègera toutes les addresses mails du nom de domaine.
+La meilleure solution est de mettre en place un filtrage qui protègera toutes les adresses mails du nom de domaine.
 
-## Se protéger du vol de mots de passes : 
+## Se protéger du vol de mots de passe : 
 
-Il faut crypter les communication POP et IMAP : 
+Il faut crypter les communications POP et IMAP : 
 
 * Utiliser le protocole TLS
 * Utiliser le protocole SSL
@@ -48,22 +48,22 @@ Le cryptage TLS est un peu moins répandu, cependant la sécurité entre les deu
 
 ## Se protéger des attaques par repli / modification de certificat
 
-* Utiliser le protocole DANE. Cela permetd’indiquer par l’intermédiaire d’un enregistrement DNS dédié qu’un serveur utilise bien le chiffrement TLS.
+* Utiliser le protocole DANE. Cela permet d’indiquer par l’intermédiaire d’un enregistrement DNS dédié qu’un serveur utilise bien le chiffrement TLS.
 * Utiliser le protocole MTA-STS. Il permet d’annoncer aux serveurs émetteurs si un serveur destinataire impose le chiffrement TLS.
-* Utiliser le protocole DMARC. Il permet a l'expéditeur de recevoir les résultats de l'authentification de ses messages par tout destinataire qui implémente DMARC
+* Utiliser le protocole DMARC. Il permet à l'expéditeur de recevoir les résultats de l'authentification de ses messages par tout destinataire qui implémente DMARC
 
 ## Se protéger du spam : 
 
 * Ne pas publier votre adresse en ligne 
 * Utiliser un filtre anti spam
 * Ne pas ouvrir un mail susceptible d’être un spam 
-* Bloquer les addresses mails envoyant des emails de spam
+* Bloquer les adresses mails envoyant des emails de spam
 
 ## Se protéger du phishing
 
 * Ne pas cliquer sur les pièces jointes ou sur les liens d'un email douteux
 * Ne pas communiquer d'informations confidentielles par mail
-* Vérifier l'addresse de l'expéditeur
+* Vérifier l'adresse de l'expéditeur
 * Utiliser le protocole SPF afin de vérifier si l'adresse mail de l'expéditeur lui appartient réellement.
 
 
@@ -73,14 +73,14 @@ Nous avons décidé de mettre en place différentes solutions :
 
 
 ## Utilisation de DMARC
-Afin d'uiliser DMARC, il faut rajouter cette clé dans le fichier de zone comme ceci : 
+Afin d'utiliser DMARC, il faut rajouter cette clé dans le fichier de zone comme ceci : 
 
       _dmarc      IN        TXT        ("v=DMARC1;p=reject;sp=reject;pct=10;"
        "adkim=r;aspf=r;fo=1;ri=86400")
 
 
 ## Utilisation de DKIM
-Afin d'uiliser DKIM, il faut génerer une clé avec ce site : https://dmarcly.com/tools/dkim-record-generator
+Afin d'utiliser DKIM, il faut générer une clé avec ce site : https://dmarcly.com/tools/dkim-record-generator
 
 Il faut ensuite rajouter cette clé dans le fichier de zone 
 
@@ -96,7 +96,7 @@ Pour ce faire, rajouter ceci dans le fichier de zone :
 ## Cryptage SSL
 
 
-Afin de sécuriser nos mail, il faut crypter l'envoi de ceux-ci. Pour ce faire, il faut rajouter cette commande dans le docker-file : 
+Afin de sécuriser nos mails, il faut crypter l'envoi de ceux-ci. Pour ce faire, il faut rajouter cette commande dans le dockerfile : 
 
       RUN openssl req -new -x509 -days 3650 -nodes -newkey rsa:4096 -out /etc/ssl/certs/mailserver.pem -keyout /etc/ssl/private/mailserver.pem -subj "/C=BE/ST=Braban-wallon/L=Glabais/O=Ephec/OU=IT/CN=mail.l1-6.ephec-ti.be"
 
@@ -130,6 +130,7 @@ On cherche la ligne :
        smtp      inet  n       -       -       -       -       smtpd
 
 On ajoute juste en dessous : 
+
        -o content_filter=spamassassin
 
 
