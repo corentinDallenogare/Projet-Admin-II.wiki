@@ -71,8 +71,25 @@ Le cryptage TLS est un peu moins répandu, cependant la sécurité entre les deu
 
 Nous avons décidé de mettre en place différentes solutions : 
 
+
 ## Utilisation de DMARC
+Afin d'uiliser DMARC, il faut rajouter cette clé dans le fichier de zone comme ceci : 
 
-Afin d'uiliser DMARC, il faut génerer une clé avec ce site : https://dmarcly.com/tools/dkim-record-generator
+      _dmarc      IN        TXT        ("v=DMARC1;p=reject;sp=reject;pct=10;"
+       "adkim=r;aspf=r;fo=1;ri=86400")
 
+
+## Utilisation de DKIM
+Afin d'uiliser DKIM, il faut génerer une clé avec ce site : https://dmarcly.com/tools/dkim-record-generator
+
+Il faut ensuite rajouter cette clé dans le fichier de zone 
+
+      mail._domainkey IN TXT ( "v=DKIM1; h=sha256; k=rsa;  " "p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAntTIjD/iDHtiTyXMIEKbBkb7W/KmvA0P9oZqfVrhp2Rpnqwg6W/+X1ZTSdW+2SIUMO1YobARP1hhwbAnfgBmO04XPh1Ytq4sMZSclMC/MdfrRntyugVtjucQlJACeXQRMxZIkKmPQpqBsEv8JP5v4PLiguNF2CPZ53bGS9SHHK0dX2JQPldtMdEbmCZAAjzsZ848Pl0WaBZORh" "j7OiGLW8Wdr3mzEOhj76Hwy9VD433ui37CuIbHL1lShkFUSE6ZbvO6ryqba4Bk/DMGdlMsEF2624KnXr5HUHrMfM+wCkFWbntLNkkLEniRIeIx3AIdP5c1UI44Sh/DNy/MK/uwHQIDAQAB" ) ; ----- DKIM key mail for l1-6.ephec-ti.be
+
+## Utilisation de SPF
+
+Afin de vérifier si l'adresse mail de l'expéditeur lui appartient réellement il faut implémenter SPF. 
+Pour ce faire, rajouter ceci dans le fichier de zone : 
+
+      @           IN        TXT     "v=spf1 a mx ip4:135.125.101.200 include:_spf.google.com ~all"
 
