@@ -91,5 +91,63 @@ Il faut ensuite rajouter cette clé dans le fichier de zone
 Afin de vérifier si l'adresse mail de l'expéditeur lui appartient réellement il faut implémenter SPF. 
 Pour ce faire, rajouter ceci dans le fichier de zone : 
 
-      @           IN        TXT     "v=spf1 a mx ip4:135.125.101.200 include:_spf.google.com ~all"
+      @           IN        TXT     "v=spf1 a mx ip4:135.125.101.227 include:_spf.google.com ~all"
 
+## Cryptage SSL
+
+
+Afin de sécuriser nos mail, il faut crypter l'envoi de ceux-ci. Pour ce faire, il faut rajouter cette commande dans le docker-file : 
+
+      RUN openssl req -new -x509 -days 3650 -nodes -newkey rsa:4096 -out /etc/ssl/certs/mailserver.pem -keyout /etc/ssl/private/mailserver.pem -subj "/C=BE/ST=Braban-wallon/L=Glabais/O=Ephec/OU=IT/CN=mail.l1-6.ephec-ti.be"
+
+
+## SpamAssassin
+
+Il s'agit d'un logiciel anti spam libre développé par les auteurs du serveur web Apache.
+Il est adaptable sur de nombreux serveurs de courriels dont Postfix
+
+### Fonctionnement  
+
+Le logiciel fait passer un certain nombre de tests au message. En fonction du résultat de ces tests, il attribue un score au message.
+Si le score dépasse une certaine note, celui-ci est automatiquement considéré comme du spam. Dans ce cas, l'entête du mail est modifié et nous y retrouvons "***** SPAM *****" 
+
+Plusieurs critères sont utilisés afin de tester les messages : 
+
+* Regarde si l'email est sur une liste noire
+* Inspection de l'en-tête
+* Analyse du message 
+
+### Installation : 
+
+Afin d'installer le filtre antispamm il faut utiliser cette commande : 
+
+      apt-get install -y spamassassin spamc
+
+Il faut ensuite indiquer à Postfix qu’on utilise SpamAssassin. Il faut modifier le fichier "/etc/postfix/master.cf"
+
+On cherche la ligne :
+
+       smtp      inet  n       -       -       -       -       smtpd
+
+On ajoute juste en dessous : 
+       -o content_filter=spamassassin
+
+
+À la fin de ce même fichier, il faut ajouter les lignes :
+
+       spamassassin unix -     n       n       -       -       pipe
+       user=spamd argv=/usr/bin/spamc -f -e /usr/sbin/sendmail -oi -f ${sender} ${recipient}
+
+Enfin, il faut démarrer les services : 
+
+       systemctl start spamassassin
+       postfix reload
+
+
+# Test des mesures mise en place
+
+
+## DKIM, DMARC, SPF
+Afin de tester si les mesures ont bien été mise en place, Il faut utiliser l'outil [mxtoolbox](https://mxtoolbox.com/SuperTool.aspx).
+
+Celui-ci permet de tester la mise en place de DKIM, DMARC et SPF.
