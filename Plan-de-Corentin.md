@@ -4,16 +4,16 @@ Voici mon plan de réalisation :
 | ------------- | -------------  | ------------- |
 | Analyse DNS | /  | oui |
 | Analyse Réseau Interne | 12/04  | oui |
-| Configuration Service Interne | 12/04  | en partie |
+| Configuration Service Interne | 12/04  | Oui |
 | Analyse Prototype | 19/04  | oui |
-| Présentation analyse prototype | 19/04 | Non |
-| Présentation analyse Réseau interne | 19/04 | Non |
-| Configuration WEB | 26/04  | Non |
-| Documentation DNS | 26/04  | oui | => Corentin a commencé
-| Présentation Service interne | 26/04 | Non |
-| Présentation Service web | 26/04 | Non |
-| Documentation MAIL | 9/05  | Non |
-| Sécurisation VOIP | 16/05 | Non ||
+| Présentation analyse prototype | 19/04 | Oui |
+| Présentation analyse Réseau interne | 19/04 | Oui |
+| Configuration WEB | 26/04  | Oui |
+| Documentation DNS | 26/04  | oui |
+| Présentation Service interne | 26/04 | Oui |
+| Présentation Service web | 26/04 | Oui |
+| Documentation MAIL | 9/05  | Oui |
+| Sécurisation DNS | 16/05 | Oui ||
 | Sécurisation MAIL | 16/05  | Non |
 
 
