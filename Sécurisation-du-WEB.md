@@ -118,3 +118,23 @@ Ne pas oublier d'activer les nouvelles règles : `sudo ufw enable`
 Quelques commandes utiles : 
 * Désactiver le firewall :  `sudo ufw disable` 
 * Voir les règles actives :  `sudo ufw status`
+
+
+### OpenSSL 
+
+OpenSSL est utilisé pour créer un certificat https et rediriger le port 80(http) vers le port 443
+
+* Génération des clés via la cette commande : `openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/apache-selfsigned.key -out /etc/ssl/certs/apache-selfsigned.crt`
+* Modifier le fichier apache2.conf pour faire une redirection vers le https au niveau des Virtualhost en y ajoutant la ligne suivante : Redirect permanent / https://...
+* On ajoute deux Virtualhost vers le port 443 dans le fichier default.ssl se trouvant dans /ect/apache2/site-available/
+* On modifie les configuration des virtualhost pour le port 445 Virtualhost le ServerName, DocumentRoot, on active le SSL et on spécifie le chemin vers les clés précédemment générées
+* On active le SSL via les commandes : `a2enmod ssl` et `a2ensite default-ssl`
+* On vérifie que dans le fichier ports.conf se trouvant dans /ect/apache2/ on écoute bien sur les ports 80 et 443 ! 
+* On redémarre le service apache via la commande suivante : `sudo service apache2 restart`
+
+
+### Sécurisation des formulaires contre les injection XSS et SQLI
+
+Il est important de modifié le fichier index.php pour que lorsque l'ont récupère les valeurs de champ de formulaire, deux vérifications de sécurité supplémentaire sont ajouter via ces deux fonctions.
+
+`$connexion -> real_escape_string( htmlentities($_POST['jouet']) )`
