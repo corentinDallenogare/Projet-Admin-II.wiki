@@ -46,6 +46,14 @@ L'insuffisance de la journalisation et de la surveillance, associée à l'absenc
 
 
 
+# Contre mesure mise en place pour contrer les risques ci-dessus 
+
+
+
+> Pare-feu UFW : 
+C'est un pare-feu simple visant à bloquer l'accès aux ports soit de l'extérieur soit de l'intérieur. Ici on bloque certains port du serveur pour qu'ils ne soient pas accessible de l'extérieur.
+Faille résolue : n°6
+
 
 
 
