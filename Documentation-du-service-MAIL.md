@@ -1,1 +1,107 @@
-Organisation des configurations
+#  Configuration du mail  : 
+
+## Organisation des fichiers
+### Mail 
+
+	Projet/
+
+    		| _ dmz/
+	        	      | _ mail/
+                                              |postfix/
+                                                           |main.cf
+                                                           |master.cf
+                                                           |mysql-virtual-mailbox-domains.cf
+                                                           |mysql-virtual-mailbox-maps.cf
+                                                           |vmailbox
+                                                           |generic
+                                              |dovecot/
+                                                           |10-mail.conf
+                                                           |10-auth.conf
+                                                           |10-master.conf
+                                                           |10-ssl.conf
+                                                           |20-lmtp.conf
+                                                           |default.sieve
+                                                           |dovecot.conf
+                                                           |dovecot-sql.conf.ext
+                                                           |auth-sql.conf.ext
+                                              |sql
+                                                           |create_maildb.sql
+                                                           |create-usersdb.sql
+                                              |certifications
+                                                           |l1-6.ephec-ti.be.crt
+                                                           |l1-6.ephec-ti.be.key
+                                              |Dockerfile
+
+                	      | _ soa_externe
+                	      | _ web
+
+
+
+J'ai décider de créer un dossier pour chaque partie de la configuration afin d'avoir plus de clarté dans la disposition des fichiers.
+Seul le fichier dockerfile se retrouve avec les dossier car il permet de lancer le conteneur.
+
+* Le dossier postfix reprend la configuration du serveur postfix de base et son protocole SMTP
+* Le dossier Dovecot reprend la configuration du module ajouté au serveur mail postfix pour les protocoles POP et IMAP
+* le dossier sql reprend les fichier de configuration et de creation de la DB pour le serveur mail
+* Un dossier certification est disponible avec les clés de certifications pour le serveur mail
+
+Cette arborescence permet d'avoir un travail détaillé et propre.
+
+# Guide de maintenance 
+
+## Organisation des fichiers pour la maintenance 
+
+### Ici vas vous être décris tout les fichiers et leurs utilités pour facilité la maintenance de ce service : 
+
+**Postfix :** 
+
+* main.cf :
+Ce fichier est le fichier principal de configuration Postfix, il permet de préciser notre nom de domaine, notre base de donnée utilisée pour les mails
+* master.cf :
+Rien à modifier en terme de maintenance. Il y a juste eu une suppression de ligne de code pour l'envoie de mail à l'extérieur, et l'ajout d'une ligne pour l'utilisation de SpamAssassin
+* mysql-virtual-mailbox-domains.cf :
+Fichier qui permet à Postfix de faire des requêtes vers la db à l'aide du nom de domaine
+* mysql-virtual-mailbox-maps.cf :
+Fichier qui permet à Postfix de faire une requête pour récupérer les adresses mail qu'elle contient
+
+**Dovecot:**
+
+* 10-mail.conf
+Fichier précisant où se trouve la boîte mail
+* 10-master.conf
+Définition du protocole utilisé
+Lien entre Dovecot et Postfix
+10-ssl.conf :
+Définition de l'utilisation de SSL et chemin vers les clés SSL
+20-lmtp.conf :
+Précision sur le fait qu'on utilise un plugin "sieve" basé sur lmtp
+auth-sql.conf.ext :
+Fichier simplement utilisé pour préciser à Dovecot l'utilisation d'une database
+dovecot-sql.conf.ext :
+Fichier contenant toutes les informations pour se connecter à la database
+précision : "default_pass_scheme = SHA512-CRYPT" car les mots de passes sont encryptés
+dovecot.conf :
+Fichier principal de Dovecot dans lequel on insert les includes au lieu de modifier plein de petits fichiers.
+Configuration Spam :
+Fichiers utilisés pour la customisation de SpamAssassin
+local.vf :
+Fichier permettant de définir la sévérité du filtre de spam
+spamassassin :
+Fichier permettant l'activation de spamassassin
+Configuration Sql :
+Fichier permettant la création de la table qui va contenir les utilisateurs
+
+create-db.sql
+Script sql utilisé pour la création de la table qui va contenir les utilisateurs
+
+
+
+
+# Déploiement du service mail
+
+## Installation des services 
+
+
+
+
+
