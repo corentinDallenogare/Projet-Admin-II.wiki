@@ -28,6 +28,9 @@
                                               |certifications
                                                            |l1-6.ephec-ti.be.crt
                                                            |l1-6.ephec-ti.be.key
+                                              |spamAssasin
+                                                           |local.cf
+                                                           |spamassasin
                                               |Dockerfile
 
                 	      | _ soa_externe
