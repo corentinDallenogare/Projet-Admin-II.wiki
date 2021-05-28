@@ -61,7 +61,7 @@ L'insuffisance de la journalisation et de la surveillance, associée à l'absenc
 <tr>
 <td>Maintenance de la sécurité serveur</td>
 <td>A9, A10</td>
-<td>Se tenir au courant des mise à jour et des nouvelles technologie de protection du serveurs et des services et les implémentés. Vérifier régulièrement si de nouvelles mise à jours systèmes t logicielles sortent afin de maintenir une sécurité constante./td>
+<td>Se tenir au courant des mise à jour et des nouvelles technologie de protection du serveurs et des services et les implémentés. Vérifier régulièrement si de nouvelles mise à jours systèmes t logicielles sortent afin de maintenir une sécurité constante. </td>
 </tr>
 <tr>
 <td>Fail2Ban</td>
