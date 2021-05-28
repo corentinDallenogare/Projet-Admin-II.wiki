@@ -45,6 +45,7 @@ Seul le fichier dockerfile se retrouve avec les dossier car il permet de lancer 
 * Le dossier Dovecot reprend la configuration du module ajouté au serveur mail postfix pour les protocoles POP et IMAP
 * le dossier sql reprend les fichier de configuration et de creation de la DB pour le serveur mail
 * Un dossier certification est disponible avec les clés de certifications pour le serveur mail
+* Un dossier spamAssasin pour les fichiers de configuration de l'anti-spam du serveur mail
 
 Cette arborescence permet d'avoir un travail détaillé et propre.
 
@@ -86,12 +87,17 @@ Indique que les mot de passes sont cryptés
 * `dovecot.conf` :
 Fichier principal Dovecot permettant la configuration de dovecot
 
-**Configuration Sql :**
+**MySQL :**
 
 * `create_maildb.sql` : 
 Script sql permettant la création de la base de donnée pour le mail, ainsi que ces tables 
 * `create-usersdb.sql` : 
 Script sql utilisé pour la création de la table qui va contenir les utilisateurs et les utilisateurs ci dessous.
+
+**SpamAssasin**
+
+* `local.vf ` : fichier de configuration de spamAssasin
+* `spamassassin` : fichier pour l'activation de spamAssasin sur le serveur mail
 
 ## Procédure pour ajouté/supprimer/modifier des éléments d'une configuration 
 
