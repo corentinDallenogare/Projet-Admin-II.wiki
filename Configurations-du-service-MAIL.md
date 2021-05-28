@@ -1,1 +1,1 @@
-Etat de fonctionnement
+[La configuration à été reprise dans la partie documentation ](La configuration à été reprise dans la partie documentation )
