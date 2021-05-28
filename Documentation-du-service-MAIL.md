@@ -91,7 +91,7 @@ Script sql permettant la création de la base de donnée pour le mail, ainsi que
 * `create-usersdb.sql` : 
 Script sql utilisé pour la création de la table qui va contenir les utilisateurs et les utilisateurs ci dessous.
 
-## Procédure pour modifié une configuration 
+## Procédure pour ajouté/supprimer/modifier des éléments d'une configuration 
 
 ### Modifier le service mail 
 
@@ -111,6 +111,24 @@ Et ensuite après le travail réalisé il faudra redémarrer le conteneur mail a
 Il aller dans la directory /dmz avant d'éxécuter la commande ! 
 
 `docker-compose up -d`
+
+### Modifier la base de données 
+
+Il faudra rentrer dans le conteneur docker avec la commande : 
+
+`docker exec -ti maildb /bin/bash`
+
+Et ensuite rentrer dans les lignes de commandes SQL : 
+
+`mysql -r root -p`
+Le mot de passe sera donné dans un fichier sécurisé. 
+
+Et ensuite vous pouvez par exemple rajouter des adresses mail : 
+
+`INSERT INTO `maildb`.`virtual_users`
+(`id`, `domain_id`, `password` , `email`, `maildir`)
+VALUES
+('6', '1', ENCRYPT('contact007', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16)));`
 
 ### Lancer le conteneur mail si il crash par exemple:
 
