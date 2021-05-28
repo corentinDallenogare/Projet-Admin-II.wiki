@@ -12,7 +12,6 @@
                                                            |master.cf
                                                            |mysql-virtual-mailbox-domains.cf
                                                            |mysql-virtual-mailbox-maps.cf
-                                                           |vmailbox
                                                            |generic
                                               |dovecot/
                                                            |10-mail.conf
@@ -57,43 +56,40 @@ Cette arborescence permet d'avoir un travail détaillé et propre.
 
 * `main.cf` :
 Ce fichier est le fichier principal de configuration Postfix, il permet de préciser notre nom de domaine, notre base de donnée utilisée pour les mails
-* master.cf :
+* `master.cf` :
 Rien à modifier en terme de maintenance. Il y a juste eu une suppression de ligne de code pour l'envoie de mail à l'extérieur, et l'ajout d'une ligne pour l'utilisation de SpamAssassin
-* mysql-virtual-mailbox-domains.cf :
+* `mysql-virtual-mailbox-domains.cf` :
 Fichier qui permet à Postfix de faire des requêtes vers la db à l'aide du nom de domaine
-* mysql-virtual-mailbox-maps.cf :
+* `mysql-virtual-mailbox-maps.cf` :
 Fichier qui permet à Postfix de faire une requête pour récupérer les adresses mail qu'elle contient
+* `generic` :
+Fichier permettant de modifier l'adresse e-mail lors de l'envoie d'un email depuis le serveur mail en "no-reply"
+
 
 **Dovecot:**
 
-* 10-mail.conf
+* `10-mail.conf`
 Fichier précisant où se trouve la boîte mail
-* 10-master.conf
-Définition du protocole utilisé
-Lien entre Dovecot et Postfix
-* 10-ssl.conf :
+* `10-master.conf`
+Définition du protocole utilisé et permet de faire le lien entre Dovecot et le serveur Postfix
+* `10-ssl.conf` :
 Définition de l'utilisation de SSL et chemin vers les clés SSL
-* 20-lmtp.conf :
-Précision sur le fait qu'on utilise un plugin "sieve" basé sur lmtp
-* auth-sql.conf.ext :
-Fichier simplement utilisé pour préciser à Dovecot l'utilisation d'une database
-* dovecot-sql.conf.ext :
-Fichier contenant toutes les informations pour se connecter à la database
-précision : "default_pass_scheme = SHA512-CRYPT" car les mots de passes sont encryptés
-* dovecot.conf :
-Fichier principal de Dovecot dans lequel on insert les includes au lieu de modifier plein de petits fichiers.
-* Configuration Spam :
-Fichiers utilisés pour la customisation de SpamAssassin
-local.vf :
-Fichier permettant de définir la sévérité du filtre de spam
-spamassassin :
-Fichier permettant l'activation de spamassassin
+* `20-lmtp.conf` :
+Précision sur le fait qu'on utilise un plugin nommé "sieve" basé sur le lmtp(local mail transfert protocol)
+* `auth-sql.conf.ext` :
+Fichier utilisé pour préciser à Dovecot l'utilisation d'une base de donnée sql
+* `dovecot-sql.conf.ext` :
+Fichier contenant toutes les informations pour se connecter à la base de donnée
+Indique que les mot de passes sont cryptés
+* `dovecot.conf` :
+Fichier principal Dovecot permettant la configuration de dovecot
+
 **Configuration Sql :**
 
 Fichier permettant la création de la table qui va contenir les utilisateurs
 
 * create_maildb.sql
-Script sql permettant la creation de la base de donnée pour le mail, ainsi que ces tables 
+Script sql permettant la création de la base de donnée pour le mail, ainsi que ces tables 
 * create-usersdb.sql : 
 Script sql utilisé pour la création de la table qui va contenir les utilisateurs et les utilisateurs ci dessous.
 
