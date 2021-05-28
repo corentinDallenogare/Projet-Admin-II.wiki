@@ -91,7 +91,32 @@ Script sql permettant la création de la base de donnée pour le mail, ainsi que
 * `create-usersdb.sql` : 
 Script sql utilisé pour la création de la table qui va contenir les utilisateurs et les utilisateurs ci dessous.
 
-# Déploiement du service mail
+## Procédure pour modifié une configuration 
+
+### Modifier le service mail 
+
+Il faudra exécuter les commandes dans l'ordre pour pouvoir modifier les fichiers du service mail
+
+`docker stop nomContainer`
+
+`docker rm nomContainer`
+
+`docker rmi nomContainer`
+
+Après ça vous pouvez faire vos modifications dans les différents fichiers postfix, dovecot, spam,..
+
+db
+Et ensuite après le travail réalisé il faudra redémarrer le conteneur mail avec le dockercompose : 
+
+Il aller dans la directory /dmz avant d'éxécuter la commande ! 
+
+`docker-compose up -d`
+
+### Lancer le conteneur mail si il crash par exemple:
+
+Aller dans la directory /dmz avant d'éxécuter la commande ! 
+
+`docker-compose up -d`
 
 ## Installation des services 
 
