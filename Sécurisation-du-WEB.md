@@ -88,7 +88,7 @@ L'insuffisance de la journalisation et de la surveillance, associée à l'absenc
 <tr>
 <td>Anti DDOS</td>
 <td>A4, A8, A9</td>
-<td>Notre VPS est hébergé chez OVH qui propose par défaut une protection anti DDOS</td>
+<td>Une protection anti-ddos est fournie gratuitement pour n'importe quel VPS OVH ce qui fourni une protection en plus pour ce genre d'attaque </td>
 </tr>
 <tr>
 <td>Sécurisation PHP </td>
@@ -103,6 +103,18 @@ L'insuffisance de la journalisation et de la surveillance, associée à l'absenc
 </table>
 
 
+# Solutions mises en place 
 
+###  UFW(firewall) : 
 
+Voici les commandes permettant l'installation du firewall : 
 
+`sudo apt-get install ufw`
+
+Ensuite il faut autorisé l'accès au ports 22(accès ssh), 80 (http) et 443 (https) : `sudo ufw allow [22, 80, 443]`
+
+Ne pas oublier d'activer les nouvelles règles : `sudo ufw enable`
+
+Quelques commandes utiles : 
+* Désactiver le firewall :  `sudo ufw disable` 
+* Voir les règles actives :  `sudo ufw status`
