@@ -125,10 +125,10 @@ Le mot de passe sera donné dans un fichier sécurisé.
 
 Et ensuite vous pouvez par exemple rajouter des adresses mail : 
 
-`INSERT INTO `maildb`.`virtual_users`
+* INSERT INTO `maildb`.`virtual_users`
 (`id`, `domain_id`, `password` , `email`, `maildir`)
 VALUES
-('6', '1', ENCRYPT('contact007', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16)));`
+('6', '1', ENCRYPT('contact007', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16))), 'example@l1-6.ephec-ti.be', 'l1-6.ephec-ti.be/example/');
 
 ### Lancer le conteneur mail si il crash par exemple:
 
@@ -136,9 +136,70 @@ Aller dans la directory /dmz avant d'éxécuter la commande !
 
 `docker-compose up -d`
 
-## Installation des services 
+## Mise à jour des services 
+
+Veuillez introduire ces lignes de commandes pour mettre à jour le service voulu :  
+
+
+### Mettre à jour postfix
+
+
+Pour mettre à jour postfix il faudra stopper le service postfix :
+`service postfix stop`
+
+* Télécharger les mises à jours : 
+`apt-get update`
+
+* Mettre à jour le packages postfix:
+`apt-get upgrade postfix`
+
+* Relancer le service:
+`service postfix start`
+
+### Mettre à jour dovecot
+
+
+* Pour mettre à jour dovecot il faudra stopper le service dovecot:
+`service dovecot stop`
+
+* Télécharger les listes de packages à partir des référentiels:
+`apt-get update`
+
+* Mettre à jour le packages dovecot:
+`apt-get upgrade dovecot`
+
+* Relancer le service:
+`service dovecot start`
+
+
+## Troobleshooting 
+
+Si certaines erreurs apparaissaient comme mail non envoyé ou impossibilité d'envoyer un mail par exemple, vous pouvez debugger ces erreurs avec les fichiers de logs de chaque service.
+
+### Postfix
+
+Pour trouver les logs d'éventuelles erreurs vous pouvez vous rendre ici : 
+
+`/var/log/maillog`
+
+### Dovecot 
+
+Pour trouver les logs d'éventuelles erreurs vous pouvez vous rendre ici : 
+
+`/var/log/dovecot.log`
 
 
 
+## Erreurs fréquentes 
 
+* Fournisseur internet qui bloque le port 25
 
+Parfois certains fournisseurs internet bloque le port 25, dans ce cas la il faudra changer les port du serveur sortant pour un autre port par exemple le 465 (surtout avec ssl activé)
+
+* Erreurs d'écriture dans le mail 
+
+Il faut faire gaffe lors d'envois de mail car une faute de frappe peut bloquer un envois de mail
+
+* Je ne reçois plus de mail 
+
+Vérifier si la mailbox n'est pas remplie 
