@@ -49,6 +49,68 @@ L'insuffisance de la journalisation et de la surveillance, associée à l'absenc
 # Contre mesure mise en place pour contrer les risques
 
 
+<table role="table">
+<thead>
+<tr>
+<th>Solution</th>
+<th>Faille</th>
+<th>Explications</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Surveillance des logs et maintenance du serveur</td>
+<td>A9, A10</td>
+<td>Tenir à jour son serveur est le meilleur moyen de prévenir des fails et de minimiser les risques</td>
+</tr>
+<tr>
+<td>ESAPI</td>
+<td>A1, A2, A4, A7</td>
+<td>API développée par OWASP permettant aux développeurs de tester la sécurité de leurs codes en protégeant par exemple les formulaires des injections</td>
+</tr>
+<tr>
+<td>ModSecurity</td>
+<td>La plupart des fails du top 10 OWASP</td>
+<td>Est un WAF ( Web Application Firewall) qui permet de protéger un serveur Apache/Ngnix de nombreuses attaques reprises dans le top 10 OWASP</td>
+</tr>
+<tr>
+<td>Fail2Ban</td>
+<td>A2, A6</td>
+<td>Fail2Ban permet de d'analyser les logs et en cas de flood de bloquer une adresse IP. Il protège donc des attaques de type force brut</td>
+</tr>
+<tr>
+<td>Certbot</td>
+<td>A2, A3, A6, A8</td>
+<td>Certbot est une entité de certification qui permet de chiffré les communications au seins du serveur afin de protéger les données sensibles</td>
+</tr>
+<tr>
+<td>Anti DDOS</td>
+<td>A4, A8, A9</td>
+<td>Notre VPS est hébergé chez OVH qui propose par défaut une protection anti DDOS</td>
+</tr>
+<tr>
+<td>Protection des ports</td>
+<td>A6 mais engendrer un accès vers d'autres failles</td>
+<td>Il faut faire attention à ne pas exposer des ports sensibles car l'exploitation de ports non sécurisés peut entrainer une faille et ouvrir une porte au pirate vers un accès administrateur par exemple</td>
+</tr>
+<tr>
+<td>Sauvegarde de backups</td>
+<td>Toutes les failles</td>
+<td>Faire des backups est le meilleur moyen d'assurer une intégrité des données en cas de problèmes</td>
+</tr>
+<tr>
+<td>Verification des droits des utilisateurs</td>
+<td>A5</td>
+<td>Il faut faire attention à ne pas accorder des droits trop puissants aux utilisateurs afin que ceux-ci ne les utilisent pas de manière malveillante</td>
+</tr>
+<tr>
+<td>UFW</td>
+<td>A6</td>
+<td>Uncomplicated Firewall est un firewall permettant notamment de protéger les ports des serveurs</td>
+</tr>
+</tbody>
+</table>
+
 
 > Pare-feu UFW : 
 C'est un pare-feu simple visant à bloquer l'accès aux ports soit de l'extérieur soit de l'intérieur. Ici on bloque certains port du serveur pour qu'ils ne soient pas accessible de l'extérieur.
