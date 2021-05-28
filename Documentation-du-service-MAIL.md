@@ -88,9 +88,9 @@ Fichier principal Dovecot permettant la configuration de dovecot
 
 Fichier permettant la création de la table qui va contenir les utilisateurs
 
-* create_maildb.sql
+* `create_maildb.sql` : 
 Script sql permettant la création de la base de donnée pour le mail, ainsi que ces tables 
-* create-usersdb.sql : 
+* `create-usersdb.sql` : 
 Script sql utilisé pour la création de la table qui va contenir les utilisateurs et les utilisateurs ci dessous.
 
 # Déploiement du service mail
