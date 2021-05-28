@@ -1,7 +1,6 @@
 #  Configuration du mail  : 
 
-## Organisation des fichiers
-### Mail 
+## Organisation des fichiers du mail
 
 	Projet/
 
