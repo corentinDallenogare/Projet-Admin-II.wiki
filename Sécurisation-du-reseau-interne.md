@@ -17,10 +17,10 @@ Cela consiste envoyer une multitude de requêtes simultanément au serveur DNS a
 => anti ddos OVH : une protection anti-ddos est disponible avec le vps 
 
 
-Pour le DNSSEC nous avions déjà mit en place une solution pour la sécurisation DNS, la configuration à été reprise et adapté pour le dns interne 
 
 ## Mettre en place DNSSEC
-Afin d'empêcher le Cache Poisoning nous avons installé DNSSEC sur notre serveur BIND. 
+Afin d'empêcher le Cache Poisoning nous avons installé DNSSEC sur notre serveur interne.
+Pour le DNSSEC nous avions déjà mit en place une solution pour la sécurisation DNS, la configuration à été reprise et adapté pour le dns interne 
 Voici les étapes à suivre pour le mettre en place : 
 
 ### Génération des clés 
