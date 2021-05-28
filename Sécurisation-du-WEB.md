@@ -90,6 +90,15 @@ L'insuffisance de la journalisation et de la surveillance, associée à l'absenc
 <td>A4, A8, A9</td>
 <td>Notre VPS est hébergé chez OVH qui propose par défaut une protection anti DDOS</td>
 </tr>
+<tr>
+<td>Sécurisation PHP </td>
+<td>A4, A8, A9</td>
+<td>Nous avons ajouter une fonction PHP : htmlentities pour empécher le XSS et le cross-scripting, cela vas permettre de résoudre la faille de sécurité injection </td>
+</tr>
+<td>Sécurisation SQLI </td>
+<td>A4, A8, A9</td>
+<td>Utilisation d'une fonction sqli pour empêcher le SQLI avec une fonction spéciale "real_escape_string"</td>
+</tr>
 </tbody>
 </table>
 
