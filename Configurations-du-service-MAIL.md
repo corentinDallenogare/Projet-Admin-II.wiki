@@ -1,1 +1,1 @@
-[La configuration à été reprise dans la partie documentation ](La configuration à été reprise dans la partie documentation )
+[La configuration à été reprise dans la partie documentation ](https://github.com/corentinDallenogare/Projet-Admin-II/wiki/Documentation-du-service-MAIL#configuration-du-mail-- )
