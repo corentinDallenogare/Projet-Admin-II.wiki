@@ -46,7 +46,7 @@ L'insuffisance de la journalisation et de la surveillance, associée à l'absenc
 
 
 
-# Contre mesure mise en place pour contrer les risques ci-dessus 
+# Contre mesure mise en place pour contrer les risques
 
 
 
