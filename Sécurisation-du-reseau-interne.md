@@ -62,4 +62,4 @@ Ajoutez les lignes suivantes afin d'indiquer le fichier de zone signé :
 ### redémarrer docker
 Utilisez la commande suivante :
 
-      docker restart soa_externe
+      docker restart soa_interne
