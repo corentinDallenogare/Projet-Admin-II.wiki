@@ -64,9 +64,6 @@ L'insuffisance de la journalisation et de la surveillance, associée à l'absenc
 <td>Se tenir au courant des mise à jour et des nouvelles technologie de protection du serveurs et des services et les implémentés. Vérifier régulièrement si de nouvelles mise à jours systèmes t logicielles sortent afin de maintenir une sécurité constante. </td>
 </tr>
 <tr>
-<td>Sauvegarde de backups</td>
-<td>Toutes les failles</td>
-<td>Faire des backups est le meilleur moyen d'assurer une intégrité des données en cas de problèmes, possiblité de récupérer la configuration précédantes via le backup</td>
 </tr>
 <tr>
 <td>Vérification des droits des utilisateurs de la db</td>
