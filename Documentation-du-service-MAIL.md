@@ -55,7 +55,7 @@ Cette arborescence permet d'avoir un travail détaillé et propre.
 
 **Postfix :** 
 
-* main.cf :
+* `main.cf` :
 Ce fichier est le fichier principal de configuration Postfix, il permet de préciser notre nom de domaine, notre base de donnée utilisée pour les mails
 * master.cf :
 Rien à modifier en terme de maintenance. Il y a juste eu une suppression de ligne de code pour l'envoie de mail à l'extérieur, et l'ajout d'une ligne pour l'utilisation de SpamAssassin
@@ -71,31 +71,31 @@ Fichier précisant où se trouve la boîte mail
 * 10-master.conf
 Définition du protocole utilisé
 Lien entre Dovecot et Postfix
-10-ssl.conf :
+* 10-ssl.conf :
 Définition de l'utilisation de SSL et chemin vers les clés SSL
-20-lmtp.conf :
+* 20-lmtp.conf :
 Précision sur le fait qu'on utilise un plugin "sieve" basé sur lmtp
-auth-sql.conf.ext :
+* auth-sql.conf.ext :
 Fichier simplement utilisé pour préciser à Dovecot l'utilisation d'une database
-dovecot-sql.conf.ext :
+* dovecot-sql.conf.ext :
 Fichier contenant toutes les informations pour se connecter à la database
 précision : "default_pass_scheme = SHA512-CRYPT" car les mots de passes sont encryptés
-dovecot.conf :
+* dovecot.conf :
 Fichier principal de Dovecot dans lequel on insert les includes au lieu de modifier plein de petits fichiers.
-Configuration Spam :
+* Configuration Spam :
 Fichiers utilisés pour la customisation de SpamAssassin
 local.vf :
 Fichier permettant de définir la sévérité du filtre de spam
 spamassassin :
 Fichier permettant l'activation de spamassassin
-Configuration Sql :
+**Configuration Sql :**
+
 Fichier permettant la création de la table qui va contenir les utilisateurs
 
-create-db.sql
-Script sql utilisé pour la création de la table qui va contenir les utilisateurs
-
-
-
+* create_maildb.sql
+Script sql permettant la creation de la base de donnée pour le mail, ainsi que ces tables 
+* create-usersdb.sql : 
+Script sql utilisé pour la création de la table qui va contenir les utilisateurs et les utilisateurs ci dessous.
 
 # Déploiement du service mail
 
