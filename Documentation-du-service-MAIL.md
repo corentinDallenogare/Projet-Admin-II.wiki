@@ -152,6 +152,7 @@ Vous pouvez ajouter un utilisateur de la DB:
 `create user 'exampleUser'@'localhost' identified by 'password'`
 
 * Lui ajouter les privilège que vous voulez sur toutes les tables :  `GRANT ALL PRIVILEGES ON maildb.* TO 'exampleUser'@'localhost';`
+
 Vous pouvez changer "all privileges" en un privilège en particulier (ex : select, drop, insert , ..)
 
 ### Lancer le conteneur mail si il crash par exemple:
