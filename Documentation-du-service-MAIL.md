@@ -156,9 +156,10 @@ Vous pouvez ajouter un utilisateur de la DB:
 
 * Valider l'ajout avec cette commande : `FLUSH PRIVILEGES;`
 
+* Vérifier les changements d'utilsateurs pendant la manipulation : `select * from mysql.user;`
+
 
 Vous pouvez supprimer un utilisateur de la db : `drop user 'alex'@'localhost';`
-
 
 * Vérifier les changements d'utilsateurs pendant la manipulation : `select * from mysql.user;`
 
