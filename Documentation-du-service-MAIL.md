@@ -131,12 +131,18 @@ Et ensuite rentrer dans les lignes de commandes SQL :
 `mysql -r root -p`
 Le mot de passe sera donné dans un fichier sécurisé. 
 
-Et ensuite vous pouvez par exemple rajouter des adresses mail : 
+Et ensuite vous pouvez par exemple rajouter des adresses mail pour un nouvel employé : 
 
 * INSERT INTO `maildb`.`virtual_users`
 (`id`, `domain_id`, `password` , `email`, `maildir`)
 VALUES
 ('6', '1', ENCRYPT('contact007', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16))), 'example@l1-6.ephec-ti.be', 'l1-6.ephec-ti.be/example/');
+
+Et par la suite supprimer une adresse mail de la base de donnée : 
+
+* Regarder l'id du mail que vous voulez supprimez
+`select * from virtual_users`
+
 
 ### Lancer le conteneur mail si il crash par exemple:
 
