@@ -144,7 +144,7 @@ Et par la suite supprimer une adresse mail de la base de donnée il faudra:
 `select * from virtual_users`
 
 * Supprimer la ligne de l'adresse email : 
-`DELETE FROM virtual_users where id=1;`
+`DELETE FROM virtual_users where id="idDuMail";`
 
 Vous pouvez ajouter un utilisateur de la DB: 
 
