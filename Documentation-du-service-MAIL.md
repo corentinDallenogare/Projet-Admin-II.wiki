@@ -204,9 +204,6 @@ Pour trouver les logs d'éventuelles erreurs vous pouvez vous rendre ici :
 
 Parfois certains fournisseurs internet bloque le port 25, dans ce cas la il faudra changer les port du serveur sortant pour un autre port par exemple le 465 (surtout avec ssl activé)
 
-* Erreurs d'écriture dans le mail 
-
-Il faut faire gaffe lors d'envois de mail car une faute de frappe peut bloquer un envois de mail
 
 * Je ne reçois plus de mail 
 
