@@ -159,7 +159,7 @@ Vous pouvez ajouter un utilisateur de la DB:
 * Vérifier les changements d'utilsateurs pendant la manipulation : `select * from mysql.user;`
 
 
-Vous pouvez supprimer un utilisateur de la db : `drop user 'alex'@'localhost';`
+Vous pouvez supprimer un utilisateur de la db : `drop user 'exampleUser'@'localhost';`
 
 * Vérifier les changements d'utilsateurs pendant la manipulation : `select * from mysql.user;`
 
